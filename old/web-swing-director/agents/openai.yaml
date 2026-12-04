@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web-Swing Director"
+  short_description: "Web-swing motion and aerial camera grammar"
+  default_prompt: "Use $web-swing-director to choreograph an original web-swing traversal with large-scale momentum, fluid aerial body motion, and reactive cinematic camera work."

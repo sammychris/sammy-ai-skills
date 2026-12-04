@@ -99,3 +99,4 @@ Sources (Dec 4 2026): account 1's downloads (Sami AI Skills folder), with the sk
 | anime-director | Anime visual-style engine for AI filmmaking. Holds a library of documented anime looks (modern digital glow, g… |
 | camera-library | The SHARED camera-movement vocabulary for AI filmmaking — one definition of every camera move, read by every s… |
 | edit-director | Sammy's single front door for video editing. Use whenever he says edit a video, add music or sound, stack it, … |
+| web-swing-director | Web-swing traversal choreographer and camera owner (Aug 2026; superseded by web-acrobatics-director) |
