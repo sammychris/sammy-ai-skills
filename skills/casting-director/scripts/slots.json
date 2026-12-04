@@ -1,0 +1,428 @@
+{
+ "_about": "Character card slots. weight = how much a difference in this slot counts. far = visible from across a room (silhouette level). ordinal = options are in order, so near options count as partly the same.",
+ "slots": {
+  "build": {
+   "weight": 3,
+   "far": true,
+   "ordinal": true,
+   "options": [
+    "tiny and bony",
+    "thin and wiry",
+    "average",
+    "broad and muscular",
+    "heavyset",
+    "huge and fat"
+   ]
+  },
+  "height": {
+   "weight": 2,
+   "far": true,
+   "ordinal": true,
+   "options": [
+    "very short",
+    "short",
+    "average height",
+    "tall",
+    "very tall"
+   ]
+  },
+  "age": {
+   "weight": 2,
+   "far": false,
+   "ordinal": true,
+   "options": [
+    "in his twenties",
+    "in his thirties",
+    "in his forties",
+    "in his fifties",
+    "in his sixties",
+    "in his seventies"
+   ]
+  },
+  "head_hair": {
+   "weight": 3,
+   "far": true,
+   "ordinal": false,
+   "options": [
+    "completely bald",
+    "shaved to stubble",
+    "short cropped hair",
+    "slicked-back hair",
+    "neat side-parted hair",
+    "short curly hair",
+    "tall afro",
+    "long hair to the shoulders",
+    "braids",
+    "wild messy hair",
+    "receding hairline with a combover"
+   ]
+  },
+  "hair_colour": {
+   "weight": 2,
+   "far": true,
+   "ordinal": false,
+   "options": [
+    "jet-black",
+    "dark brown",
+    "salt-and-pepper",
+    "grey",
+    "snow-white",
+    "blond",
+    "red"
+   ]
+  },
+  "facial_hair": {
+   "weight": 3,
+   "far": true,
+   "ordinal": false,
+   "options": [
+    "clean-shaven",
+    "heavy stubble",
+    "thin pencil mustache",
+    "thick bushy mustache",
+    "goatee",
+    "full beard",
+    "long grey beard",
+    "mutton-chop sideburns"
+   ]
+  },
+  "eyes": {
+   "weight": 2,
+   "far": false,
+   "ordinal": false,
+   "options": [
+    "no glasses",
+    "big round wire-rimmed glasses",
+    "thick black-framed glasses",
+    "dark tinted glasses",
+    "an eyepatch",
+    "a monocle",
+    "heavy-lidded sleepy eyes",
+    "wide bulging eyes"
+   ]
+  },
+  "face_shape": {
+   "weight": 2,
+   "far": false,
+   "ordinal": false,
+   "options": [
+    "round chubby face",
+    "square heavy jaw",
+    "long narrow face",
+    "gaunt hollow cheeks",
+    "heart-shaped face with a pointed chin",
+    "wide flat face"
+   ]
+  },
+  "nose": {
+   "weight": 1,
+   "far": false,
+   "ordinal": false,
+   "options": [
+    "small button nose",
+    "broad flat nose",
+    "hooked nose",
+    "broken crooked nose",
+    "long thin nose",
+    "bulbous red nose"
+   ]
+  },
+  "skin": {
+   "weight": 2,
+   "far": true,
+   "ordinal": true,
+   "options": [
+    "very dark skin",
+    "dark brown skin",
+    "medium brown skin",
+    "olive skin",
+    "light skin",
+    "very pale skin"
+   ]
+  },
+  "origin": {
+   "weight": 1,
+   "far": false,
+   "ordinal": false,
+   "options": [
+    "West African",
+    "East African",
+    "North African",
+    "Southern European",
+    "Northern European",
+    "Eastern European",
+    "Middle Eastern",
+    "South Asian",
+    "East Asian",
+    "Latin American",
+    "Caribbean"
+   ]
+  },
+  "mark": {
+   "weight": 2,
+   "far": false,
+   "ordinal": false,
+   "options": [
+    "no special mark",
+    "a long scar across one cheek",
+    "a gold front tooth",
+    "a torn ear",
+    "a tattoo on the neck",
+    "heavy freckles",
+    "big sticking-out ears",
+    "a gap between the front teeth",
+    "a large mole on the cheek",
+    "tribal marks on the cheeks"
+   ]
+  },
+  "headwear": {
+   "weight": 3,
+   "far": true,
+   "ordinal": false,
+   "options": [
+    "no hat",
+    "a black fedora",
+    "a light grey fedora",
+    "a flat tweed cap",
+    "a bowler hat",
+    "a beret",
+    "a knitted beanie",
+    "a kufi cap",
+    "a straw boater"
+   ]
+  },
+  "clothes": {
+   "weight": 2,
+   "far": true,
+   "ordinal": false,
+   "options": [
+    "long overcoat",
+    "double-breasted suit",
+    "three-piece suit with a watch chain",
+    "cardigan over a shirt and tie",
+    "shirt with rolled sleeves and braces",
+    "leather jacket",
+    "work apron over a vest",
+    "turtleneck and blazer",
+    "agbada robe",
+    "boiler suit"
+   ]
+  },
+  "clothes_tone": {
+   "weight": 3,
+   "far": true,
+   "ordinal": false,
+   "options": [
+    "black",
+    "charcoal",
+    "mid-grey",
+    "light grey",
+    "white",
+    "cream",
+    "bold houndstooth check",
+    "pinstripe",
+    "loud checked pattern",
+    "brown tweed"
+   ]
+  }
+ },
+ "voice": {
+  "pitch": [
+   "very deep",
+   "deep",
+   "middle",
+   "high",
+   "squeaky"
+  ],
+  "pace": [
+   "very slow",
+   "slow",
+   "normal",
+   "fast",
+   "rapid-fire"
+  ],
+  "texture": [
+   "smooth",
+   "raspy",
+   "gravelly",
+   "nasal",
+   "breathy",
+   "booming",
+   "soft and quiet",
+   "wheezy"
+  ],
+  "accent": [
+   "American Southern",
+   "Cuban",
+   "Eastern European",
+   "French",
+   "Ghanaian",
+   "Hong Kong Cantonese-English",
+   "Indian",
+   "Irish",
+   "Italian",
+   "Italian-American New York",
+   "Jamaican",
+   "Japanese",
+   "Kenyan",
+   "Lagos Nigerian",
+   "Lebanese",
+   "London cockney",
+   "Mexican",
+   "Moroccan",
+   "Pakistani",
+   "Russian",
+   "Scottish",
+   "Spanish",
+   "Trinidadian",
+   "Turkish",
+   "posh English"
+  ]
+ },
+ "rules": {
+  "min_score": 14,
+  "min_far_slots": 4,
+  "too_close_face": 0.3,
+  "same_face": 0.45,
+  "must_differ": [
+   "facial_hair",
+   "head_hair",
+   "headwear"
+  ],
+  "_must_differ_why": "Face-check data: the Henchman passed on score but shared the Deadpan One's thick mustache, and his rendered face measured 0.61 against the Deadpan One (same person). The signature slots must never be shared inside one scene."
+ },
+ "origins": {
+  "West African": {
+   "skin": [
+    "very dark skin",
+    "dark brown skin",
+    "medium brown skin"
+   ],
+   "accent": [
+    "Lagos Nigerian",
+    "Ghanaian"
+   ]
+  },
+  "East African": {
+   "skin": [
+    "very dark skin",
+    "dark brown skin",
+    "medium brown skin"
+   ],
+   "accent": [
+    "Kenyan",
+    "posh English"
+   ]
+  },
+  "North African": {
+   "skin": [
+    "medium brown skin",
+    "olive skin",
+    "light skin"
+   ],
+   "accent": [
+    "Moroccan",
+    "French"
+   ]
+  },
+  "Southern European": {
+   "skin": [
+    "olive skin",
+    "light skin"
+   ],
+   "accent": [
+    "Italian-American New York",
+    "Italian",
+    "Spanish"
+   ]
+  },
+  "Northern European": {
+   "skin": [
+    "light skin",
+    "very pale skin"
+   ],
+   "accent": [
+    "posh English",
+    "London cockney",
+    "Scottish",
+    "Irish"
+   ]
+  },
+  "Eastern European": {
+   "skin": [
+    "light skin",
+    "very pale skin"
+   ],
+   "accent": [
+    "Eastern European",
+    "Russian"
+   ]
+  },
+  "Middle Eastern": {
+   "skin": [
+    "olive skin",
+    "medium brown skin",
+    "light skin"
+   ],
+   "accent": [
+    "Lebanese",
+    "Turkish"
+   ]
+  },
+  "South Asian": {
+   "skin": [
+    "medium brown skin",
+    "dark brown skin",
+    "olive skin"
+   ],
+   "accent": [
+    "Indian",
+    "Pakistani"
+   ]
+  },
+  "East Asian": {
+   "skin": [
+    "light skin",
+    "olive skin"
+   ],
+   "accent": [
+    "Hong Kong Cantonese-English",
+    "Japanese"
+   ]
+  },
+  "Latin American": {
+   "skin": [
+    "olive skin",
+    "medium brown skin",
+    "light skin",
+    "dark brown skin"
+   ],
+   "accent": [
+    "Mexican",
+    "Cuban"
+   ]
+  },
+  "Caribbean": {
+   "skin": [
+    "very dark skin",
+    "dark brown skin",
+    "medium brown skin"
+   ],
+   "accent": [
+    "Jamaican",
+    "Trinidadian"
+   ]
+  }
+ },
+ "age_hair": {
+  "in his sixties": [
+   "salt-and-pepper",
+   "grey",
+   "snow-white"
+  ],
+  "in his seventies": [
+   "grey",
+   "snow-white"
+  ]
+ }
+}

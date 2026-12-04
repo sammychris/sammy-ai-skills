@@ -1,0 +1,3 @@
+interface:
+  display_name: "Continuity-State Director"
+  short_description: "Capture generated worlds and character state for new shots"

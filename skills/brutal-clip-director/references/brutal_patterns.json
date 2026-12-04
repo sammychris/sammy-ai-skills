@@ -1,0 +1,1088 @@
+[
+  {
+    "id": "BP-001",
+    "title": "The Exhausted Hallway",
+    "provenance": {
+      "source_type": "film",
+      "source": "the single-take corridor beatdown tradition (Oldboy, 2003; Daredevil hallway lineage)",
+      "note": "One man, a wave of attackers, one unbroken lateral take. Abstracted for the SURVIVED-not-won truth; no shot copied."
+    },
+    "fight_type": "melee_crowd",
+    "brutality_engine": "attrition — the fight ends because bodies give out, not on a clean winning blow",
+    "tempo_shape": "steady relentless — NO acceleration, a grinding even pulse; the horror is that it will not stop",
+    "impact_law": "camera stays LATERAL and WIDE, never cuts away from a hit; exhaustion is shown in slowing, heavier swings, not faster ones",
+    "signature_image": "a lone figure swaying upright among fallen bodies, chest heaving, weapon hanging loose, more men still coming",
+    "the_turn": "the hero should have won three men ago — the brutality is that the fight outlasts his strength and he wins anyway on pure refusal",
+    "reaction_focus": "the toll on the WINNER — split lip, dead arm, buckling knees — not the fallen",
+    "core_tension": "outnumbered with no exit — the wave keeps coming and strength runs out",
+    "duration_sweet_spot": "8-14s",
+    "ai_video_risk": "high — crowd bodies morph/merge; cap simultaneous attackers at 2 in frame, rest as depth-blurred queue",
+    "route_to": "assault-director",
+    "camera_note": "one long lateral track; long lens compresses the corridor and stacks the bodies",
+    "tags": [
+      "one-vs-many",
+      "single-take",
+      "attrition",
+      "melee",
+      "corridor",
+      "refusal"
+    ]
+  },
+  {
+    "id": "BP-002",
+    "title": "The Cut That Lands",
+    "provenance": {
+      "source_type": "craft",
+      "source": "screen-fight cinematography principle (NPR/ShotDeck: cut TO the hit, never away; long-lens compression sells contact)",
+      "note": "The core brutality grammar itself, stored as a reusable pattern rather than one scene."
+    },
+    "fight_type": "any",
+    "brutality_engine": "the unflinching frame — every blow is SHOWN connecting, the camera refuses to blink",
+    "tempo_shape": "hold-then-strike — a held beat of stillness, then the hit lands full-frame with no cutaway",
+    "impact_law": "cut TO the impact not away from it; the frame that holds ON the connecting blow is the whole point; optional single-frame drop at contact for the crunch",
+    "signature_image": "a fist or blade arriving at full frame, the receiving body snapping with the weight of it, held one beat too long",
+    "the_turn": "not a plot turn — a grammar law; brutality is a directorial CHOICE to not protect the viewer",
+    "reaction_focus": "the receiving body absorbing and transferring force — head snap, buckle, spray — the reaction sells the hit more than the hit",
+    "core_tension": "none (grammar law) — the tension is the refusal to look away from the hit",
+    "duration_sweet_spot": "6-10s",
+    "ai_video_risk": "medium — phantom strikes (fist stops short); force EN+ZH contact language + a visible reaction on the struck body every hit",
+    "route_to": "any fight specialist (this is a lens+edit law layered on top)",
+    "camera_note": "long lens, frontal for face hits / profile for body-fold; shallow DOF isolates the point of contact",
+    "tags": [
+      "impact",
+      "editing-law",
+      "no-cutaway",
+      "long-lens",
+      "reaction",
+      "universal"
+    ]
+  },
+  {
+    "id": "BP-003",
+    "title": "Cold Precision",
+    "provenance": {
+      "source_type": "film",
+      "source": "the tactical close-quarters gunfight tradition (John Wick lineage; the reload-and-advance rhythm)",
+      "note": "Gun-fu abstracted to its rhythm: economy, movement, the walk forward through fire. No choreography copied."
+    },
+    "fight_type": "gunfight",
+    "brutality_engine": "clinical economy — no wasted motion, every shot deliberate, the horror is the CALM",
+    "tempo_shape": "measured then burst — controlled advance, sudden violent exchange, back to control; the reload as the breath",
+    "impact_law": "muzzle flash lights the shooter's face; hits land with a jolt and immediate fall, no lingering; the SHOOTER's stillness contrasts the target's collapse",
+    "signature_image": "a shooter walking steadily forward through a room, firing on the move, bodies dropping in his wake without breaking his stride",
+    "the_turn": "the weapon runs dry mid-advance — the reload under fire is the tension spike, the resumed walk is the brutality",
+    "reaction_focus": "the shooter's flat, unhurried face against the violent collapse of targets — the emotional gap IS the brutality",
+    "core_tension": "one dry weapon from death — economy under pressure, a reload in the open",
+    "duration_sweet_spot": "7-12s",
+    "ai_video_risk": "high — muzzle flash timing, hands on weapon morph, brass/slide errors; keep gun-handling in mid-shot not extreme close, one clean reload beat only",
+    "route_to": "blocking-director (owns the room, movement, camera) + vfx-director (muzzle flash, hits)",
+    "camera_note": "steady tracking WITH the shooter (lead/retreat); the calm camera is the point — never shaky",
+    "tags": [
+      "gunfight",
+      "tactical",
+      "advance",
+      "reload",
+      "cold",
+      "economy"
+    ]
+  },
+  {
+    "id": "BP-004",
+    "title": "The Weight of Steel",
+    "provenance": {
+      "source_type": "film",
+      "source": "the grounded blade-duel tradition (the committed-strike duel; SPL/Kill Zone realism register)",
+      "note": "Real blade weight and commitment abstracted — the counter-kill on an overcommit. Your Steel Answers lineage."
+    },
+    "fight_type": "swordfight",
+    "brutality_engine": "commitment and consequence — a blade swing is heavy and total; a miss is a death sentence",
+    "tempo_shape": "measure-bind-break — slow circling measure, a sudden bind of blades, then an explosive break that ends it",
+    "impact_law": "the blade must LAND with weight — flesh gives, blood follows the edge; the receiving body folds around the wound; no bloodless clean cuts",
+    "signature_image": "two blades locked in a bind, faces inches apart, then one blade tears free and finds flesh in a single committed arc",
+    "the_turn": "one duelist overcommits to a killing blow, misses by an inch, and is opened up on the counter — brutality is the PUNISHMENT of the overreach",
+    "reaction_focus": "the loser's face at the instant of realization, before pain — the knowledge that the fight is over",
+    "core_tension": "one mistake ends it — a single overcommit is a death sentence",
+    "duration_sweet_spot": "7-11s",
+    "ai_video_risk": "high — blades morph/bend/pass through bodies, grips change; anchor the clean blade, one committed strike per beat, contact must deform the target",
+    "route_to": "weapon-fight-director",
+    "camera_note": "long-lens profile for the measure, hard push-in on the break; low angle to give the blade weight",
+    "tags": [
+      "swordfight",
+      "blade",
+      "duel",
+      "counter-kill",
+      "commitment",
+      "weight"
+    ]
+  },
+  {
+    "id": "BP-005",
+    "title": "No Room",
+    "provenance": {
+      "source_type": "film",
+      "source": "the pressure-grappler cage-fight tradition (dense striker-vs-grappler realism); your own No Room production",
+      "note": "The suffocation pattern — one fighter never lets the other breathe. Your best MMA render's architecture."
+    },
+    "fight_type": "mma",
+    "brutality_engine": "suffocation — relentless forward pressure, the victim never gets space to reset; damage accumulates with no reprieve",
+    "tempo_shape": "no feel-out — brutal from frame one, unbroken pressure, tightening to the finish; every second is contact",
+    "impact_law": "bodies stay in contact — clinch, cage, ground; strikes are short and ugly (elbows, short hooks, ground-and-pound); no clean spacing",
+    "signature_image": "one fighter pinned to the cage, absorbing short elbows, no angle to escape, the other's forehead pressed into him",
+    "the_turn": "the pinned fighter's single desperate reversal attempt — it fails, and the failure is what breaks him",
+    "reaction_focus": "the trapped fighter's growing helplessness — the search for an exit that isn't there",
+    "core_tension": "pinned with nowhere to go — no space, no reset, no breath",
+    "duration_sweet_spot": "8-14s",
+    "ai_video_risk": "high — limb fusion, swapped guards, impossible grappling; cap contact clarity, one dominant position per beat, never two grapples at once",
+    "route_to": "mma-fight-director",
+    "camera_note": "tight, close, claustrophobic; the frame itself gives no room; handheld intimacy but not shaky",
+    "tags": [
+      "mma",
+      "clinch",
+      "ground-and-pound",
+      "pressure",
+      "suffocation",
+      "cage"
+    ]
+  },
+  {
+    "id": "BP-006",
+    "title": "The Improvised Kill",
+    "provenance": {
+      "source_type": "film",
+      "source": "the environment-weapon brawl tradition (The Raid kitchen lineage; the found-object beatdown)",
+      "note": "The room becomes the weapon. Abstracted to the pattern of harvesting the environment, not one scene's props."
+    },
+    "fight_type": "melee_environmental",
+    "brutality_engine": "the environment as weapon — hands aren't enough; the space itself is turned lethal (walls, edges, objects, glass)",
+    "tempo_shape": "escalating desperation — starts as a fistfight, degrades as each fighter reaches for something harder to end it",
+    "impact_law": "the world takes damage too — a head into a countertop, a body through glass, a face into a corner; the SET breaking sells the force",
+    "signature_image": "a fighter grabbing whatever is at hand — a fluorescent tube, a chair, a shard — and turning it on the other mid-grapple",
+    "the_turn": "the loser reaches for the ONE object that could save him and can't quite grab it — brutality is the inch",
+    "reaction_focus": "the shift in both faces from fighting to SURVIVING — when it stops being a fight and becomes a kill",
+    "core_tension": "bare hands aren't enough — reach the object or lose",
+    "duration_sweet_spot": "9-14s",
+    "ai_video_risk": "high — object interaction, glass/breakage physics, prop morph; one environmental beat at a time, hand-off breakage to vfx-director",
+    "route_to": "mma-fight-director or weapon-fight-director + vfx-director (breakage) + environment-designer (the harvestable room)",
+    "camera_note": "handheld close intimacy; whip to the grabbed object, then back to the impact",
+    "tags": [
+      "environmental",
+      "improvised-weapon",
+      "brawl",
+      "survival",
+      "breakage",
+      "desperation"
+    ]
+  },
+  {
+    "id": "BP-007",
+    "title": "The Grind",
+    "provenance": {
+      "source_type": "film",
+      "source": "the raw ugly boxing/bare-knuckle tradition (Raging Bull register; Hard Times bare-knuckle)",
+      "note": "Beauty stripped out — the pattern of ugliness AS brutality. Damage cycling on a face across a bout."
+    },
+    "fight_type": "boxing_brawl",
+    "brutality_engine": "ugliness — no beautiful moves, just accumulation; swelling, blood, the body wearing down blow by blow",
+    "tempo_shape": "rounds-in-miniature — bursts of exchange, a stagger, another burst; the sound drops out at the worst hits",
+    "impact_law": "damage ACCUMULATES visibly — a clean face becomes a ruined one across the clip; each hit adds to the last, nothing resets",
+    "signature_image": "a fighter's battered face taking one more shot he refuses to fall from, blood and sweat flying off in the light",
+    "the_turn": "the moment the losing fighter stops defending and just EATS shots to land his own — the trade that ends it",
+    "reaction_focus": "the accumulating ruin of the face; the demonic refusal in the eyes; the crowd sound dropping to isolate the toll",
+    "core_tension": "the body wearing down — outlast the damage or fall",
+    "duration_sweet_spot": "7-12s",
+    "ai_video_risk": "medium — face damage continuity across beats (blood must persist and grow); lock a damage ledger, never let the face reset clean",
+    "route_to": "mma-fight-director (boxing/brawl register)",
+    "camera_note": "centered, close, luminous key on sweat; drop ambient sound at the hardest hits for isolation",
+    "tags": [
+      "boxing",
+      "bare-knuckle",
+      "accumulation",
+      "damage",
+      "ugly",
+      "refusal"
+    ]
+  },
+  {
+    "id": "BP-008",
+    "title": "The Ambush Reversal",
+    "provenance": {
+      "source_type": "film",
+      "source": "the tables-turned tactical fight tradition (Bourne close-quarters lineage; the improvised-defense reversal)",
+      "note": "The hunted becomes the hunter mid-fight. Abstracted to the reversal beat, no choreography copied."
+    },
+    "fight_type": "melee_tactical",
+    "brutality_engine": "sudden reversal — the fight looks decided, then flips with vicious speed; the brutality is in the SNAP of the turn",
+    "tempo_shape": "losing-losing-EXPLODE — the hero absorbs, seems overwhelmed, then a single savage sequence reverses everything",
+    "impact_law": "the reversal blow is the hardest hit in the clip — everything before it was setup; land it full-frame with a frame-drop",
+    "signature_image": "a pinned/cornered fighter finding one improvised angle and detonating it — the attacker's momentum turned into his own undoing",
+    "the_turn": "the reversal IS the pattern — the exact instant control flips, sold by the attacker's face going from confident to caught",
+    "reaction_focus": "the attacker's dawning realization as control leaves him; the hero's shift from defense to cold offense",
+    "core_tension": "losing until one adjustment — cornered, one chance to flip it",
+    "duration_sweet_spot": "6-10s",
+    "ai_video_risk": "medium — the reversal beat must read clearly; keep the flip to ONE decisive action, don't blur who controls whom",
+    "route_to": "mma-fight-director or weapon-fight-director (tactical register)",
+    "camera_note": "tight and cramped during the losing beats, then the reversal opens to a clean hard angle; whip-pan the flip in post",
+    "tags": [
+      "reversal",
+      "tactical",
+      "close-quarters",
+      "tables-turned",
+      "snap",
+      "improvised"
+    ]
+  },
+  {
+    "id": "BP-009",
+    "title": "The Unstable Floor",
+    "provenance": {
+      "source_type": "film",
+      "source": "the moving-vehicle fight tradition (bus/train/train-roof close combat lineage; the fight where the ground itself moves)",
+      "note": "Abstracted to the engine of instability — the platform's motion is the third fighter. No choreography copied."
+    },
+    "fight_type": "melee_environmental",
+    "brutality_engine": "instability — the fight surface moves, so every strike, brace, and fall is thrown off; neither fighter can plant, and the vehicle's motion hits harder than either of them",
+    "tempo_shape": "lurch-driven — bursts of exchange punctuated by the platform's own violence (a hard brake, a lean, a jolt) that flings both bodies and resets the fight",
+    "impact_law": "the environment lands its own hits — a brake slams a head into a pole, a lean throws a body across the aisle; sell force through the shared loss of footing, both fighters staggering the same direction at once",
+    "signature_image": "two fighters locked up as the vehicle brakes hard, both flung forward into the same wall, the fight momentarily surrendered to physics",
+    "the_turn": "one fighter WEAPONIZES the motion — times a strike to a lurch, or uses the brake to send the other through a door/window; brutality is turning the platform into the finisher",
+    "reaction_focus": "both bodies obeying the platform at once — the involuntary stagger that proves the floor is real and moving",
+    "core_tension": "the floor won't hold still — fight the enemy and the motion at once",
+    "duration_sweet_spot": "8-13s",
+    "ai_video_risk": "high — background motion parallax breaks, bodies float instead of bracing, standing passengers morph; lock ONE motion event per beat, keep the moving world visible through windows, cap background figures to seated depth-blur",
+    "route_to": "mma-fight-director or weapon-fight-director + environment-designer (the moving vehicle) + kinetic-camera-director (the lurch as a motivated camera throw, post-added)",
+    "camera_note": "camera rides WITH the vehicle so the world streaks past windows; the lurch is a post-added kinetic throw, not a Seedance fast-move",
+    "tags": [
+      "moving-platform",
+      "bus",
+      "train",
+      "instability",
+      "environmental",
+      "vehicle"
+    ]
+  },
+  {
+    "id": "BP-010",
+    "title": "Every Floor Costs",
+    "provenance": {
+      "source_type": "film",
+      "source": "the vertical-stairwell attrition tradition (multi-floor running fight lineage; the climb-and-fight endurance sequence)",
+      "note": "Abstracted to the engine of gravity + fatigue as the enemy — distinct from the flat corridor. No sequence copied."
+    },
+    "fight_type": "melee_crowd",
+    "brutality_engine": "vertical attrition — gravity is an extra opponent; climbing drains the fighter, falls cost real height, and every floor gained is paid for in gas and damage",
+    "tempo_shape": "climb-fight-climb — a punishing exchange on a landing, a heaving push up or down to the next, the exhaustion deepening each level; NO reset of energy",
+    "impact_law": "falls carry real vertical weight — a body thrown down a half-flight, a head into a railing, the drop sold by the height; the winner's legs buckle on the stairs from the climb itself",
+    "signature_image": "a fighter dragging himself up one more flight, blood on the railing, an enemy already waiting on the landing above",
+    "the_turn": "the fighter uses the VERTICAL — throws an enemy over the rail into the stairwell drop, or turns a fall into a downhill charge; brutality is converting gravity from enemy to weapon",
+    "reaction_focus": "the winner's mounting exhaustion — heavier legs, hand on the rail, chest heaving between floors — the climb visibly costing more than the fists",
+    "core_tension": "gravity taxes every move — climb costs, falls cost more",
+    "duration_sweet_spot": "9-14s",
+    "ai_video_risk": "medium — stair geometry warps, feet miss steps, the fall's height reads flat; keep one landing per beat, anchor the rail line, show the drop's depth with a look-down before the throw",
+    "route_to": "assault-director (if one-vs-many) or mma-fight-director (if duel) + environment-designer (the stairwell)",
+    "camera_note": "high angle down the stairwell to show the drop; low angle up to show floors remaining; the exhaustion lives in the climb between exchanges",
+    "tags": [
+      "stairwell",
+      "vertical",
+      "fatigue",
+      "attrition",
+      "gravity",
+      "climb"
+    ]
+  },
+  {
+    "id": "BP-011",
+    "title": "The Beautiful Massacre",
+    "provenance": {
+      "source_type": "film",
+      "source": "the stylized one-vs-many blade-massacre tradition (theatrical katana-melee lineage; the rhythmic, bloody, choreographed slaughter)",
+      "note": "Abstracted to the engine of THEATRICAL brutality — rhythm and beauty amplifying the violence. The stylish counterpart to BP-001's ugliness. No choreography copied."
+    },
+    "fight_type": "swordfight",
+    "brutality_engine": "theatrical excess — brutality as spectacle; rhythm, arterial spray, and clean silhouette make the slaughter beautiful and therefore more shocking, not less",
+    "tempo_shape": "musical — a rhythmic, almost danced cadence of strike-turn-strike, each kill a beat in a phrase, building to a still moment amid the fallen",
+    "impact_law": "the blade lands clean and the blood is stylized (arterial arc, silhouette spray); the cuts are decisive and rhythmic, not messy; ONE fighter's grace against many falling bodies",
+    "signature_image": "a lone bladed figure at the center of a room, mid-turn, blood arcing in a clean line, bodies dropping in rhythm around them",
+    "the_turn": "the rhythm breaks for ONE harder opponent who interrupts the flow — the massacre stops being easy, and the hero must fight instead of harvest",
+    "reaction_focus": "the hero's cold composure against the theatricality of the falling — the emotional flatness making the spectacle colder",
+    "core_tension": "one against many, but stylish — dominance until the one who won't fall in rhythm",
+    "duration_sweet_spot": "8-13s",
+    "ai_video_risk": "high — multi-body choreography swaps and morphs, blood-arc timing, blade pass-through; cap simultaneous attackers at 2 in frame, one clean kill per beat, rest as depth-blurred wave, hand blood arcs to vfx-director",
+    "route_to": "assault-director (the one-vs-many spine) + cinematic-fight-director (the theatrical camera register) + vfx-director (stylized blood)",
+    "camera_note": "flowing camera that moves WITH the hero's rhythm; wide enough to read the falling bodies; a still hold on the signature frame amid the aftermath",
+    "tags": [
+      "one-vs-many",
+      "blade",
+      "stylized",
+      "theatrical",
+      "massacre",
+      "spectacle",
+      "rhythm"
+    ]
+  },
+  {
+    "id": "BP-012",
+    "title": "Running Out of Air",
+    "provenance": {
+      "source_type": "film",
+      "source": "the breath-starved combat tradition (underwater/drowning/smoke-and-gas fight lineage; the fight where oxygen is the enemy)",
+      "note": "Abstracted to the engine of OXYGEN as the third opponent. Multiple skins at different render risk — safe skins (smoke, gas, rain, mud) render now; underwater is the advanced variant for stronger models. No scene copied."
+    },
+    "fight_type": "melee_environmental",
+    "brutality_engine": "suffocation by environment — the fighter is running out of air; the enemy is only half the danger, the other half is the medium (water, smoke, gas, dust) stealing breath and slowing every movement",
+    "tempo_shape": "slow-desperate — movement is heavy and delayed, strikes land soft-then-crushing, urgency rising as air runs down; a ticking-lungs clock under every beat",
+    "impact_law": "the medium drags every motion — punches move slow then connect heavy; the struggle to BREATHE reads on the face between exchanges; the winner surfaces/escapes gasping, not triumphant",
+    "signature_image": "two fighters locked in a slow, heavy grapple in a hazed or flooded space, one clawing toward air that is just out of reach",
+    "the_turn": "the fighter uses the medium against the enemy — holds them under, drives them into the smoke/gas, denies THEM the air; brutality is weaponizing the suffocation",
+    "reaction_focus": "the desperation for air — bulging eyes, the reach for the surface/exit, the body's panic overriding the fight",
+    "core_tension": "no air — survival is timed, the enemy and the environment both trying to end you",
+    "duration_sweet_spot": "8-13s",
+    "ai_video_risk": "high for underwater (buoyancy, bubbles, hair/cloth drift, slow-mo physics all break at once) — ADVANCED, hold for stronger models; MEDIUM for smoke/gas/rain/dust skins (render now — keep haze thin at the point of contact, one air-source beat). Underwater kept in library deliberately for future use.",
+    "route_to": "mma-fight-director or weapon-fight-director + atmosphere-director (smoke/gas/dust medium) or vfx-director (water) + sound-director (muffled/held-breath audio)",
+    "camera_note": "close and heavy; slow the camera to match the medium; the reach-for-air framed against light above/exit; muffle the sound bed",
+    "tags": [
+      "breath-starved",
+      "underwater",
+      "smoke",
+      "gas",
+      "drowning",
+      "suffocation",
+      "advanced-variant"
+    ]
+  },
+  {
+    "id": "BP-013",
+    "title": "The Long Way Down",
+    "provenance": {
+      "source_type": "film",
+      "source": "the free-fall combat tradition (the fight that starts at a height and continues in mid-air toward impact; the falling-toward-the-ground clock)",
+      "note": "Abstracted to the engine of the IMPACT CLOCK — the fight has a ground rushing up at it. No sequence copied."
+    },
+    "fight_type": "melee_tactical",
+    "brutality_engine": "the impact clock — the fight is falling; the ground is a deadline; every second spent trading blows is a second closer to a lethal landing, and whoever controls the fall controls who survives it",
+    "tempo_shape": "accelerating dread — the fall speeds up, wind roars, the exchange gets more frantic as the ground nears; a hard cut-off at impact or the save",
+    "impact_law": "bodies tumble and spin — blows land while rotating, neither fighter has a stable base; the wind distorts everything; the LANDING (or the caught parachute/ledge) is the final, hardest beat",
+    "signature_image": "two figures locked together mid-fall against open sky, the ground a distant rushing patch below, both fighting AND fighting the fall",
+    "the_turn": "one fighter secures the means of survival (the parachute, the ledge, the soft landing) and denies it to the other — brutality is who gets to live through the landing",
+    "core_tension": "the ground is coming — the fight has a lethal deadline neither can ignore",
+    "duration_sweet_spot": "6-10s",
+    "ai_video_risk": "high — free-fall body physics, wind-drift, rotating camera, background parallax of rushing ground all break; keep bodies LOCKED together (one mass, easier than two), sky-heavy background, ONE rotation per beat, moderate camera (add fall-speed streak/shake in post via kinetic-camera-director)",
+    "route_to": "mma-fight-director (the grapple in the air) + kinetic-camera-director (the fall motion + impact, split-delivery post) + vfx-director (wind, clouds, ground rush) + atmosphere-director (the single downward wind vector)",
+    "camera_note": "tight on the locked bodies with sky behind; the rushing ground revealed in glimpses; fall-speed motion and the impact jolt added in post, never a Seedance fast-move",
+    "tags": [
+      "free-fall",
+      "midair",
+      "falling",
+      "impact-clock",
+      "aerial",
+      "sky"
+    ]
+  },
+  {
+    "id": "BP-014",
+    "title": "The Bending Branch",
+    "provenance": {
+      "source_type": "film",
+      "source": "the treetop/bamboo-canopy fight tradition (the weightless wire-assisted fight among springing branches high above the ground; the vertical forest duel)",
+      "note": "Abstracted to the engine of the UNSTABLE SPRINGING HEIGHT — the branch bends, launches, and never holds still. No choreography copied."
+    },
+    "fight_type": "swordfight",
+    "brutality_engine": "the springing perch — the fighting surface bends, dips, and launches the fighters; nothing holds still, every stance is temporary, and a missed grip means a long fall through the canopy",
+    "tempo_shape": "float-and-snap — long weightless glides between branches punctuated by sharp exchanges when two fighters share one bending perch; the branch's spring sets the rhythm",
+    "impact_law": "the branch reacts to force — a hard strike bends the perch and flings both; blades meet in the glide, land on the dip; a knocked fighter falls through leaves and catches a lower branch (or doesn't)",
+    "signature_image": "two figures balanced on a single thin, deeply-bowing branch high in a green canopy, blades crossed, the whole perch swaying under them",
+    "the_turn": "one fighter uses the SPRING as a weapon — times a strike to the branch's launch, or cuts the perch out from under the other; brutality is turning the unstable height lethal",
+    "reaction_focus": "the constant micro-adjustment for balance; the flash of fear on a missed footing; the weightless grace masking real danger",
+    "core_tension": "no solid ground — every stance is borrowed, a slip means the fall",
+    "duration_sweet_spot": "7-12s",
+    "ai_video_risk": "high — wire-glide weightlessness, branch-bend physics, foliage occlusion swaps, height parallax; keep TWO fighters max per branch, moderate glides (add float in post), anchor the branch line, foliage thin at the point of contact",
+    "route_to": "cinematic-fight-director (the wuxia wire register, self-owned camera) + weapon-fight-director (the blade exchange) + atmosphere-director (canopy wind through leaves) + kinetic-camera-director (the glide + spring, post)",
+    "camera_note": "wide to show the height and the bending perch; the drop below revealed through the leaves; glides are moderate in Seedance, the weightless float added in post",
+    "tags": [
+      "treetop",
+      "bamboo",
+      "canopy",
+      "wuxia",
+      "vertical",
+      "unstable",
+      "wirework",
+      "height"
+    ]
+  },
+  {
+    "id": "BP-015",
+    "title": "Dirty Ground",
+    "provenance": {
+      "source_type": "film",
+      "source": "the mud/swamp brawl tradition (the get-dirty, grip-and-drag, rag-doll fight in mud, rain, and filth; the fort-ground-in-heavy-rain melee)",
+      "note": "Abstracted to the engine of FILTH AND FOOTING — the ground itself fights both of them. No scene copied."
+    },
+    "fight_type": "mma",
+    "brutality_engine": "the treacherous ground — mud, rain, and filth rob all footing and grip; the fight becomes a desperate, slipping, rag-doll scramble where nobody can stand clean and every hold slides; the dirt is the great equalizer",
+    "tempo_shape": "slip-grind-slip — no clean strikes; the fighters slide, drag, pin in the muck, lose their grip, go down together, claw back up; heavy, ugly, exhausting, unbroken",
+    "impact_law": "mud sprays with every impact; faces get shoved into it; grips slide off wet skin; a takedown becomes a shared collapse into the filth; strikes are short and desperate because nobody has a base to throw from",
+    "signature_image": "two fighters caked head-to-toe in mud, one driving the other's face into the ground, rain hammering both, neither able to find footing",
+    "the_turn": "one fighter accepts the mud — stops fighting the ground and USES it, drags the other down into it, drowns their grip in it; brutality is embracing the filth the other still resists",
+    "reaction_focus": "the loss of all dignity and control — the slipping, the caked faces, the exhaustion of fighting the ground itself; survival stripped of any grace",
+    "core_tension": "no footing, no grip, no clean anything — the ground betrays every move",
+    "duration_sweet_spot": "8-13s",
+    "ai_video_risk": "medium — mud-spray and rain particle load, slipping foot contact, caked-face continuity across beats; lock a mud/wet ledger (they only get dirtier, never cleaner), hand rain/mud-spray to vfx-director, keep one grapple at a time",
+    "route_to": "mma-fight-director (the grappling scramble) + vfx-director (mud spray, rain) + atmosphere-director (the rain and one wind vector) + environment-designer (the muddy ground)",
+    "camera_note": "low and close to the muck; handheld intimacy; rain streaking the lens; the caked faces sold in the reaction beats; drop clean color, everything desaturated and wet",
+    "tags": [
+      "mud",
+      "swamp",
+      "rain",
+      "grappling",
+      "dirty",
+      "footing",
+      "rag-doll",
+      "survival"
+    ]
+  },
+  {
+    "id": "BP-016",
+    "title": "The Advancing Blade",
+    "provenance": {
+      "source_type": "film",
+      "source": "the lone-warrior advancing-massacre tradition (the Spartan/300-style push through a faceless enemy line; one fighter reaping a crowd as he moves forward)",
+      "note": "Abstracted to the engine of the ADVANCING HARVEST — one hero moving FORWARD through a wave, enemies as a crop not real threats. Distinct from BP-001 (cramped, defensive) and BP-011 (stylish, static). This is the engine assault-director was built for. No choreography copied."
+    },
+    "fight_type": "melee_crowd",
+    "brutality_engine": "the advancing harvest — one fighter pushes FORWARD through a faceless wave, cutting down all who come; the enemies are a crop to be reaped, not individual threats; the brutality is the relentless, unstoppable forward momentum",
+    "tempo_shape": "unbroken forward drive — no pause between kills, each enemy dispatched in one motion that flows into the next; the hero never stops moving forward; every second is a new body meeting the blade",
+    "impact_law": "one clean harvesting strike per enemy — they fall as the hero advances past them; no lingering, no duel; the wave breaks on him and he walks through it; bodies drop in his wake",
+    "signature_image": "a lone armored fighter mid-stride, blade extended through a just-fallen enemy, more faceless attackers rushing into frame from ahead, the ground behind him littered",
+    "the_turn": "the advance meets ONE enemy who doesn't fall in a single strike — the momentum stalls for a beat, the hero must actually fight, then breaks through and resumes the harvest",
+    "reaction_focus": "the hero's unbroken forward focus and economy — no wasted motion, no emotion, just the relentless advance; the faceless wave's futility against it",
+    "core_tension": "outnumbered many-to-one, but advancing — the wave is endless and he must not stop moving",
+    "duration_sweet_spot": "8-14s",
+    "ai_video_risk": "high — crowd bodies morph/merge, faces on the wave, the hero's advance stalling into a static duel; enemies MUST stay faceless and depth-blurred, cap 2 attackers clear in frame at once, one harvesting strike per beat, the hero always moving forward (never planted)",
+    "route_to": "assault-director (the advancing-harvest spine, ADVANCING PUSH mode) + weapon-fight-director or mma-fight-director (the strike register) + vfx-director (blood/impact)",
+    "camera_note": "camera moves WITH the hero's advance (lead or trail), keeping him driving forward through frame; wide enough to read the wave ahead and the fallen behind; never let the camera settle into a static two-shot duel",
+    "tags": [
+      "one-vs-many",
+      "assault",
+      "advancing",
+      "spartan",
+      "harvest",
+      "forward-momentum",
+      "faceless-wave"
+    ]
+  },
+  {
+    "id": "BP-017",
+    "title": "Hold the Doorway",
+    "provenance": {
+      "source_type": "film",
+      "source": "the chokepoint-defense tradition (one fighter funneling many attackers through a single narrow gap so numbers can't be brought to bear)",
+      "note": "Abstracted to the engine of the FUNNEL — geometry neutralizes numbers. Distinct from BP-016 (advancing) and BP-001 (trapped in a corridor); here the fighter CHOOSES the gap and holds it. No choreography copied."
+    },
+    "fight_type": "melee_crowd",
+    "brutality_engine": "the funnel — one fighter holds a narrow gap (door, gate, bridge-end, breach) where the enemy can only come one or two at a time; numbers mean nothing at the chokepoint, and the brutality is the pile of bodies stacking in the doorway",
+    "tempo_shape": "rhythmic culling — each attacker who reaches the gap is dispatched in one or two beats and the next steps over the fallen; a steady grim metronome broken only when two force the gap at once",
+    "impact_law": "the gap frames every kill — bodies drop IN the doorway and the next must climb the pile; the fighter's economy against the crowd's futility; strikes are short because the space is tight",
+    "signature_image": "a lone fighter planted in a doorway, an attacker crumpling at the threshold, more bodies stacked in the frame of the gap behind him",
+    "the_turn": "the enemy stops feeding single-file and RUSHES the gap together — the funnel breaks for a beat, the fighter is nearly overwhelmed, then re-seals it",
+    "reaction_focus": "the defender's grim economy and the growing body-pile; the attackers' hesitation as each sees the last one fall",
+    "core_tension": "outnumbered, but the geometry is his — hold the gap or be flooded",
+    "duration_sweet_spot": "8-13s",
+    "ai_video_risk": "high — crowd morph at the gap, bodies stacking continuity; keep the gap tight so only 1-2 enemies clear in frame, faceless depth-blur behind, lock a body-pile ledger",
+    "route_to": "assault-director (SURROUNDED STAND logic adapted to a held gap) + weapon-fight-director or mma-fight-director + vfx-director",
+    "camera_note": "static or slow-push camera ON the gap so the doorway frames the culling; the stacked bodies read across beats; never cut to a wide that loses the chokepoint",
+    "tags": [
+      "chokepoint",
+      "doorway",
+      "funnel",
+      "one-vs-many",
+      "hold-the-line",
+      "geometry"
+    ]
+  },
+  {
+    "id": "BP-018",
+    "title": "The Standoff Break",
+    "provenance": {
+      "source_type": "film",
+      "source": "the frozen-standoff tradition (two fighters coiled and still, the unbearable held beat before anyone moves, then the explosion of the first strike)",
+      "note": "Abstracted to the engine of the HELD SPRING — the brutality is loaded into stillness and released in one burst. No choreography copied."
+    },
+    "fight_type": "melee_tactical",
+    "brutality_engine": "the loaded stillness — the whole clip is tension held to breaking; two fighters coiled, measuring, not moving, until ONE move detonates everything at once; the brutality is the violence of the release after the wait",
+    "tempo_shape": "long-hold then explosion — most of the runtime is coiled stillness (eyes, breath, micro-shifts), then a single sudden burst of contact that resolves it fast; the wait is the content, the burst is the payoff",
+    "impact_law": "the first move lands with everything the stillness stored; no warm-up, the explosion is full-force; the loser often falls before they've fully moved",
+    "signature_image": "two fighters frozen inches apart, hands hovering, the whole world holding its breath a half-second before the first move",
+    "the_turn": "the break comes from the UNEXPECTED fighter — the one who seemed to be waiting moves first, or a feint triggers the real strike",
+    "reaction_focus": "the micro-tells before the break — a twitch, a breath, the eyes; then the shock of the sudden violence on both faces",
+    "core_tension": "one move decides it — break the stillness right and win, break it wrong and die",
+    "duration_sweet_spot": "6-9s",
+    "ai_video_risk": "medium — the held stillness renders easily (low motion), the burst must read clearly; keep the hold genuinely still, the break as ONE decisive action, add the snap in post",
+    "route_to": "weapon-fight-director or mma-fight-director + kinetic-camera-director (the burst as a post-added snap)",
+    "camera_note": "slow push-in or locked frame through the hold to build pressure; the break is a hard cut to the impact; long lens on the coiled stillness",
+    "tags": [
+      "standoff",
+      "stillness",
+      "held-tension",
+      "quick-burst",
+      "coiled"
+    ]
+  },
+  {
+    "id": "BP-019",
+    "title": "The Halted Fight",
+    "provenance": {
+      "source_type": "film",
+      "source": "the interrupted-combat tradition (a shared external danger forces both fighters to STOP and survive it together, then resume)",
+      "note": "Abstracted to the engine of the FORCED TRUCE — the environment overrides the fight and the reset makes the resumption hit harder. No scene copied."
+    },
+    "fight_type": "melee_environmental",
+    "brutality_engine": "the forced truce — mid-fight, a shared lethal danger makes both fighters instantly ALLIES in survival; they must cooperate or both die, then the fight snaps back the instant the danger passes",
+    "tempo_shape": "fight-freeze-survive-resume — a burst of combat, a sudden shared threat that halts it dead, a beat of frantic mutual survival, then the fight resumes harder for the pause",
+    "impact_law": "the danger lands its own force on both equally; during the truce there are no strikes, only survival; the resumption's first blow is harder because the rest reloaded the tension",
+    "signature_image": "two enemies clutching the same ledge as the floor gives way beneath them, killing each other forgotten for one shared breath",
+    "the_turn": "the truce ITSELF is the turn — two enemies suddenly saving each other, then the colder shock of turning on each other the instant it's safe",
+    "reaction_focus": "the flicker of forced cooperation on two enemy faces; the wary re-read as the danger passes and the fight is back on",
+    "core_tension": "the enemy is also the only one who can save you — for one beat you need the person trying to kill you",
+    "duration_sweet_spot": "9-13s",
+    "ai_video_risk": "medium — two distinct phases (fight / survive) must read; keep the halt clearly motivated by ONE visible danger, hand it to vfx/atmosphere-director, one threat event",
+    "route_to": "mma-fight-director or weapon-fight-director + atmosphere-director or vfx-director (the shared danger) + continuity-director (the two-phase state)",
+    "camera_note": "the fight is close and kinetic; the halt pulls wider to show the shared danger; back to close for the resumption",
+    "tags": [
+      "forced-truce",
+      "interrupted",
+      "shared-danger",
+      "reset",
+      "environmental"
+    ]
+  },
+  {
+    "id": "BP-020",
+    "title": "The Shifting Venue",
+    "provenance": {
+      "source_type": "film",
+      "source": "the traveling-fight tradition (a single continuous fight that moves through changing spaces, each space changing the rules)",
+      "note": "Abstracted to the engine of the MOVING STAGE — the fight relocates and each new space rewrites what's possible. No sequence copied."
+    },
+    "fight_type": "melee_environmental",
+    "brutality_engine": "the traveling brawl — the fight does not stay put; it moves through distinct spaces and each new environment changes the tools, the danger, and the tactics, so the clip keeps re-energizing as the ground under it changes",
+    "tempo_shape": "relocate-and-escalate — a burst in space one, a transition that carries the fight into space two, a new burst with new hazards; momentum never resets, the venue does",
+    "impact_law": "each space lands its own kind of hit — one crushes, one drops, one traps; the transition between spaces is itself a violent beat",
+    "signature_image": "a fight crashing through a wall from one room into another, both fighters mid-fall between two worlds",
+    "the_turn": "the fight arrives in a space that favors the LOSING fighter — the relocation flips who's winning because the new environment suits them",
+    "reaction_focus": "both fighters re-reading each new space fast; the scramble to weaponize the new environment before the other does",
+    "core_tension": "the ground keeps changing — every new space is a new set of rules and dangers",
+    "duration_sweet_spot": "10-14s",
+    "ai_video_risk": "high — multiple environments strain consistency, transitions warp; keep to TWO spaces max for a short clip, one clean transition, hand each space to environment-designer, anchor the fighters hard across the change",
+    "route_to": "mma-fight-director or weapon-fight-director + environment-designer (both spaces + the transition) + continuity-director (state across the move)",
+    "camera_note": "the transition is the hero shot — follow the fight THROUGH the change; each space gets its own camera energy",
+    "tags": [
+      "traveling",
+      "shifting-venue",
+      "relocate",
+      "multi-space",
+      "transition"
+    ]
+  },
+  {
+    "id": "BP-021",
+    "title": "The Live Hazard",
+    "provenance": {
+      "source_type": "film",
+      "source": "the arena-with-a-third-danger tradition (a fight staged around an ever-present lethal element that can kill either fighter)",
+      "note": "Abstracted to the engine of the THIRD KILLER — a lethal environmental element threatens both, and using it is the finish. No scene copied."
+    },
+    "fight_type": "melee_tactical",
+    "brutality_engine": "the third killer — the arena holds a lethal element (beast, lava, blades, drop, fire) that threatens BOTH fighters constantly; the fight is partly about not dying to the hazard and partly about feeding the other fighter TO it",
+    "tempo_shape": "circle-the-danger — the fighters maneuver around the hazard, each trying to position the other into it while avoiding it themselves; tension spikes each time someone nears the killing element",
+    "impact_law": "the hazard is the hardest hit in the clip — a fighter driven into it is the finish; near-misses with it sell the constant danger between exchanges",
+    "signature_image": "two fighters locked at the very edge of a pit of fire, each straining to shove the other into it",
+    "the_turn": "the fight stops being about the two fighters and becomes about the hazard — one commits to driving the other into it, and it works or backfires",
+    "reaction_focus": "the flicker of fear each time a fighter is forced toward the hazard; the calculation of positioning the enemy into it",
+    "core_tension": "the room can kill you at any second — the enemy AND the arena both want you dead",
+    "duration_sweet_spot": "8-13s",
+    "ai_video_risk": "high — the hazard is a heavy render on top of two-body combat; keep it mostly at frame edge, one clear near-miss and one finish, hand it to vfx-director, don't render hazard + two fighters all sharp at once",
+    "route_to": "weapon-fight-director or mma-fight-director + vfx-director (the hazard) + atmosphere-director (heat/fire field if applicable)",
+    "camera_note": "frame the hazard in every shot so the danger is always present; the finish drives the loser toward/into it; wide enough to hold both fighters and the killing element",
+    "tags": [
+      "live-hazard",
+      "arena",
+      "third-danger",
+      "environmental-kill",
+      "fire",
+      "lava"
+    ]
+  },
+  {
+    "id": "BP-022",
+    "title": "The Trapped Blade",
+    "provenance": {
+      "source_type": "film",
+      "source": "the impossible-corner tradition (a fighter starts pinned in a hopeless position and must fight OUT)",
+      "note": "Abstracted to the engine of the ESCAPE FROM ZERO — the fight starts already lost and the brutality is clawing out. No scene copied."
+    },
+    "fight_type": "melee_tactical",
+    "brutality_engine": "escape from zero — the fighter opens in a hopeless position (surrounded with a hostage, cornered, blade at their throat) and the entire clip is the violent improvised break OUT of it; the brutality is that it should be unsurvivable",
+    "tempo_shape": "trapped-then-burst — a held beat of the hopeless position, then a sudden violent break that turns the disadvantage into the first strike, then a hard scramble to daylight",
+    "impact_law": "the escape's first move is the hardest — turning the held blade, breaking the grip; every following hit is a desperate clearing strike toward the exit",
+    "signature_image": "a fighter with a blade at their throat, an instant before they turn it, surrounded by more than they could ever beat",
+    "the_turn": "the position the fighter is TRAPPED in becomes the weapon — the held knife, the pinning grip, the blocking bodies get turned into the means of escape",
+    "reaction_focus": "the captor's confidence collapsing as the 'helpless' fighter detonates; the trapped fighter's shift from stillness to explosive violence",
+    "core_tension": "already cornered, already losing — one impossible break-out or death",
+    "duration_sweet_spot": "7-11s",
+    "ai_video_risk": "medium — the reversal-from-pinned must read clearly; keep the opening position held and legible, the break as ONE decisive turn, don't blur who holds whom",
+    "route_to": "mma-fight-director or weapon-fight-director (tactical register) + continuity-director (the pinned-to-free state change)",
+    "camera_note": "tight and cramped on the trapped position to sell the hopelessness; the break opens the frame; the scramble to the exit drives the camera with the fighter",
+    "tags": [
+      "trapped",
+      "hostage",
+      "cornered",
+      "escape",
+      "break-out"
+    ]
+  },
+  {
+    "id": "BP-023",
+    "title": "The Swing",
+    "provenance": {
+      "source_type": "film",
+      "source": "the momentum-reversal tradition (the villain dominates, the hero is beaten to the brink, then a miraculous recovery swings it back — the crowd-roar law)",
+      "note": "Abstracted to the core LAW of fight drama — swing the outcome so the crowd goes 'oh no' then 'YES'. A tempo/structure engine layerable on any fight type. No scene copied."
+    },
+    "fight_type": "any",
+    "brutality_engine": "the momentum swing — the fight visibly changes hands: one fighter dominates and nearly finishes the other, the loser is on the brink, then a single turn swings all the momentum back; the brutality is how close to death the winner came first",
+    "tempo_shape": "dominate-collapse-recover — one-sided punishment, the near-finish, then the recovery burst that reverses it; the low point must feel like real defeat for the swing to land",
+    "impact_law": "the punishment phase lands hard and accumulates (the hero visibly losing); the recovery's first clean hit is the loudest moment because it arrives when defeat looked certain",
+    "signature_image": "a fighter on their knees, beaten and bloody, catching the incoming blow at the last second — the exact frame the fight turns",
+    "the_turn": "the swing IS the pattern — the exact instant momentum changes hands, sold by the dominant fighter's shock that their beaten opponent is suddenly winning",
+    "reaction_focus": "the winner's toll from the punishment they survived; the loser's disbelief as their sure victory evaporates",
+    "core_tension": "losing badly, one turn from defeat — the recovery has to come now or never",
+    "duration_sweet_spot": "8-13s",
+    "ai_video_risk": "medium — the two phases (losing / recovering) must read as a reversal; make the low point visibly one-sided, the recovery a distinct decisive turn; damage ledger so the winner stays visibly hurt",
+    "route_to": "mma-fight-director or any fight specialist (layer this structure on top) + tempo-director (phase timing)",
+    "camera_note": "the punishment phase keeps the hero low in frame/on the ground; the recovery rises with them; the swing beat opens to a clean hard angle",
+    "tags": [
+      "momentum",
+      "reversal",
+      "comeback",
+      "swing",
+      "structure",
+      "near-defeat"
+    ]
+  },
+  {
+    "id": "BP-024",
+    "title": "The One Punch",
+    "provenance": {
+      "source_type": "film",
+      "source": "the single-decisive-strike tradition (a long still build of reading, then ONE strike ends the entire fight)",
+      "note": "Abstracted to the engine of the ECONOMY OF ONE — the whole clip loads a single strike. No scene copied."
+    },
+    "fight_type": "any",
+    "brutality_engine": "the single strike — the fight is not an exchange; it is a long read and a single perfect fight-ending blow; the brutality is the finality, that one correct strike was all it took",
+    "tempo_shape": "read-then-end — most of the runtime is the measure (circling, reading, a feint), then ONE strike that ends everything with total finality; almost no back-and-forth",
+    "impact_law": "the single strike lands with absolute weight and the fight is instantly over; the economy sells the power more than a flurry would",
+    "signature_image": "two still figures, one already falling, the other's single strike only just returning to guard — the whole fight in one blow",
+    "the_turn": "the read pays off — the fighter sees the ONE opening and takes it; the turn is the instant of recognition before the strike",
+    "reaction_focus": "the loser's face in the frozen instant of realization, before they fall — they know it's over before their body does",
+    "core_tension": "one opening, one strike — read it right or lose everything",
+    "duration_sweet_spot": "6-9s",
+    "ai_video_risk": "low — mostly low-motion read plus one clean strike, easy to render; keep the build genuinely still, the strike singular and full-force, hold on the frozen aftermath",
+    "route_to": "weapon-fight-director or mma-fight-director + tempo-director (the long-read-short-strike timing) + emotion-director (the read, the recognition)",
+    "camera_note": "long-lens on the read to compress and isolate; the strike is a hard cut to full-frame impact; hold the aftermath one beat too long",
+    "tags": [
+      "one-punch",
+      "single-strike",
+      "economy",
+      "finality",
+      "read"
+    ]
+  },
+  {
+    "id": "BP-025",
+    "title": "The Mismatch",
+    "provenance": {
+      "source_type": "film",
+      "source": "the incompatible-styles tradition (two fighters whose styles can't read each other — one is fighting the wrong fight)",
+      "note": "Abstracted to the engine of the WRONG FIGHT — one fighter's system fails against a system it can't parse. No scene copied."
+    },
+    "fight_type": "any",
+    "brutality_engine": "the wrong fight — two fighters run incompatible systems, and one keeps applying rules that don't work; the brutality is watching a skilled fighter's whole method fail because they're fighting the wrong kind of opponent",
+    "tempo_shape": "confident-confused-corrected — the mismatched fighter attacks confidently on their own logic, it doesn't land, confusion sets in, then either they adapt or they're finished by the system they couldn't read",
+    "impact_law": "the mismatched strikes fail in telling ways — a technique that should work slides off, a committed attack meets an answer from a different rulebook; the winning system's hits land clean because the loser defended the wrong threat",
+    "signature_image": "a skilled fighter's confident strike sliding harmlessly off an answer from a system they can't read, confusion breaking on their face",
+    "the_turn": "the moment the losing fighter realizes their whole approach is wrong — abandon it and adapt (and survive), or double down (and lose)",
+    "reaction_focus": "the dawning confusion of the fighter whose method isn't working; the calm of the fighter running the system that reads the other",
+    "core_tension": "your skill is real but it's the wrong skill for this enemy — adapt or the mismatch kills you",
+    "duration_sweet_spot": "8-12s",
+    "ai_video_risk": "medium — the 'system failing' must read through clear cause-effect; show techniques that visibly DON'T work, one clear adaptation-or-death beat",
+    "route_to": "weapon-fight-director or mma-fight-director + emotion-director (the confusion, the recognition)",
+    "camera_note": "clear coverage so the audience reads WHY strikes fail; the losing fighter framed to show their confidence draining beat by beat",
+    "tags": [
+      "mismatch",
+      "incompatible-styles",
+      "wrong-fight",
+      "adaptation"
+    ]
+  },
+  {
+    "id": "BP-026",
+    "title": "The Mirror",
+    "provenance": {
+      "source_type": "film",
+      "source": "the equal-double tradition (a fight between two fighters of identical skill — fearful symmetry, the mirror-match)",
+      "note": "Abstracted to the engine of PERFECT SYMMETRY — every move answered by its equal, the win is the tiny break in the mirror. No scene copied."
+    },
+    "fight_type": "any",
+    "brutality_engine": "perfect symmetry — the two fighters are equals, mirror images; every strike is met by its twin, every counter countered, and the brutality is the escalating frustration of a fight where nothing lands until one hair-thin asymmetry breaks it",
+    "tempo_shape": "matched-escalation — exchanges that mirror each other precisely, faster and faster, neither gaining, until the symmetry cracks on one micro-difference and the fight resolves in an instant",
+    "impact_law": "for most of the clip strikes are DEFLECTED in mirrored pairs (block-on-block, blade-on-blade); the one hit that finally lands, when the mirror breaks, carries all the stored tension",
+    "signature_image": "two identical fighters mid-exchange in perfect symmetry, every line of their bodies mirrored, blades crossed at the exact center",
+    "the_turn": "the mirror cracks — one fighter finds the single thing the other can't answer, and the perfect symmetry collapses into a finish",
+    "reaction_focus": "the identical concentration on both faces; the shared frustration of being perfectly matched; the flicker when one finds the edge",
+    "core_tension": "your enemy is your equal in every way — victory is one invisible difference or nothing",
+    "duration_sweet_spot": "7-11s",
+    "ai_video_risk": "medium — mirrored choreography risks the two fighters visually merging; make them clearly distinct (anchors), the mirroring in their MOVES not their look, one clean asymmetry-break",
+    "route_to": "cinematic-fight-director (the matched-phrase exchange) or weapon-fight-director + continuity-director (keep the two distinct)",
+    "camera_note": "symmetrical framing (the two balanced in frame) through the mirror; the break is where the composition finally tilts to one",
+    "tags": [
+      "mirror-match",
+      "symmetry",
+      "equals",
+      "double",
+      "fearful-symmetry"
+    ]
+  },
+  {
+    "id": "BP-027",
+    "title": "The Wager Turned Real",
+    "provenance": {
+      "source_type": "film",
+      "source": "the friendly-fight-goes-real tradition (a spar, a bet, a show fight that curdles into genuine violence when a line is crossed)",
+      "note": "Abstracted to the engine of the CROSSED LINE — the shift from play to real is the whole brutality. No scene copied."
+    },
+    "fight_type": "any",
+    "brutality_engine": "the crossed line — the fight starts as play (spar, bet, showmanship) and something crosses a line and it becomes REAL; the brutality is the tonal snap from light to lethal, and both fighters feeling it change",
+    "tempo_shape": "playful-then-real — loose, light, showy exchanges early (both smiling, testing), a triggering moment (a cheap shot, an insult, real blood), then the tone drops and the same movements turn genuinely violent",
+    "impact_law": "the early hits are pulled/light and read as play; after the line is crossed the SAME kind of strike suddenly lands with real intent and real damage — the contrast sells the shift",
+    "signature_image": "two fighters who were smiling a second ago, the smile just gone from both faces as the spar turns real",
+    "the_turn": "the exact moment it stops being a game — a beat both fighters register, faces changing from sport to danger",
+    "reaction_focus": "the tonal snap on both faces — the smile dying, the recognition that this is real now",
+    "core_tension": "it was supposed to be a game — now it's your life, and you both know it turned",
+    "duration_sweet_spot": "8-12s",
+    "ai_video_risk": "medium — the tonal shift must read on the faces and in the strike intensity; keep early beats visibly loose, post-line beats visibly harder; emotion-director owns the face-turn",
+    "route_to": "mma-fight-director or weapon-fight-director + emotion-director (the tonal snap) + tempo-director",
+    "camera_note": "light and open framing early (both fighters comfortable); tighten and harden after the line; the turn beat holds on the changing faces",
+    "tags": [
+      "wager",
+      "spar-turned-real",
+      "crossed-line",
+      "tonal-shift"
+    ]
+  },
+  {
+    "id": "BP-028",
+    "title": "The Quick Draw",
+    "provenance": {
+      "source_type": "film",
+      "source": "the western-duel tradition (two fighters, total stillness, the whole thing decided in the instant of who moves first and cleanest)",
+      "note": "Abstracted to the engine of the FIRST MOVE — stillness then a single simultaneous resolution. Distinct from BP-018 (which explodes into an exchange); here it's over in the draw itself. No scene copied."
+    },
+    "fight_type": "gunfight",
+    "brutality_engine": "the draw — two fighters face off in total stillness and the entire fight is the single instant of drawing and firing; whoever is faster and cleaner lives; the brutality is the compression of a whole life-or-death into one second of motion",
+    "tempo_shape": "stillness-draw-resolution — a long held standoff (eyes, hands near weapons, the wait), then the draw: near-simultaneous, and the resolution is instant — one stands, one falls",
+    "impact_law": "the draw and the hit are almost the same frame; the loser often fires late or not at all; the fallen body and the standing shooter tell the whole result in one still image",
+    "signature_image": "two figures at distance in total stillness, hands at their weapons, the instant before the draw decides everything",
+    "the_turn": "the draw itself — a flinch, a tell, who committed first; often the one who waited longest and moved cleanest wins",
+    "reaction_focus": "the held breath before, the single flinch of the draw, the frozen result — one standing, one falling",
+    "core_tension": "one draw decides everything — faster and cleaner, or dead",
+    "duration_sweet_spot": "6-9s",
+    "ai_video_risk": "medium — the stillness renders easily, the draw must be crisp and readable; keep the hold genuinely still, the draw as ONE fast motion (add the snap in post), the muzzle flash to vfx-director",
+    "route_to": "blocking-director (the standoff staging, the draw) + vfx-director (muzzle flash) + kinetic-camera-director (the draw snap, post)",
+    "camera_note": "long static hold on the two figures (wide, the space between them charged); hard cut to the draw and the result; the classic low-angle on the standing survivor",
+    "tags": [
+      "quick-draw",
+      "western",
+      "standoff",
+      "draw",
+      "first-move"
+    ]
+  },
+  {
+    "id": "BP-029",
+    "title": "The Reluctant Fighter",
+    "provenance": {
+      "source_type": "film",
+      "source": "the holding-back tradition (a fighter who does not want to fight, pulls strikes, tries to end it without harm — until forced to fully engage)",
+      "note": "Abstracted to the engine of WITHHELD POWER — a fighter refusing their own capacity until forced to unleash it. No scene copied."
+    },
+    "fight_type": "any",
+    "brutality_engine": "withheld power — one fighter is clearly holding back, refusing to fully commit, defending and de-escalating rather than winning; the brutality is delayed, then devastating, when they finally stop holding back",
+    "tempo_shape": "restraint-then-release — the reluctant fighter defends, deflects, absorbs, taking damage rather than dealing it; a breaking point forces full commitment; the release is short and overwhelming because it was held so long",
+    "impact_law": "the restrained beats show the fighter ABSORBING and redirecting, not striking; the release lands with everything withheld, ending the fight fast once the fighter finally commits",
+    "signature_image": "a fighter absorbing blow after blow with lowered hands, refusing to strike back — until the frame where that changes",
+    "the_turn": "the breaking point — the exact thing that makes the reluctant fighter stop holding back (a wound, a threat to someone else, a line crossed); the release is the turn",
+    "reaction_focus": "the visible restraint and its cost; the moment the restraint drops and something colder takes over",
+    "core_tension": "you're stronger than you're allowing yourself to be — hold back and lose, or unleash and become what you didn't want to",
+    "duration_sweet_spot": "8-13s",
+    "ai_video_risk": "medium — the 'holding back' must read as a choice, not weakness; show deflection and absorption clearly early, the release as a distinct escalation",
+    "route_to": "mma-fight-director or weapon-fight-director + emotion-director (the restraint and the break) + tempo-director",
+    "camera_note": "the restraint phase framed to show the fighter giving ground on purpose; the release opens up and hardens; the breaking-point beat holds on the decision",
+    "tags": [
+      "reluctant",
+      "holding-back",
+      "withheld",
+      "restraint",
+      "unleash"
+    ]
+  },
+  {
+    "id": "BP-030",
+    "title": "Berserker Grief",
+    "provenance": {
+      "source_type": "film",
+      "source": "the rage-and-tears tradition (a fighter overtaken by grief or fury fights sloppily, overwhelmingly, emotion overriding skill)",
+      "note": "Abstracted to the engine of EMOTION OVERRIDING SKILL — raw feeling makes the fighter both more dangerous and more vulnerable. No scene copied."
+    },
+    "fight_type": "any",
+    "brutality_engine": "emotion over skill — grief or rage floods the fighter; they fight harder, wilder, more brutally but sloppily, technique dissolving into raw aggression; the brutality is that they'll destroy themselves as readily as the enemy",
+    "tempo_shape": "flooding escalation — the emotion builds and the fighting gets progressively wilder, heavier, less controlled; strikes come in overwhelming waves with no defense, the fighter absorbing hits they don't feel because the grief drowns the pain",
+    "impact_law": "strikes land with reckless un-pulled force (and the fighter takes hits carelessly in return); the ugliness and abandon sell the emotion; tears, screaming, blind fury as they hammer the enemy past the point of stopping",
+    "signature_image": "a fighter hammering an enemy with tears streaming and teeth bared, past all technique, past all self-preservation",
+    "the_turn": "the emotion peaks — either it burns out and leaves the fighter hollow and exposed, or it carries them through to a brutal joyless finish",
+    "reaction_focus": "the tears and rage on the fighter's face; the enemy's fear at facing someone who has stopped caring about their own safety",
+    "core_tension": "you're drowning in grief and it's making you both deadlier and defenceless — the feeling wins the fight or destroys you",
+    "duration_sweet_spot": "8-13s",
+    "ai_video_risk": "medium — the emotional face (tears + fury) plus wild motion; emotion-director owns the face, keep the wildness readable not chaotic-blur, one clear burn-out or finish",
+    "route_to": "mma-fight-director or weapon-fight-director + emotion-director (the grief/rage flood — the core of this one) + tempo-director",
+    "camera_note": "handheld intimacy to match the loss of control; close on the streaming furious face; the wildness in the body, the grief in the eyes",
+    "tags": [
+      "berserker",
+      "grief",
+      "rage",
+      "emotion-over-skill",
+      "fury"
+    ]
+  },
+  {
+    "id": "BP-031",
+    "title": "Brother Against Brother",
+    "provenance": {
+      "source_type": "film",
+      "source": "the intimate-enemy tradition (two people who love each other forced to fight — the choke-and-plead — where every blow carries the relationship and the win is grief)",
+      "note": "Abstracted to the engine of LOVE AND VIOLENCE FUSED — a fight between people who don't want to hurt each other and can't stop. No scene copied."
+    },
+    "fight_type": "any",
+    "brutality_engine": "love fused with violence — the two fighters share a bond (brothers, old friends, family) and every strike is soaked in that history; the brutality is emotional, not physical — winning means hurting someone you love, and the victory is grief",
+    "tempo_shape": "escalating anguish — the fight builds not toward dominance but toward emotional submission; strikes are real but the faces plead; it climaxes not in a knockout but in one breaking and begging, the other unable to let go",
+    "impact_law": "the physical blows are secondary to the emotional ones; the decisive 'strike' is often a hold, a plea, a moment where one could finish and can't; contact carries apology, not just force",
+    "signature_image": "one fighter holding another in a finishing grip, unable to complete it, both faces broken with grief instead of triumph",
+    "the_turn": "the win is refused or grieved — one fighter gets the finishing position and, instead of triumph, breaks down; the submission is emotional",
+    "reaction_focus": "both faces carrying the love through the violence; the anguish of the one who has to win; the surrender that is also forgiveness",
+    "core_tension": "you have to beat someone you love — and winning will break you both",
+    "duration_sweet_spot": "9-14s",
+    "ai_video_risk": "medium — this lives or dies on the faces; emotion-director is the lead skill here, the physical fight is the vehicle; keep strikes real but let the faces carry it",
+    "route_to": "mma-fight-director or weapon-fight-director + emotion-director (the LEAD — love-through-violence) + dialogue-scene-director (if there are pleas) + tempo-director",
+    "camera_note": "close on the faces throughout — the relationship is the scene; the climax holds on the breaking, pleading, or surrendering face, not the winning blow",
+    "tags": [
+      "brother-vs-brother",
+      "intimate-enemy",
+      "love-and-violence",
+      "grief",
+      "bond"
+    ]
+  },
+  {
+    "id": "BP-032",
+    "title": "The Protector",
+    "provenance": {
+      "source_type": "film",
+      "source": "the shield-someone tradition (a fighter who cannot advance because they must stay between the enemy and someone vulnerable behind them)",
+      "note": "Abstracted to the engine of the ROOTED DEFENSE — the fighter's freedom is gone, they must hold a position to protect another. No scene copied."
+    },
+    "fight_type": "any",
+    "brutality_engine": "the rooted defense — the fighter can't move freely because someone vulnerable is behind them; every choice is constrained by the need to stay between that person and harm; the brutality is fighting with your options amputated, taking hits you could dodge because dodging exposes who you protect",
+    "tempo_shape": "hold-and-absorb — the fighter plants between threat and protected, unable to advance or flee; they absorb and deflect, buying time, taking damage a free fighter would slip; the pressure builds as they tire and the enemy probes for the angle around them",
+    "impact_law": "the fighter takes hits they could avoid because avoiding means exposing the protected; strikes are defensive, redirecting the threat away from the vulnerable one; the body used as a literal shield",
+    "signature_image": "a fighter planted and bloodied between the enemy and a small figure cowering behind them, taking a hit they could have slipped",
+    "the_turn": "the enemy goes for the protected person directly — the fighter must make an impossible choice or find one desperate way to cover both",
+    "reaction_focus": "the split attention — the fighter watching the enemy AND the person behind them; the vulnerable one's fear; the exhaustion of a defense that can't end",
+    "core_tension": "you can't fight freely — someone helpless is behind you and every move must keep them safe first",
+    "duration_sweet_spot": "8-13s",
+    "ai_video_risk": "medium — the spatial relationship (fighter between enemy and protected) must stay clear; staging-director locks the three positions, keep the protected visible behind, the fighter rooted",
+    "route_to": "mma-fight-director or weapon-fight-director + staging-director (the three-position lock) + emotion-director (the split fear) + continuity-director",
+    "camera_note": "framing that keeps the protected person in shot behind the fighter so the stakes are always visible; the fighter's rooted stance emphasized; the enemy circling for the angle",
+    "tags": [
+      "protector",
+      "rooted-defense",
+      "shield-someone",
+      "guarding",
+      "sacrifice"
+    ]
+  },
+  {
+    "id": "BP-033",
+    "title": "Tranquil Fury",
+    "provenance": {
+      "source_type": "film",
+      "source": "the cold-calm tradition (the opposite of berserker — a fighter driven past rage into a frightening precise calm, dismantling the enemy without heat)",
+      "note": "Abstracted to the engine of the COLD CENTER — total emotional control as the most frightening state. The counterpart to BP-030. No scene copied."
+    },
+    "fight_type": "any",
+    "brutality_engine": "the cold center — the fighter has passed through rage into a terrifying calm; no wasted emotion, no wild swings, just precise unhurried merciless dismantling; the brutality is the absence of feeling, the sense that nothing will stop this",
+    "tempo_shape": "measured inevitability — an even unhurried tempo that never spikes; each strike deliberate and landing exactly where intended; the calm never breaks, which is what makes it frightening — the enemy's panic against the fighter's stillness",
+    "impact_law": "every strike is precise and economical, placed not thrown; the fighter's flat affect against the target's growing desperation; damage accumulates methodically, without heat",
+    "signature_image": "a fighter's flat calm face in tight frame while the enemy in the background comes apart with panic",
+    "the_turn": "the enemy tries to provoke or rattle the calm and CAN'T — the failure to break the fighter's composure is the moment they realize they're finished",
+    "reaction_focus": "the fighter's flat controlled face against the enemy's rising panic — the emotional gap IS the brutality",
+    "core_tension": "your enemy has stopped feeling anything — no rage to exploit, no opening, just cold precision coming for you",
+    "duration_sweet_spot": "7-12s",
+    "ai_video_risk": "low — mostly controlled deliberate motion, easy to render clean; keep the fighter's affect flat and the strikes precise, the enemy carries all the emotion",
+    "route_to": "weapon-fight-director or mma-fight-director + emotion-director (the flat affect vs the panic) + tempo-director (the even unspiking pace)",
+    "camera_note": "steady controlled camera matching the fighter's calm — never shaky; long lens on the flat face; the contrast with the enemy's desperation carried in coverage",
+    "tags": [
+      "tranquil-fury",
+      "cold-calm",
+      "precision",
+      "merciless",
+      "stillness"
+    ]
+  },
+  {
+    "id": "BP-034",
+    "title": "The Mercy Kill",
+    "provenance": {
+      "source_type": "film",
+      "source": "the fight-nobody-wants tradition (a fight that must end in a death neither fighter truly wants — ending in grief not triumph)",
+      "note": "Abstracted to the engine of the UNWANTED FINISH — the winner takes no joy, the kill is a burden. No scene copied."
+    },
+    "fight_type": "any",
+    "brutality_engine": "the unwanted finish — the fight must end in a killing that the winner does not want to do (duty, mercy, no other choice); the brutality is the weight of it, the fight fought toward an ending both dread",
+    "tempo_shape": "reluctant-inevitable — the fight moves toward a conclusion both fighters can feel coming and neither celebrates; the pace is heavy, almost mournful; the finish, when it comes, is quiet and costs the winner something",
+    "impact_law": "the finishing blow is delivered without triumph — slow, deliberate, grieved; the winner may look away, hesitate, or hold the fallen; the contact carries sorrow not victory",
+    "signature_image": "a fighter delivering the final blow slowly, looking away, no victory anywhere in their face",
+    "the_turn": "the hesitation before the finish — the winner has the moment and almost can't take it; the turn is the choice to do the necessary terrible thing",
+    "reaction_focus": "the winner's grief in the act of winning; the loser's acceptance; the absence of any triumph in the finish",
+    "core_tension": "this has to end in a death you don't want — winning is the thing you'll carry",
+    "duration_sweet_spot": "8-13s",
+    "ai_video_risk": "medium — the tone (grief, not triumph) must carry; emotion-director owns the weight, keep the finish slow and quiet, hold on the winner's cost",
+    "route_to": "weapon-fight-director or mma-fight-director + emotion-director (the grief of winning) + tempo-director (the heavy mournful pace)",
+    "camera_note": "the pace and framing mournful, not kinetic; the finish is quiet and held; the last image is the winner's face, not the victory",
+    "tags": [
+      "mercy-kill",
+      "unwanted-finish",
+      "grief",
+      "duty",
+      "no-triumph"
+    ]
+  },
+  {
+    "id": "BP-035",
+    "title": "The Disarm",
+    "provenance": {
+      "source_type": "film",
+      "source": "the lost-weapon tradition (a fighter loses their weapon mid-fight and must survive the gap before they're finished)",
+      "note": "Abstracted to the engine of the SUDDEN DISADVANTAGE — the fight pivots on one fighter suddenly having nothing. No scene copied."
+    },
+    "fight_type": "any",
+    "brutality_engine": "the sudden disadvantage — a fighter loses their weapon (knocked away, broken, dropped) and the fight pivots instantly; now armed-vs-unarmed, the disarmed one must survive the gap by any means; the brutality is the vulnerability of the empty hand against steel",
+    "tempo_shape": "loss-scramble-recover — a clean exchange, the disarm (weapon flies/breaks), a desperate defensive scramble by the disarmed fighter, then either recovering a weapon or turning it bare-handed",
+    "impact_law": "the disarm is a sharp beat (the weapon spinning away, breaking); the armed fighter presses the advantage with real threat; the disarmed one's defense is desperate and close; the recovery is the turn",
+    "signature_image": "a fighter's blade spinning away out of frame as the enemy's steel comes for the now-empty hand",
+    "the_turn": "the disarmed fighter turns the disadvantage — closes inside the weapon's range where it's useless, disarms the other in return, or reaches the fallen blade at the last instant",
+    "reaction_focus": "the vulnerability of the empty-handed fighter; the armed one's confidence; the desperate calculation to close the gap or reach a weapon",
+    "core_tension": "your weapon is gone and theirs isn't — survive the gap or die on their blade",
+    "duration_sweet_spot": "7-11s",
+    "ai_video_risk": "medium — the weapon-state (who's armed) must stay crystal clear; continuity-director tracks the weapon, one disarm beat, clear armed/unarmed staging",
+    "route_to": "weapon-fight-director (the LEAD — armed vs disarmed) + mma-fight-director (the bare-handed scramble) + continuity-director (weapon tracking)",
+    "camera_note": "the disarm is a hero beat (follow the weapon spinning away); the armed-vs-unarmed imbalance framed clearly; the recovery dive/turn is the climax shot",
+    "tags": [
+      "disarm",
+      "lost-weapon",
+      "armed-vs-unarmed",
+      "improvise",
+      "recover"
+    ]
+  },
+  {
+    "id": "BP-036",
+    "title": "Dirty Survival",
+    "provenance": {
+      "source_type": "film",
+      "source": "the untrained-desperate tradition (a fighter with no real skill surviving on instinct and dirty tactics — chaos as the weapon)",
+      "note": "Abstracted to the engine of the UNTRAINED SURVIVOR — no technique, just desperate ugliness that's unpredictable precisely because it breaks the rules. No scene copied."
+    },
+    "fight_type": "mma",
+    "brutality_engine": "the untrained survivor — one fighter has no real training and survives on instinct and dirty tactics (eye-gouge, bite, hair-pull, headbutt, anything to hand); the brutality is the ugliness and unpredictability — a skilled fighter can't read someone with no system, only desperation",
+    "tempo_shape": "chaotic-desperate — no clean phases, no technique; wild scrappy survival-driven flailing that occasionally lands something ugly and effective; exhausting, graceless, unpredictable; the untrained fighter tires fast but is dangerous precisely because they break every rule",
+    "impact_law": "strikes are ugly and improvised (thumb to eye, teeth, a headbutt, a grabbed object); nothing is clean; the effective hits are cheap and desperate; damage on both sides is messy",
+    "signature_image": "an untrained fighter's thumb driving into an eye, all desperation and no technique, the trained opponent recoiling",
+    "the_turn": "the dirty tactic that works — the untrained fighter does the one unthinkable rule-breaking thing a trained opponent never defended against, and it turns the fight",
+    "reaction_focus": "the desperation and fear of the untrained fighter; the trained opponent's frustration at facing someone with no readable system; survival stripped of any grace",
+    "core_tension": "you have no skill, only desperation — fight ugly and dirty or you don't walk away",
+    "duration_sweet_spot": "7-12s",
+    "ai_video_risk": "medium — the 'ugly and untrained' must read as chaotic-but-clear, not just blur; keep each dirty tactic legible, one clear rule-breaking turn, damage ledger both sides",
+    "route_to": "mma-fight-director (brawl/untrained register) + emotion-director (the desperation) + tempo-director",
+    "camera_note": "handheld and close to match the chaos; the ugly tactics framed clearly enough to land; the exhaustion and fear on the untrained face",
+    "tags": [
+      "dirty-fighting",
+      "untrained",
+      "desperate",
+      "survival",
+      "chaotic"
+    ]
+  },
+  {
+    "id": "BP-037",
+    "title": "The Weapon Swap",
+    "provenance": {
+      "source_type": "film",
+      "source": "the mid-fight-exchange tradition (fighters lose, trade, or pick up each other's weapons mid-fight — the fight re-tooling itself)",
+      "note": "Abstracted to the engine of the CHANGING TOOLS — the fight's weapons keep shifting, and each swap rewrites the range and the threat. No scene copied."
+    },
+    "fight_type": "weaponfight",
+    "brutality_engine": "the changing tools — weapons are lost, grabbed, traded, and picked up mid-fight, so the range and threat keep changing; a fighter who loses their blade takes the enemy's or picks up a fallen one, and each swap resets what kind of fight it is",
+    "tempo_shape": "swap-and-shift — an exchange with one weapon set, a disarm or grab that changes the weapons, a new exchange under the new tools; the fight re-tools two or three times, each swap a mini-reset that re-energizes the clip",
+    "impact_law": "each swap is a distinct beat (a weapon knocked away and snatched, a blade traded in a bind); the new weapon immediately changes the striking — a long weapon becomes short, an edge becomes a point; contact reflects the new tool each time",
+    "signature_image": "two fighters mid-bind as a blade changes hands between them, the fight re-tooling in a single frame",
+    "the_turn": "the decisive swap — one fighter ends up with the weapon that wins (reach, edge, the enemy's own blade turned back on them)",
+    "reaction_focus": "the scramble and calculation each time the weapons change; the adaptation to a new tool mid-fight",
+    "core_tension": "the weapons keep changing hands — whoever adapts to the new tool fastest controls the fight",
+    "duration_sweet_spot": "8-12s",
+    "ai_video_risk": "high — multiple weapons changing hands strains continuity badly; continuity-director tracks every weapon's location and holder, keep to TWO swaps max, each swap a clear discrete beat, anchor the weapons",
+    "route_to": "weapon-fight-director (the LEAD) + continuity-director (weapon tracking — critical here) + tempo-director",
+    "camera_note": "each swap is a hero beat (follow the weapon changing hands); the new tool's range framed clearly after each change",
+    "tags": [
+      "weapon-swap",
+      "weapon-exchange",
+      "changing-tools",
+      "re-tool"
+    ]
+  },
+  {
+    "id": "BP-038",
+    "title": "First Blood",
+    "provenance": {
+      "source_type": "film",
+      "source": "the feel-out tradition (the probing opening where fighters test range and timing, and the first to land clean sets the whole tone)",
+      "note": "Abstracted to the engine of the DECISIVE OPENING — the first clean hit is the psychological hinge the rest of the fight swings on. No scene copied."
+    },
+    "fight_type": "any",
+    "brutality_engine": "the decisive opening — the fight is mostly a careful feel-out (range-finding, feints, probes) and the first fighter to land clean seizes a psychological and physical edge that shapes everything after; the brutality is how much one early hit costs",
+    "tempo_shape": "probe-then-first-blood — cautious testing, feints, measuring, near-misses that build tension; then ONE fighter lands the first clean strike, and the fight's whole momentum tilts; a short aftermath shows the edge that first hit bought",
+    "impact_law": "the early beats are near-misses and glancing tests (contact tentative, blocked, grazing); the first-blood strike lands clean and DRAWS the first real damage — the visual of first blood is the hinge; the fighter who drew it presses, the one who bled is now behind",
+    "signature_image": "the first clean cut of the fight opening a line of blood, both fighters registering that the balance just shifted",
+    "the_turn": "first blood itself is the turn — the instant one fighter lands clean, the psychological balance flips, and the bleeding fighter must fight from behind",
+    "reaction_focus": "the caution and calculation of the feel-out; the small shock of the first clean hit; the shift in both fighters once blood is drawn",
+    "core_tension": "the first clean hit decides who's ahead — draw first blood or spend the rest of the fight behind",
+    "duration_sweet_spot": "7-11s",
+    "ai_video_risk": "low-medium — mostly controlled feel-out plus one clean strike; keep the probes tentative and readable, the first-blood hit distinctly cleaner than everything before it",
+    "route_to": "weapon-fight-director or mma-fight-director + tempo-director (the probe-then-strike timing) + emotion-director (the shift on first blood)",
+    "camera_note": "long-lens on the measuring feel-out to build tension; the first-blood strike is the first hard cut to clean impact; hold on the drawn blood and the shift it causes",
+    "tags": [
+      "first-blood",
+      "feel-out",
+      "probe",
+      "decisive-opening",
+      "measure"
+    ]
+  }
+]

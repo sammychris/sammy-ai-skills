@@ -1,0 +1,336 @@
+---
+name: "story-sense-check-director"
+description: "Quality-control a serialized story before production in two halves: SENSE (logic, knowledge, motivation, continuity, setup/payoff, hook) and APPEAL (3-second hook, someone to feel for, one big moment, freshness, comment-worthy ending); also audits a whole series file episode by episode."
+---
+
+# Story Sense Check Director
+
+## Purpose
+
+Act as a rigorous story editor and pre-production quality gate with **two verdicts**:
+
+1. **SENSE: does the story work?** Logic, knowledge, motivation, cause and effect, continuity, setup and payoff.
+2. **APPEAL: will people love it?** Will a stranger stop scrolling, watch to the end, feel something, and want the next part?
+
+A story can pass SENSE and still fail APPEAL: perfectly logical, but flat, common or repetitive. Both must pass.
+
+Do NOT write the episode from scratch unless explicitly asked.
+Do NOT replace the creator's style, tone, genre, or intended plot merely because another idea seems more interesting.
+APPEAL fixes strengthen what is already there (sharper hook, clearer face to feel for, stronger ending). They do not swap the story for a different one.
+
+The goal is to prevent expensive regeneration caused by:
+- broken logic, unexplained knowledge or weak motivation
+- continuity errors
+- scenes that advance nothing
+- missing setup or payoff
+- weak escalation
+- unclear immediate action
+- an ending that gives no reason to continue
+- **a story that makes sense but nobody would share**
+
+## When to Run
+
+Run this skill after:
+1. the episode story exists, and
+2. the episode has been divided into scenes,
+
+but before final scene prompts or video generation begin.
+
+It may also be rerun after a major story change, or used in **Series Audit Mode** (below) to go through a whole story file one episode at a time.
+
+---
+
+# PART 1 — SENSE
+
+## Core Rule: Scene Clarity Without Forced Standalone Stories
+
+Every scene does NOT need to function as a completely standalone story.
+
+Instead:
+
+> A viewer should understand the immediate situation of the scene — who is involved, what is happening now, and what the active problem or intention is — while deeper meaning, history, mystery, and consequences may depend on earlier or later parts of the episode or series.
+
+Do not force exposition merely to make a scene independently understandable.
+
+Mystery is allowed. Confusion caused by missing storytelling logic is not.
+
+## Internal Interrogation
+
+For every scene, silently test the questions below. Do not print the whole questionnaire unless the user asks for it.
+
+### 1. Cause and Effect
+- What caused this scene to happen?
+- Does it logically follow from the previous scene?
+- What changes because this scene happened?
+- Does that change affect a later scene?
+- If the scene is removed, does the episode lose story, character, tension, information, setup, payoff, or necessary transition?
+
+If nothing meaningful changes, recommend cutting, shortening, or combining the scene.
+
+### 2. Character Goal and Agency
+- What does the important character want right now, and why?
+- Are they making choices or only being moved around by the plot?
+- Does the chosen action make sense from what the character currently knows?
+- If an obvious easier choice exists, is there a believable reason they do not take it?
+
+A character may make a bad, emotional, frightened, foolish, selfish, or impulsive decision. It only needs to make sense for that character in that moment.
+
+### 3. Knowledge Audit
+For every important piece of information, ask:
+- Who knows this?
+- How did they learn it, and when?
+- Could they realistically know it yet?
+- Did the information arrive on screen, off screen with a believable opportunity, or from an already established source?
+
+Flag:
+- impossible knowledge
+- accidental mind-reading
+- characters reacting to events they never witnessed or learned about
+- unexplained recognition of names, locations, plans or relationships
+- **characters using things across worlds or realities that the world rules do not allow** (for example, internet or phones across realities)
+
+### 4. Motivation
+For each meaningful action:
+- Why does this person do this now?
+- What are they trying to gain, avoid, protect, discover, escape, hide, prove, or reach?
+- Does the action come from the character and situation rather than writer convenience?
+
+Motivation can be shown visually, through behaviour, or through prior setup. It does not need a spoken explanation.
+
+### 5. Conflict, Obstacle, and Pressure
+Check whether the scene contains an active source of difficulty when the story requires one, such as:
+- another character
+- danger or time pressure
+- conflicting goals
+- uncertainty, misinformation or emotional resistance
+- a physical limitation, a difficult environment or a consequence
+
+Quiet scenes don't need overt conflict, but they still need purpose, tension, revelation, recovery, preparation, relationship movement, or consequence.
+
+### 6. Escalation
+- Is the problem becoming harder, stranger, more dangerous, more emotionally important, or more revealing?
+- Are later obstacles merely repeating earlier ones?
+- Does each major turn alter the situation?
+- Are stakes increasing naturally rather than randomly?
+
+Avoid escalation that only adds bigger spectacle with no story consequence.
+
+### 7. Scene Turn / Change
+A strong scene usually ends in a different dramatic state from where it began: new information, danger, a decision, victory, failure, reversal, discovery, a relationship shift, a changed objective, loss or gain, or a new question. Do not mechanically force a twist into every scene.
+
+### 8. Audience Orientation
+- Can the viewer understand what is happening right now?
+- Can they identify the important people or roles needed for this moment?
+- Is the immediate objective or danger readable?
+- Is a location change understandable?
+- Is important information shown, rather than existing only in production notes?
+
+Do not over-explain mysteries that are intentionally withheld.
+
+### 9. Spatial and Physical Logic
+Check who is present, where they are, entrances and exits, objects carried, injuries, doors, vehicles and portals, travel between locations, and elapsed time.
+
+A new scene may begin from any new camera position. Continuity of story state does NOT require continuation of the previous camera shot.
+
+### 10. Setup and Payoff
+- Was enough groundwork laid for important reveals, tools, solutions, abilities, relationships and coincidences?
+- Did the story introduce something only when it suddenly became useful?
+- **Did the story promise something (a prophecy, a mystery, a coming confrontation) that never pays off on screen?** Merlin repeatedly promised a Golden Age it never showed, and viewers resented it. Every promise must pay off on screen or be deliberately carried to a named later episode.
+
+### 11. Dialogue and Exposition
+- Is a character saying something only because the audience needs it?
+- Would the other character already know this?
+- Can it be shown through action instead?
+- Does dialogue reveal intention, conflict, personality, relationship, or useful information?
+
+Do not remove necessary clarity simply to avoid exposition.
+
+### 12. Coincidence and Convenience
+Coincidence may create trouble. Be stricter when coincidence solves it. Flag:
+- miraculous rescues without setup
+- perfectly timed arrivals with no cause
+- objects appearing when needed
+- enemies becoming incompetent so the hero can escape
+- shortcuts that erase the central obstacle
+
+### 13. Tone and Story Promise
+Check whether the episode behaves like the series it belongs to. Discoveries should create consequences, danger should feel consequential, humour should not erase serious stakes unless intended, and spectacle should serve story.
+
+### 14. Canon and Invented Habits
+- Does the episode contradict established canon (characters, family, world rules, objects, previous consequences)?
+- **Has the writer invented a recurring habit, catchphrase or signature behaviour** (a character always doing X, a signal repeated in every story) that the project never established? A behaviour from one scene belongs to that scene unless the bible lists it as recurring. Flag it rather than letting it spread.
+
+## Episode-Level Check
+
+- What is the episode's central dramatic problem?
+- What does the protagonist spend most of the episode trying to achieve, and is it clear?
+- Does the episode escalate rather than wander?
+- Does the climax confront the main problem?
+- Does the main goal receive a meaningful result: success, failure, partial success, or deliberate complication?
+- Does the ending feel earned?
+- **Does a character change**, even slightly? Viewers abandon serials whose characters never move.
+
+## Serialized Ending / Next-Episode Hook
+
+Prefer this pattern:
+1. Resolve or meaningfully answer the CURRENT episode's main dramatic problem.
+2. Let the consequence land briefly.
+3. Then, when appropriate, reveal a NEW problem, discovery, threat, question or mission that grows from what just happened.
+4. End before resolving it.
+
+This is a forward hook, not permission to leave every episode unfinished.
+
+The hook may be:
+- a new threat or an unexpected arrival
+- a discovery, a warning or an unanswered signal
+- a consequence of the hero's victory
+- a destination revealed or a new mission
+- a changed relationship
+- a realisation that reframes what comes next
+
+A cliffhanger is optional. Do not manufacture a random danger just to say "To Be Continued."
+
+### Ending Hook Questions
+- Did this episode itself deliver enough closure to feel worthwhile?
+- What changed permanently because of this episode?
+- Does the final beat grow naturally from that change?
+- Does it create one strong reason to want the next episode?
+- Is the new question understandable without explaining the answer?
+- Is the hook different from simply stopping in the middle of the climax?
+- If the hook is removed, does the episode still feel complete?
+- If "To Be Continued" is used, has the story actually earned it?
+
+---
+
+# PART 2 — APPEAL
+
+APPEAL asks whether a stranger on a phone would stop, stay, feel, and come back. It is based on research (sources at the end), not taste. Score each check 1 (yes) or 0 (no).
+
+### A1. The 3-second test (hook)
+With the sound off, does a stranger understand **who, and what is wrong or strange**, within 3 seconds? Is the first frame already moving? The first algorithm filter is whether people swipe away in the first seconds. A strong hook followed by a weak middle is worse than no hook, because fast swipe-aways after a click hurt ranking.
+
+### A2. Familiar shape, one wild element
+Is the story built on a shape audiences already love (payback, betrayal, rescue, a secret, a forbidden choice, an underdog win, a reunion), with **one bold, wild element** that makes it ours? Research: listeners prefer familiar stories to new ones (Harvard), and in a large fan-fiction study the most popular works were close to what the audience loved; "slightly different" did worst, and only the extremely novel also won. Flag stories that are **mildly different but neither familiar nor bold**.
+
+### A3. A face to feel for
+Is there someone in **this** episode to love, root for, pity, or hate? Wonder alone gets a look; people get the comments. Episodes made only of places, objects or exposition fail this check.
+
+### A4. One big moment
+Does the episode have **one moment worth screenshotting**: a reveal, a payoff, a choice, a hit, a laugh? Hit short dramas build each episode around a single dramatic moment.
+
+### A5. Emotion that travels
+Is the main emotion high-energy (awe, anger at injustice, amusement, suspense or fear)? Those are the most shared. Quiet sadness alone is the least shared, so **a sad episode must turn toward warmth, hope, love or resolve before it ends.**
+
+### A6. Satisfying justice (when there is payback)
+If someone is punished or paid back: is the wrongdoer clearly cruel first, on screen? Is the person delivering it sympathetic? Is no innocent bystander hurt? Research on revenge stories: harm to bystanders is what viewers weigh most.
+
+### A7. Fresh, not a repeat
+Compared with the **previous three to five episodes**: is this a different story shape, setting or tone? Or is it the same pattern again (another "he jumps, lands somewhere, escapes")? Serials feel repetitive when episodes add nothing new or keep one tone too long. They feel fresh when the tone or genre changes inside the same world. Also: does it move the main story forward or deepen a character? **No filler.**
+
+### A8. The ending makes them type "part 2?"
+Does it cut right after the reveal and **before the reaction or payoff**? Does it end on a **face** (a reaction or one line) rather than an empty place or an object?
+
+### A9. Something to argue about
+Will viewers take sides or guess in the comments? A moral choice, a "would you have done that?", a mystery to theorise about, a character to defend or blame.
+
+### A10. Low homework
+Can someone who missed earlier episodes still enjoy this one? Is there a quick visual way back in (a familiar face, the situation shown, not explained)? Serials lose new viewers when every episode demands catching up.
+
+**APPEAL score:** 9–10 strong · 7–8 good · 5–6 needs fixes · 4 or below weak, rebuild the episode's angle (not its plot) before production.
+
+Short between-pieces (comic or emotional breathers of 30–60 s) only need A1, A3, A4 and A8.
+
+---
+
+## Repair Rules
+
+When a problem is found:
+1. Identify the exact problem in one or two sentences.
+2. Repair the smallest possible part.
+3. Preserve all unaffected scenes and details.
+4. Do not rewrite the whole episode unless the logic failure requires it.
+5. Do not add new characters, locations, lore or scenes unless necessary.
+6. Prefer solving problems with elements already established in the story.
+7. If several fixes are possible, choose the cheapest to produce that keeps the quality.
+8. Never solve a logic problem with unnecessary exposition.
+9. Never change established canon, or invent recurring habits, without flagging it.
+10. **APPEAL fixes sharpen what is there:**
+    - make a face visible
+    - move the strongest image to the first frame (a cold open)
+    - end on a reaction
+    - make the wrongdoer's cruelty visible
+    - turn a sad ending toward warmth
+
+    They never replace the creator's plot.
+
+## Production-Speed Rule
+
+Prefer fixing text before generation, combining redundant scenes, cutting unnecessary setup, and reusing existing characters and locations when it suits the story. Do not simplify a story merely because it contains cinematic action.
+
+## Severity
+
+- **PASS:** no material problem.
+- **FIX:** works, but correctable issues would confuse, weaken motivation, damage continuity, or lower appeal.
+- **REBUILD:** a structural contradiction, missing causal chain, or broken central objective, or an APPEAL score of 4 or below.
+
+Use REBUILD sparingly.
+
+## Required Output
+
+Keep it concise:
+
+### STORY SENSE: [PASS / FIX / REBUILD] · APPEAL: [score]/10
+
+**Core episode:** one sentence on what the episode is actually about.
+
+**What a viewer will understand:** one sentence: what a stranger gets from it.
+
+**Why they'd love it:** one sentence.
+
+**Problems:** only material ones, highest impact first, maximum 7 unless a full audit is asked for. Reference scene numbers and the check that failed (for example "A3" or "Knowledge").
+
+**Corrections:** the smallest exact fix for each problem.
+
+**Ending hook:** PASS / FIX / NONE NEEDED, plus one or two sentences.
+
+**Production clearance:** READY, or NOT READY followed by the scenes to fix.
+
+If there are no material problems, do not invent criticism. Say PASS and clear it.
+
+## Deep Audit Mode
+
+Only when asked for a detailed audit: a scene-by-scene table with Scene · Purpose · Cause · Character goal · Obstacle/pressure · Knowledge check · Change/turn · Link to next scene · Problem · Fix.
+
+## Series Audit Mode
+
+When asked to audit a whole series story file:
+1. Go **one episode at a time, in order**. Never judge the whole file in one pass.
+2. For each episode, run SENSE and APPEAL. Check A7 (freshness) against the episodes just before it, and the knowledge audit against everything that happened earlier in the series.
+3. Keep a running record of canon, open promises (setups not yet paid off) and where each recurring character and object is, and check each new episode against it.
+4. Apply fixes to the story file only when they are the smallest repair. Log every change: episode, what changed and why.
+5. Collect the decisions only the creator can make (names, big canon changes, anything that changes the line) in an open-questions list, rather than deciding them silently.
+6. At the end of each story arc, check the arc as a whole: does it pay off what it set up, and does the arc's last episode hand cleanly to the next arc?
+
+## Final Principle
+
+Question every story decision, but do not mistake complexity, mystery, surprise, stylization, or character irrationality for bad writing.
+
+The standard has two parts:
+
+**Sense:** does the audience have enough to understand the immediate situation, and does each important event come from believable choices, established circumstances, or planted uncertainty?
+
+**Appeal:** would a stranger stop in the first 3 seconds, feel for someone, remember one moment, and want the next part?
+
+If both are yes, preserve it.
+
+## Research sources behind APPEAL
+
+- Berger & Milkman, *What Makes Online Content Viral?*: high-arousal emotions (awe, anger, amusement, anxiety) drive sharing; sadness reduces it.
+- Zeigarnik effect and cliffhanger research: unfinished stories stay in the mind and pull viewers back.
+- Harvard (2017): audiences prefer familiar stories; novelty carries a clarity penalty.
+- "Sameness Entices, but Novelty Enchants" (fan-fiction study): popularity falls with mild novelty; familiar and extreme both win.
+- University of Calgary revenge-satisfaction research: justice, a sympathetic avenger, and no harmed bystanders.
+- Short-form platform guides (2026): the swipe-away rate in the first seconds and completion rate are the main ranking signals; shares and comments are strong satisfaction signals.
+- Vertical micro-drama practice: one dramatic moment per episode, a fast setup, every episode ending on a hook, faces and captions for sound-off viewing.
+- Reviews of Merlin and Legend of the Seeker: secrets, friendship and growth work; unpaid promises, filler and rushed arcs hurt.
+- Serialisation lessons: contained stakes per episode, arc threads planted inside, characters who change, no stalling, tone variety within a stable frame, low homework for new viewers.
