@@ -282,3 +282,70 @@ None yet.
 - Claude's NEW additions awaiting approval: cold open on "Never", hallway light callback, grey hoodie, Kev's "That's the girl you called your sister", Imani invites both to her birthday.
 - Next: Sammy approves the story, then build (style, character sheets, prop sheets, 8 places).
 - Dec 2 (later): world section redone in 25 THAT WAS THEN\STORY.md — 8 places was too few for a 25–30 min story; now 22 places, their own spots (late-night diner booth, his car by the river), each person's weekly routine and friends' spots, 12 small moments, places that return changed.
+
+### 2026-12-06 — 25 THAT WAS THEN: story approved, build done
+- Sammy approved the story ("Approve, start build").
+- `25 THAT WAS THEN\BUILD.md` written. LENS real-film look (photoreal live-action warm romance, like The Photograph / Love Jones; no film names inside prompts). Colour by part (cold rain, golden years, plum and neon podcast, faded silence, flash-white launch, night blue). Signature = honey amber, only the hallway lamp (his in Part 1, switched on alone in Part 7, hers at the kiss in Part 8; she bought the same lamp).
+- 12 character sheets: Marcus, Marcus at university, Marcus outfits (podcast, site, football, final night), Nadia, Nadia at university (braids, rain-night coat), Nadia outfits (podcast clay pink, launch white suit, birthday wine-red, home cream), Dre, Tasha, Imani, Kev, THE PEOPLE AROUND THEM (investor, athlete, Marcus's date, diner waitress), THE FAMILY (her dad for the funeral photo, aunt, uncle). Outfit and university sheets use `Reference: MARCUS - 1.jpg` / `NADIA - 1.jpg`.
+- Prop sheets: each named person's THINGS, the grey hoodie (all views), the hallway lamp (all views, lit/unlit), the small things; vehicle sheet for Marcus's dark-grey SUV.
+- 9 location pages, 22 places (+ map views from above); 4 lighting images (blocks start with LIGHTING IMAGE so Run Images skips them until Sammy says go).
+- Sammy approved the honey-amber signature, Marcus never moving flat, Nadia's brand colours white + clay pink, the four outfits each, and the two group sheets (Dec 6). The whole build is approved; only final names and title are open.
+- MARCUS and NADIA made (Mage). First MARCUS save was a wrong picture (a woman in a red jumper; Run Images took the wrong history picture), moved to `images\old\wrong picture`, remade fine. Sammy skipped the Seedance test and said run everything: full job started Dec 6 07:14 (29 pictures: 19 Mage ~798 credits, 10 Hailuo ~40). Lighting images not included (after places are approved).
+- **4K from now on (Sammy, Dec 6):** Seedream 5.5 now has 4K and it's cheap (also on Dreamina and CapCut). Rule (Sammy corrected): 4K only for pages that get cut (Names: line or Size: 4K), single sheets stay 2K; Run Images sets the size per picture (backup `run before size per picture.js`), sites.json default 2K. Run Images also got a `"resolution": "4K"` job option (saves as "<name> (4K)", 2K kept; backup `run before 4K.js`). Queued after the 2K run: all 9 #25 location pages again at 4K.
+- **Checked Dec 6:** all 12 character sheets right (right people, faces match across views, outfits as written). 4K worked (pages 2880 px vs 2048; strips clearly sharper, e.g. diner booth 2368 vs 1664 wide); use the "(4K)" place strips. To fix: car sheet (no back view, two near-same front views, a car badge), Apple logos on Dre's and Tasha's phones, Imani's ID card face up with writing, writing on the diner menus (THE SMALL THINGS), Adidas stripes on the athlete; people in THE CLUB, THE LAUNCH STAGE and THE TV STUDIO (4K) and a few at the brunch; the "from above" diner, studio and patio are high angles, not true maps; WORLD 2 4K couldn't attach its reference (looks consistent anyway). 2K places still in the folder beside the 4K ones.
+- **Fixed Dec 6 (all on Seedream 5.5 / Mage, Sammy: never 5.0 for these):** car (4 clean views, no badge), Dre's/Tasha's phones (no logo), Imani's card (blank), small things (plain red menus), people around them (4K, plain tracksuit; investor, date and waitress have new faces), new WORLD 10 page (4K) with the club, launch stage, TV studio and brunch spot clear of people, cut under the same "(4K)" names. Old versions in `images\old\before fixes`. Mage credits so far about 1,638, Hailuo 40. Every #25 picture now checked and right.
+- **Lighting images Dec 6:** made as WORLD 11–14 (Mage, 2K, each with its 4K place attached). Hallway, diner booth and her door are good; draft lighting locks for those three are in BUILD.md section 7. The podcast one came out with no reference attached (a different room, an "ON AIR" sign and a poster with writing); moved to `old\before fixes`, prompt tightened (NO FILTER the only writing), redo running. The missed references (WORLD 2 4K, WORLD 13) were from Sammy clicking the page during the run, not a Run Images bug. Note: the hallway lighting image shows brick walls where the 4K hallway strip has cream plaster; it is used for light only.
+- Podcast lighting redo is right (reference attached; NO FILTER the only writing); its lock is written. **All 4 lighting images and locks for #25 are done.** Mage credits used about 1,848, Hailuo 40.
+- Next for #25: Sammy's call (Seedance test of Marcus and Nadia, or scene work in December). Reference attaching works: the two failures were Sammy clicking the page by mistake during the run (not a bug). Old 2K places (50 files) moved to `images\old\2K places` with Sammy's OK. Seedance test of Marcus/Nadia: later (Sammy). **Run Images batch mode (Dec 6):** sets of up to 4 prompts sent back to back on Mage, one wait per set; a picture waits only if its reference isn't made yet. Tested (red chair, blue car, green tree at 1K: each under its own name), now the default. 05 THE LONG ARRIVAL checked Dec 6: every picture in its BUILD is made (the only unmade block, the first KAEL'S GLIDER, was replaced by KAEL'S GLIDER, ALL VIEWS). Then: check Seedance takes the 4K files (Picture Desk can shrink them), then lighting images.
+
+## 2026-12-06 — 06 THE DISPOSER pictures
+- **Style (Sammy, after `06 THE DISPOSER/STYLE RESEARCH.md`):** the film name goes in every prompt. Real world = "in the style of DreamWorks' Puss in Boots: The Last Wish"; dream = "in the style of the Spot from Sony's Spider-Man: Across the Spider-Verse". Mr. Sideways stays a flat black paper cut-out with no film name. Old build: `BUILD before film style.md`.
+- **Build updated:** 8 character sheets (incl. LILY, SCHOOL), 5 prop sheets (a THINGS sheet per person, plus LILY'S DRAWINGS at 4K), 4 location pages at 4K (cut into 12 places), WORLD 5 (house returned), and 3 lighting images (WORLD 6–8).
+- **All 21 made and checked** on Mage 5.5: about 882 credits, plus about 400 for 9 remakes and 84 for 2 re-remakes. Old versions are in `images/old/before fixes`.
+- **Lessons:**
+  - The film name can leak (a Puss in Boots drawing appeared on Lily's sketch pad).
+  - Without a room reference, the film name pulls towards castles and cottages.
+  - "Nothing yellow" must be written on every person (clips, badges and pins came out yellow).
+- **Tool lessons:**
+  - Picture Desk strips save into `images/` (not `cut panels`), padded with grey bars.
+  - A strip with bars used as a reference makes the generator copy the bars. Use a bar-free copy, `<PLACE> (ref).jpg`; VALE BEDROOM and THE KITCHEN have one.
+  - Fix this in Run Images later (cut strips without bars, or make a ref copy automatically).
+- **Small things left for Sammy to judge:**
+  - Mr. Sideways is still about normal height.
+  - Drawing 3 has yellow-lit windows.
+  - Lily's bedroom drawings have small yellow suns.
+  - The kitchen morning light (WORLD 7) was made without a reference but matches well.
+- **Next:**
+  - The 3 lighting locks are written (draft) in the Disposer BUILD.md.
+  - Then the next anthology's pictures.
+
+## 2026-12-06 — 07 BROTHERS pictures
+- **Style:** gritty 2D anime "in the style of Megalobox" in every prompt (Sammy). Old build kept as `BUILD before Megalobox.md`.
+- **Made (Seedream 5.5, Mage, 1134 credits):** 15 sheets (Titan + street, Showman + robe/street/young, boys, mother, Pops, Dorian, crew, opponents, 4 things sheets), 5 location pages cut into 17 strips, the empty arena, the present-day garage remake (WORLD 11), 4 lighting images. Lighting locks drafted in BUILD.md.
+- **The boys sheet was blocked by Seedream's minor filter;** Sammy made it on Mango 4. Prompt rewritten (no ages, no body words, fully dressed) in case it's needed again.
+- **Hand fixes (no remake, Sammy's way):** CHAMP letters off Showman's trunks; generator writing painted out of 5 strips; fight-hall pads blackened; apartment throw recoloured gold. Originals in `images\old\before fixes`. Use the strips, not the pages (pages still show the writing).
+- **Lesson:** location pages invent signs and banners. Next time add "no signs, no banners, no posters, no writing anywhere" to every place prompt.
+- **Small items for Sammy:** the mother's skin is lighter than her sons' and her background is white; the boys look a bit older than planned; the present-day garage window has a faint blue night tint.
+
+## 2026-12-06 — 08 NIGHT FALCON pictures
+- **Style:** painterly 3D "in the style of Predator: Killer of Killers" (Arcane-like painted look), with "The film's look only: no creature, no alien." Falcon red is the only red. Old build kept as `BUILD before film style.md`.
+- **All 24 made (Seedream 5.5, Mage):** 12 character and things sheets, the falcon and jet sheets, 4 location pages cut into 11 strips, 4 lighting images. Lighting locks drafted in BUILD.md.
+- **Set 1 timed out and every later name slid**, so Claude renamed each file by what's in it and recut the strips (wrong cuts in `images\old\before fixes`). LENA and DEZ were made but never saved: Sammy downloaded them from his Mage history. LENA PILOT/INJURED were remade with her reference.
+- **The family sheet passed Seedream's minor filter** with the safe wording (no ages, fully dressed).
+- **Hand fix:** the red call button on the hospital wall turned grey (strip, ref, page, lighting image).
+- **Open for Sammy:** the falcon-sheet helmet is a full-face design, but Lena's pilot sheet shows an open-face helmet; pick which is canon before the cockpit clips. The mother's photo dress is terracotta with a fringed pattern (allowed palette, but a strong costume look).
+- **Run Images to fix later:** one timed-out set shifts every later name; it should match by the order it sent, not the newest pictures.
+- **Later the same day (Sammy):** the 3 lighting pictures that copied their places were deleted (only the cockpit on fire kept). NO lighting pictures any more: the light goes in the video prompt; a place at two times = two panels on its location page. The lens skill was changed and pushed to github.com/sammychris/sammy-ai-skills. Helmet: keep LENA, PILOT as it is (Sammy).
+
+## 2026-12-06 — 09 THE MONEY WAS ALREADY SPENT pictures
+- **Style:** comic-book look "in the style of Spider-Man: Into the Spider-Verse", with "no Spider-Man, no superheroes, no masks, no webs". Old build: `BUILD before film style.md`.
+- **12 pictures, about 504 Mage credits, all right first time:** 6 crew sheets, THE PEOPLE AROUND THEM (stranger, clerk, bus driver, landlord), THE CAR, THE SMALL THINGS, 3 location pages cut into 10 places (city by day; the crew's house with the same yard at night and in the morning; the road). No lighting pictures.
+- **Hand fixes:** "MILES" off Milo's jacket, shoe logos, stray yellow (impound car, road lines). Light-skinned Lucky, stranger and landlord kept (global Nigerian story).
+- **Lead renamed Tobi → Chidi** (Sammy's pick; no Yoruba names in any story). Invented country, never called Nigeria; Arcane-style mix of accents.
+
+## 2026-12-06 — 10 HALF TRUTH pictures
+- **Style:** painterly 3D "in the style of The Wild Robot", guard "no robots, no wild animals, no forest island". Every person: nothing bright blue, no writing on clothes. Old build: `BUILD before film style.md`.
+- **12 pictures, all checked and right:** 7 character sheets + THE PEOPLE AROUND THEM (truck driver, gardener); THE SMALL THINGS (10 items, the 4 one-item sheets merged in); 3 location pages cut into 11 places: THE TWO HALVES (East street, sealed well, West bank, flooded house), THE BRIDGE (the Seam morning / trucks at night / Seam at dusk from one angle, Wren's room), THE HILL (road, garden and reservoir, study). No lighting pictures. No hand fixes needed.
+- **Remakes (about 126 credits on top of 462 Mage + 4 Hailuo):** THE SMALL THINGS (first went to Hailuo 5.0 because the box lacked `Site: mage`: PROP and VEHICLE sheets need that line, only CHARACTER/CREATURE/WORLD go to Mage by default); BEE (Mage blocked her twice as a minor; passed with a long-sleeved ankle-length smock and sandals); THE BRIDGE (first had a canal down the street and blue sea; reworded "dry cobbles, no water in the street, black river far below").
+- **Run Images trouble:** when a set comes back short ("only 3 of 4"), Sammy clicks Skip, then the made pictures are pulled from Mage history (`fetch_latest` job) or downloaded by Sammy, and Claude names them by looking. The fetch job hung once; downloading by hand was faster. Old/wrong versions are in `10 HALF TRUTH\images\old\`.
+- **Note:** the Man on the Hill came out with a short beard (not in the build); kept.
