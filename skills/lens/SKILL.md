@@ -1,6 +1,6 @@
 ---
 name: "lens"
-description: "Lens and light layer for Sammy's film images and Seedance prompts: character sheets, location images, lighting images and video prompts, in a real-film look or an animation look chosen from the episode's style."
+description: "Lens and light layer for Sammy's film images and Seedance prompts: character sheets, location images and video prompts (never lighting images), in a real-film look or an animation look chosen from the episode's style."
 ---
 
 # LENS
@@ -20,7 +20,7 @@ LENS is a layer on top of Sammy's existing skills. It never replaces them.
 - The scene's key light and focus intent come from staging-director when it has run; the final shot choices come from blocking-director. LENS follows them and adds the lens and light wording.
 - When something is already decided upstream, LENS uses that decision and only adds what is missing.
 
-LENS runs in four places only: character sheets, location images, lighting images, and Seedance video prompts. It does not run during story, world or editing work.
+LENS runs in three places only: character sheets, location images, and Seedance video prompts. It never makes lighting images (Sammy, Dec 6 2026). It does not run during story, world or editing work.
 
 ## Step 1: choose the look
 
@@ -33,7 +33,7 @@ Say in one line which look you chose and why, then work one stage at a time.
 
 ## Start every job by asking
 
-- What are we making: a character sheet, a location image, a lighting image, or a Seedance video prompt?
+- What are we making: a character sheet, a location image, or a Seedance video prompt?
 - Which episode and scene: the story passage, mood, time of day, and the main light source in the world.
 - Which references already exist (sheets, places, approved frames)?
 
@@ -44,7 +44,7 @@ Write prompts in English. Describe the look in plain visual words, never camera,
 **Sheets**
 - Get each sheet in one or two generations. Every extra edit softens the image and the softness carries into the video. For a costume change, make a fresh sheet of the same pose instead of editing the edit.
 - The face close-up matters most. Get it right first; the body views can be redone.
-- Light sheets evenly; the drama comes later from the lighting images.
+- Light sheets evenly; the drama comes later from the light written in the video prompt.
 - Before approving a sheet, run one or two short Seedance tests. About half of sheets that look fine as stills break in motion (proportions, muddy texture).
 - Face close-ups go on the same sheet as the body views (Sammy's rule).
 
@@ -125,16 +125,14 @@ Realistic physics: [haze / dust / rain backlit in visible streaks].
 The place shown by itself, ready for the characters. 16:9 widescreen.
 ```
 
-## STAGE 3: lighting image prompt, and the lighting lock
+## STAGE 3: the lighting lock (words only, never a lighting image)
 
-```
-Lighting reference image of [place], in the episode's style. A hard directional [warm / cool] main light from [direction] raking across [surfaces]; a strong [colour] back light rimming [edges]; deep shadow on the [side] holding readable texture; [practicals] as small warm accents; [haze or steam] catching the light in visible shafts. The main light from beyond the subject, the camera on the shadow side. High contrast, low-key exposure, natural material colour. The same lens look as the location images. The place shown by itself. 16:9 widescreen.
-```
+**Never make lighting images (Sammy, Dec 6 2026).** They came out as copies of the place pictures, looked worse than the wide location strips, and wasted his credits. The light lives in the video prompt as words; the wide location strip is the only place picture attached.
+- If a place truly changes look (for example a cockpit on fire, a room after a blast), make that state one more panel on the episode's location page, generated with the other panels. Or let the video carry the change from the prompt.
+- If the story shows the same place at two times of day, put both on the location page from the start: the same place description as two panels, one "morning", one "evening" (other panels on the page add more of the environment). Never a separate or later picture for it, and never a version whose light matches another.
+- Keep the wide landscape strip pages (several places stacked on one 16:9 page): Sammy's preferred place format.
 
-**The lighting lock** (one lighting image alone drifts from shot to shot):
-1. Sammy shares the approved lighting images for a place (up to about 20).
-2. Write one short block describing what they share: the main light's source and direction, colour temperatures, contrast, shadow depth, rim, haze, practicals, and, written positively, what the light always stays (for example "the light always stays cold blue moonlight with deep shadow").
-3. Test it with the images across 5 to 10 generations, tighten whatever drifts, then use it word for word in every prompt for that place.
+**The lighting lock:** read the place picture, then write one short block: the main light's source and direction, colour temperatures, contrast, shadow depth, rim, haze, practicals, and, written positively, what the light always stays (for example "the light always stays cold blue moonlight with deep shadow"). Use it word for word in every video prompt for that place, and tighten whatever drifts after the first test clips.
 
 ## STAGE 4: the Seedance prompt layer
 
@@ -142,7 +140,6 @@ Add these to the scene prompt that seedance-director compiles. Keep the scene's 
 - **Reference lines.** Tag every image in attach order, each with one line saying exactly what to take from it:
   - @Image1, [character]: face and costume exactly as shown, throughout.
   - @Image2, location image: the set and the lens look; the framing follows this prompt.
-  - @Image3, lighting image: light direction, colour and contrast; the composition follows this prompt.
 - You can take one slice of an image: only the light, only the blocking, only the lens look.
 - **Lens lock, real-film look:** vintage widescreen anamorphic character, tall vertical oval highlights, shallow focus with motivated focus pulls, soft edge fall-off, a slight edge bend, one gentle horizontal flare, organic film grain, the texture of real film.
 - **Lens lock, animation look:** shallow staged depth with one sharp subject, soft glows on the lights in the style's own shape, motivated focus pulls, the episode's own texture throughout.
@@ -160,7 +157,7 @@ Add these to the scene prompt that seedance-director compiles. Keep the scene's 
 - Flat, even shots: the lighting lock is missing or too soft. Name the light's direction and "deep shadow on the [side]".
 - Light drifting warm between shots: add the "always stays" line to the lighting lock.
 - Faces too dark: keep the shadow side and add "shadows hold texture, faces readable, a gentle bounce of light on the shadow side".
-- Still flat after the lock: add the shadow-side block, and check the lighting image was made from the shadow side.
+- Still flat after the lock: add the shadow-side block, and put the main light beyond the subject in the lock.
 - Soft or blotchy sheet: too many edits. Go back to the earliest clean generation.
 - A brand or logo appears: a product name crept in. Replace it with a description of the look.
 
@@ -175,7 +172,6 @@ One code block per prompt, titled with the episode, the stage and the image or s
 | Character sheet | the same face in every view, crisp texture | go back to the earliest clean generation |
 | Sheet in motion | one or two short Seedance tests hold proportions and texture | redo the sheet before it's used |
 | Location image | one named focus point, the right lens view, a small flare at most | name the focus point, cut to one light source |
-| Lighting image | a clear light direction, a rim light, textured deep shadow, made from the shadow side | rewrite with the light beyond the subject |
-| Lighting lock | the same light across 5 to 10 test generations | add the "always stays" line |
+| Lighting lock | the same light across the first test clips | add the "always stays" line |
 | Shadow side | faces shaped by fall-off, readable in shadow | add "faces readable, gentle bounce" |
 | Seedance prompt | every @Image line says exactly what to take | narrow the reference to one slice |
