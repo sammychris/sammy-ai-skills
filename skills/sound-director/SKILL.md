@@ -197,28 +197,48 @@ Also give each speaker a short fixed voice tag (age, weight, texture, accent —
 
 ## SEED AUDIO PROMPT (the generation-ready output)
 
-Every plan ends with one paste-ready prompt for Dreamina **Seed Omni Audio**, built from the spotting list. Format that worked:
+Every plan ends with one paste-ready prompt for Dreamina **Seed Omni Audio**, built from the spotting list. Which format depends on what leads.
 
+### Timer or no timer (tested and researched, Dec 2026)
+- **SOUND FIRST (audio leads, the video is made after): NO timestamps.** Sentence order is the timeline: Seed Audio plays the text in order and performs it freely, with natural pauses and real overlap. The video is then timed to the measured audio (Scene Handoff Tool). Timestamps here act as a duration order, not a sync cue: lines get rushed or stretched, and when a line ends early the model fills the gap with invented whispers or murmurs.
+  - Proof: THE BOXES (Dec 4) without a timer gave real overlap and "one of the best audios"; creators report the same timestamp hallucinations in Seedance and Seed Audio.
+- **SOUND ON A FINISHED CLIP (video leads): timestamps ON.** The picture is fixed, so every line and hit must land on its frame (check frames first).
+
+### Sound first format (no timer)
 ```
-[One line: the place, time, weather/air, overall feel.]
+[Total length, e.g. 30 seconds]. [One line: genre, place, time, weather/air, overall feel, language.]
 
-0–4s: [bed + first sounds + music state].
-4s: [voice tag], [delivery]: "[line]"
-7s: [voice tag], [delivery]: "[line]"
-10s: [action sounds with material + distance], [music change].
+Soundtrack: [instruments, mood, how it starts].
+[Ambience bed: 2–3 elements at most.]
+
+[Voice tag], [delivery]: "[line]"
+[Action sound with material, force and distance, tied to an action: "as she sets the cup down".]
+[Voice tag], [delivery]: "[line]"
 ...
-25s: [the big moment], then sudden silence, only [bed].
-28–30s: [ending sound / music ending type].
+[The big moment], then [silence / what remains].
+[Ending: the soundtrack's ending type.]
 ```
 
-Rules:
-- Timestamps in whole or half seconds; every line of dialogue gets its own timestamp and voice tag.
+### Rules for both formats
+- **Label the music "Soundtrack:"** (or "background music"). Unlabelled music can fade out after a few seconds.
+- **Say when sounds happen together.** Two sentences in a row play one after the other. For an effect mid-line, split the line and put the effect between the halves, or write "at the same time".
+- **Tie effects to actions, not seconds** (sound first): "as the goblet hits the floor", not "at 18s".
+- **At most about 4 speakers** per generation; 1–2 sentences per line.
+- **Exact quoted words** for every line, with who says it and how.
+- On a finished clip: timestamps in whole or half seconds; every line of dialogue gets its own timestamp and voice tag.
 - **Length budget:** about 2–3 spoken words per second of the scene, leaving gaps for effects. A 15-second piece holds about 30–40 spoken words at most; if the text is too long for the time, it fails. Shorten the lines, never cram.
-- Keep effect descriptions short and concrete (material, force, distance). One idea per timestamp.
+- Keep effect descriptions short and concrete (material, force, distance). One idea per sentence.
 - State the total length in the prompt ("30 seconds").
 - On a finished clip, every timestamp must match what the clip shows at that second (check frames first), and the dialogue must match the original lines if the voices are being replaced.
 - Reference audio (up to 6 files) can carry a voice or music style; only use audio Sammy made or owns, never film or song clips (they get blocked and are not his to use).
 - Show the prompt to Sammy and wait for his go before anything is generated (credits).
+- Generate a few takes and keep the best; for long scenes, test about 20 seconds first. Download as WAV when the audio goes on to the edit.
+
+### After the audio is made (sound first)
+1. **Measure the audio** before building the scene: where each line, hit and silence lands.
+2. **Time the shots to it:** each line on its speaker's own close shot; silent reactions only in the silences. Give the audio to Seedance as a reference with the video length matched to the audio.
+3. **Put the original Seed Audio voices back on the final cut:** Seedance changes voices and accents.
+4. **Rebuild only if needed:** first keep the video's own sound and just add the original music. If they clash, split the sound, mute the video, and rebuild from the video's effects (best in sync) + the original voices + the original music + stronger effects where needed. Replace a weak single effect with a real or ElevenLabs sound.
 
 ---
 
@@ -246,7 +266,7 @@ Beat [N] ([time]):
 [CUE blocks with AI-music prompts, or "→ score-director"]
 
 ## SEED AUDIO PROMPT
-[the paste-ready timed prompt]
+[the paste-ready prompt: no timer when sound leads, timed when the clip leads]
 
 ## CAPCUT TRACK LAYOUT
 Track 1: Dialogue · Track 2: Ambience bed · Track 3: Spot FX · Track 4: Music
@@ -259,6 +279,9 @@ Track 1: Dialogue · Track 2: Ambience bed · Track 3: Spot FX · Track 4: Music
 
 Find which layer failed before regenerating everything.
 - Sound late or early → it was timed to the clip start, not the contact; move the timestamp to the exact contact.
+- Invented whispers or murmurs between lines → timestamps in a sound-first prompt; remove them and let sentence order set the timing.
+- Music fades out early → label it "Soundtrack:".
+- An effect plays after the line instead of during it → split the line and put the effect between the halves, or write "at the same time".
 - Hit feels weak → add quiet before it, a lighter sound just before, a tail after; lower the other layers at that moment.
 - Foley feels fake → change surface/material, add room tone, make it quieter.
 - Dialogue buried → thin the music and effects under the line; shorten echo.
