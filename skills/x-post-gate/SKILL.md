@@ -31,6 +31,12 @@ Mark each test pass/fail:
 - Debate that's been posted 10,000 times with no new angle (Marvel vs DC, "most overrated movie?") — needs a twist or a specific detail.
 - States its own moral / tidy closer / rule-of-three cadence (x-post-writer self-check).
 
+**No voice** (Sammy, 2026-12-07: every post is written as a person with a view, never as AI posting)
+- No person behind it: the post only states a rule, a tip or a status update ("Every scene should change something.", "Full test suite passing."). It needs an opinion, a choice, a reaction or something Sammy lived.
+- Film-craft point with no film: any craft claim (blocking, pacing, sound, cold opens, cuts) must name a film AND a real moment from it ("Batman walks into the interrogation room holding all the cards. He walks out having lost.").
+- Reads like a report or a list of tips, not like a filmmaker talking to people.
+- Fix shape: lead with the concrete moment or detail, then the view. Keep his format (line breaks, curly quotes, no long dashes).
+
 **Standard checks** (from the analytics — `guides/hooks.md` is the authority; read it every run)
 - **Video captions** must match one of the caption formulas in hooks.md §7 (odd-detail question, name-this, situation line, feeling + title, specific franchise take, own fight clip). 30–60 characters is the sweet spot; over ~150 fails. Movie clips need one reaction emoji that fits the feeling (😂 💀 best, 😭 💔 next; 🔥 alone is weak). Title goes after the hook.
 - **Text posts**: the account's history says text alone rarely travels; personal + specific text gets the replies. Prefer posts with a real detail of Sammy's life/work, and suggest an image (film still, own clip frame, screenshot) wherever one would fit.
@@ -61,6 +67,8 @@ Mark each test pass/fail:
 ### Step 2: Decide, per post
 - **KEEP** — passes everything.
 - **IMPROVE** — fixable: rewrite it. Keep Sammy's idea; add the specific detail (a named scene, real number, real moment, a Lagos detail). Cut morals and tidy closers. Never invent facts or personal experiences — if the fix needs a real detail only Sammy knows, write the slot as `[your real number]` and flag it.
+- **Plan-time rewrite:** bank posts are old drafts. When one is picked for a plan, rewrite it to pass every test above; the plan carries the new wording (the bank row can keep the old). Never schedule old wording just because it is in the bank.
+- **Personal claims:** opinions in Sammy's voice are fine; invented experiences are not. No "I watched…", "my pick is…", "took me 6 hours and 37 tries" unless it comes from his handoffs, memory or his own words. Drop it or turn it into a question.
 - **REPLACE** — generic at the core with no specific version worth having: pick a replacement from `bank/text-bank.csv` (unused, same slot type), then run it through the gate too.
 - **NEEDS ASSET** — good post that needs an image to land (or `needs_image = yes`).
 
@@ -81,6 +89,7 @@ One table, in schedule order:
 Then, below the table:
 - **Changed** — for each IMPROVE/REPLACE: old → new, one line on why (vague / generic / moral / too long).
 - **Sammy to-do list** — images to make or find (with filenames), facts to confirm, personal posts to confirm, `[slots]` to fill.
+- **Film facts to check** — list every post that states a film fact (a number, who did what, a behind-the-scenes claim) with the claim in one line, so Sammy can soften any he's unsure of.
 - Counts: kept / improved / replaced / images required.
 
 Only after Sammy approves: write the plan JSON, set `used_on` in the bank for every bank post used, and log replaced posts as not used.
