@@ -10,7 +10,7 @@ Sources (Dec 4 2026): account 1's downloads (Sami AI Skills folder), with the sk
 (real-moment-director, post-desk, x-reply-desk, tool-runner, x-post-gate, x-post-writer, skill-vault).
 `old/` holds skills found only in older July copies (not on account 1 now): kept for reference.
 
-Retired Dec 7 2026 (folders kept for reference, turned off on the accounts): real-moment-director and emotion-director (replaced by character-performance-director), continuity-state-reference-director (use continuity-state-director), storyboard-director, quick-storyboard-builder, x-poster (use post-desk).
+Retired Dec 7 2026 (moved to `old/`, turned off on the accounts): real-moment-director and emotion-director (replaced by character-performance-director), continuity-state-reference-director (use continuity-state-director), storyboard-director, quick-storyboard-builder, x-poster (use post-desk).
 
 ## Skills
 
@@ -31,12 +31,10 @@ Retired Dec 7 2026 (folders kept for reference, turned off on the accounts): rea
 | concept-gallery-director | Concept gallery CURATOR for an AI filmmaker on X — turns one charged word into a 4-image post where each image… |
 | continuity-director | Maintains spatial, temporal, causal, prop, lighting, performance, screen-direction, and physical-plausibility … |
 | continuity-state-director | Capture continuity from generated video or images: extract source shots that preserve the discovered world, ke… |
-| continuity-state-reference-director | Preserves exact terminal state between separately generated film clips without forcing the previous shot, came… |
 | curve-studios-workflow | Use for any Curve Studios film work: where stories, scenes, pictures and videos go on Sammy's Desktop, buildin… |
 | dance-director | Dance choreography engine for AI filmmaking, grounded in real choreography craft — the 8-count system, named m… |
 | dialogue-scene-director | Dialogue scene choreographer for film. Converts a scene premise (two or more characters, a relationship, compe… |
 | element-ledger | Lineage tracker for the film pipeline — the single table that follows every element of a scene (each movement,… |
-| emotion-director | Emotion performance engine for AI filmmaking, grounded in real research — Plutchik's Wheel (emotion map + 3-le… |
 | environment-designer | Environment and world design engine for AI filmmaking and games. Designs locations that tell story — mood, his… |
 | episode-director | Turn an approved story concept or Story Director blueprint into a coherent, producible episode of any appropri… |
 | film-router | Runs Samuel's film-production skills progressively for START FILM, START EPISODE, START SCENE, and CONTINUE. U… |
@@ -56,8 +54,6 @@ Retired Dec 7 2026 (folders kept for reference, turned off on the accounts): rea
 | post-desk | Use when Sammy says post this video, upload my video, post it on X / YouTube / Instagram, or schedule a finish… |
 | production-reference-director | Designs the smallest complete reusable reference pack for AI filmmaking from a locked story, shot map, continu… |
 | project-handoff | Living HANDOFF file for real project work only (coding projects, the movie/AI video series), or when a HANDOFF… |
-| quick-storyboard-builder | Builds a fast, reference-first storyboard workflow from a movie or scene description without invoking the full… |
-| real-moment-director | Makes Sammy's AI scenes feel real: life-isn't-a-straight-line writing rules, persona cards, today line, word-t… |
 | reflection-director | Reflective-surface engine for AI filmmaking — mirrors, glass, windows, still and moving water, puddles, chrome… |
 | scene-director | Scene meaning and context engine for AI filmmaking: the front door for any single scene. Establishes what the … |
 | score-director | Plans the background music (score) for Sammy's scenes and episodes: where each cue starts and stops, what it d… |
@@ -72,7 +68,6 @@ Retired Dec 7 2026 (folders kept for reference, turned off on the accounts): rea
 | story-director | Story structure engine for film. Three modes: DEVELOP a premise into a complete story, DOCTOR an existing stor… |
 | story-sense-check-director | Quality-control a serialized story before production in two halves: SENSE (logic, knowledge, motivation, conti… |
 | story-world-director | Use after a story passes its sense check and before the production build, to give it a lived-in world built fr… |
-| storyboard-director | Creates optional pure-line storyboard/previs for AI filmmaking. Its two main uses are FULL STORY OVERVIEW, whi… |
 | style-director | Production-style authority for AI filmmaking across animation, stylized CG, hybrid work, and live action. Esta… |
 | superpower-action-director | Specialist action-sequence director for superpowered comic-book, graphic, and heightened cinematic fights wher… |
 | teaser-director | Writes narrated teasers, trailers and 'last time / next time' stingers for Sammy's episodes, seasons and recap… |
@@ -90,7 +85,6 @@ Retired Dec 7 2026 (folders kept for reference, turned off on the accounts): rea
 | x-carousel-director | Four-image X (Twitter) carousel engine for an AI filmmaker — the CONDUCTOR that turns a story, feeling, bluepr… |
 | x-post-gate | Sammy's quality gate for a batch of X posts about to be scheduled (KEEP / IMPROVE / REPLACE / NEEDS ASSET), an… |
 | x-post-writer | X (Twitter) post writing engine with three locked voice profiles — Sammy, Curve Studios, and a standalone Figh… |
-| x-poster | Use when Sammy wants a finished video or image set posted to X for him through the browser, or says 'post this… |
 | x-reply-desk | Use when Sammy says reply to my replies, reply to these links, go through my notifications, reply to someone's… |
 | x-viral-idea-engine | Visual storytelling and image-craft engine for an AI filmmaker on X. Turn a feeling, fragment, facet brief, ex… |
 | x-virality-director | X (Twitter) distribution scorer and fix engine for AI filmmaking content. Audits finished posts, captions/hook… |
@@ -103,3 +97,9 @@ Retired Dec 7 2026 (folders kept for reference, turned off on the accounts): rea
 | camera-library | The SHARED camera-movement vocabulary for AI filmmaking — one definition of every camera move, read by every s… |
 | edit-director | Sammy's single front door for video editing. Use whenever he says edit a video, add music or sound, stack it, … |
 | web-swing-director | Web-swing traversal choreographer and camera owner (Aug 2026; superseded by web-acrobatics-director) |
+| continuity-state-reference-director | Preserves exact terminal state between separately generated film clips without forcing the previous shot, came… |
+| emotion-director | Emotion performance engine for AI filmmaking, grounded in real research — Plutchik's Wheel (emotion map + 3-le… |
+| quick-storyboard-builder | Builds a fast, reference-first storyboard workflow from a movie or scene description without invoking the full… |
+| real-moment-director | Makes Sammy's AI scenes feel real: life-isn't-a-straight-line writing rules, persona cards, today line, word-t… |
+| storyboard-director | Creates optional pure-line storyboard/previs for AI filmmaking. Its two main uses are FULL STORY OVERVIEW, whi… |
+| x-poster | Use when Sammy wants a finished video or image set posted to X for him through the browser, or says 'post this… |
