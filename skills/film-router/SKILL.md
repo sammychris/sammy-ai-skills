@@ -89,7 +89,8 @@ Every clip runs the full chain below, and every skill is implemented in full, ne
 4. **staging-director** — establish the normal stage geometry: positions, distances, axis, eyelines, light, paths, entrances/exits.
 5. **Primary scene specialist only when needed** — dialogue / MMA / weapon / cinematic fight / shonen / superpower / web acrobatics / war / assault / vehicle / flight / dance / transformation. Use the smallest necessary set. A nested specialist is allowed only when its movement grammar genuinely sits inside the primary action (for example web-acrobatics inside broader superpower action). Specialists own craft grammar and return camera-read requirements, not a competing final shot list.
 6. **blocking-director** — final camera authority. Consume Scene + Stage + specialist packages and produce the single unified shot/cut/framing/movement plan. Its Insert Pass runs here.
-7. **emotion-director** — detailed performance layer. Camera notes are advisory to Blocking.
+7. **character-performance-director** — the acting layer: personality card in play, one turn plus 2 to 3 visible actions per shot, reactions, comic timing, on the scene's REAL / GROUNDED / BOLD dial. Its camera notes are advisory to Blocking.
+   - Retired skills (Dec 2026): wherever any skill names **emotion-director** or **real-moment-director**, use character-performance-director; wherever a skill names **continuity-state-reference-director**, use **continuity-state-director**.
 8. **tempo-director** only when timed micro-beats are useful.
 9. Add other conditional layers only when the scene actually needs them: atmosphere, reflection, VFX, life, sound, kinetic camera, etc. Do not run every Director by default.
 10. **continuity-director** — audit stage/relationship/world-state seams and output continuity locks.
@@ -99,7 +100,7 @@ Every clip runs the full chain below, and every skill is implemented in full, ne
 14. **seedance-director** — compile the accepted scene package under its own contract. When the project has the Scene Handoff Tool, compile through it (`tools/compile.py`): it builds the numbered pictures, prompt, checklist (NEW/OLD, IMAGE/DESCRIPTION, who is in each shot), stage map and continuity record into one ready folder and zip, and it blocks the build when a routing rule is broken. Every clip's handoff to the user includes the STAGE and LAST FRAME pictures, the stage map, the continuity record and the checklist.
 15. User tests/reviews. Corrections stay scoped and rerun only affected skills.
     - **Render review:** check every returned render face by face against its prompt (`tools/review.py` sheets), then route defects to **shot-repair-director**. When several renders exist, pick the best pieces from each and join them into the final cut (`tools/splice.py`). The final cut, not the raw render, supplies the next clip's STAGE and LAST FRAME.
-    - For an independently generated continuation clip whose opening composition should be freshly authored, invoke **continuity-state-reference-director** on the prior accepted/provisional clip + continuity ledger. Its state image is state-only evidence, generated only after explicit `GENERATE`, and is never automatically promoted to the next opening keyframe.
+    - For an independently generated continuation clip, invoke **continuity-state-director** on the prior accepted clip + continuity ledger, and carry the STAGE picture and LAST FRAME through the Scene Handoff Tool. The new clip's first shot is a fresh shot, never a continuation of the last frame.
 16. **Final scene approval = COMMIT.** Append one immutable scene commit to `<PROJECT>_HISTORY.md`.
 
 ## What a scene commit stores

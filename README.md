@@ -10,6 +10,8 @@ Sources (Dec 4 2026): account 1's downloads (Sami AI Skills folder), with the sk
 (real-moment-director, post-desk, x-reply-desk, tool-runner, x-post-gate, x-post-writer, skill-vault).
 `old/` holds skills found only in older July copies (not on account 1 now): kept for reference.
 
+Retired Dec 7 2026 (folders kept for reference, turned off on the accounts): real-moment-director and emotion-director (replaced by character-performance-director), continuity-state-reference-director (use continuity-state-director), storyboard-director, quick-storyboard-builder, x-poster (use post-desk).
+
 ## Skills
 
 | Skill | What it does |
@@ -24,6 +26,7 @@ Sources (Dec 4 2026): account 1's downloads (Sami AI Skills folder), with the sk
 | character-anchor | Character consistency keeper for AI filmmaking. Creates locked 'anchor sheets' for characters (verbatim descri… |
 | character-bible | Character development engine for film and series writing. Builds the inner life of characters — want vs need, … |
 | character-designer | Visual character design engine for AI filmmaking. Translates a character's inner life (from a character bible … |
+| character-performance-director | Gives every character a visible personality, from design to final shot: personality card, bold or real acting… |
 | cinematic-fight-director | Cinematic-choreography fight director for AI filmmaking — the CAMERA-FIRST fight: Shaolin/Wushu spectacle, wux… |
 | concept-gallery-director | Concept gallery CURATOR for an AI filmmaker on X — turns one charged word into a 4-image post where each image… |
 | continuity-director | Maintains spatial, temporal, causal, prop, lighting, performance, screen-direction, and physical-plausibility … |

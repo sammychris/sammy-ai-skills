@@ -1,6 +1,6 @@
 ---
 name: "blocking-director"
-description: "Final camera-blocking and shot-planning director for AI filmmaking. Runs after scene-director, staging-director, and any required scene-grammar specialist. Consumes specialist choreography and camera-read requirements, then creates the single coherent final shot list without rewriting the specialist's craft. Converts meaning, spatial locks, stage geometry, action/performance needs, and continuity constraints into deliberate coverage, framing, cuts, camera movement, reaction weighting, and render-aware handoffs. Classifies shots as STABLE, MOTIVATED, or KINETIC and consults kinetic-camera-director only for isolated abrupt lens impulses."
+description: "Final camera-blocking and shot-planning director for AI filmmaking. Runs after scene-director, staging-director, and any required scene-grammar specialist, and always together with LENS. Consumes specialist choreography and camera-read requirements, then creates the single coherent final shot list without rewriting the specialist's craft."
 ---
 
 # Blocking Director
@@ -27,6 +27,7 @@ Use the available inputs without redoing upstream work:
 - From `staging-director`: the STAGE SPEC, positions, paths, and CONSEQUENCES.
 - From any active specialist: choreography/interaction beats, required readable contacts, timing windows, anchor/trajectory requirements, and provisional camera-read suggestions. Treat these as content constraints, not a second final shot list.
 - From `style-director`: the Global Style Lock plus the scene's COLOR SCRIPT, SIGNATURE ACCENT and RHYTHM CLASS.
+- From `character-performance-director`: the DIAL (REAL / GROUNDED / BOLD), each character's personality card (walk, signature poses, reaction type, face habits) and the performance shots the scene needs. Build them into the shot list (see PERFORMANCE COVERAGE and the SHOT AND MOVE MENU at the end of this file).
 - From the user: target model, desired duration, references, delivery format, and any locked shots.
 - From the project: the STYLE camera paragraph and the story bible's Camera section, when they exist (see 4E).
 
@@ -61,7 +62,7 @@ If no staging consequences were supplied, print `CAUGHT — none supplied`.
 
 ### 3. Choose coverage
 
-Set broad camera energy from the headline emotion: high-arousal panic or rage favors reactive, tighter, faster coverage; dread favors creeping movement and holds; grief or tenderness favors stillness and slow approach; joy or awe favors open frames and rises; atmosphere favors minimal movement. Leave detailed performance to `emotion-director`.
+Set broad camera energy from the headline emotion: high-arousal panic or rage favors reactive, tighter, faster coverage; dread favors creeping movement and holds; grief or tenderness favors stillness and slow approach; joy or awe favors open frames and rises; atmosphere favors minimal movement. Leave detailed performance to `character-performance-director`.
 
 Choose one primary coverage strategy:
 
@@ -312,8 +313,9 @@ GENERATE: [clean moderate camera/base clip; EN and ZH if supplied by the special
 POST: [separate impulse recipe and sync point]
 
 HAND-OFF
+- lens (always, run in the same pass): per-shot lens view, one named focus point, shadow side for close-ups/night/interiors, lens lock and lighting lock; the lens decides the look, this plan decides where the camera stands
 - keyframe-director: [frame-method and reference needs]
-- emotion-director: [lead per shot]
+- character-performance-director: [lead face per shot, its turn and actions, the final reaction close-up]
 - continuity-director: [axis, direction, props, landmarks, prop-thread states]
 - sound-director: [kinetic sync points and impact-frame sync points, if any]
 - edit / POST: [impact frames at named hits, if the Style Lock permits]
@@ -321,6 +323,7 @@ HAND-OFF
 
 ## Hard constraints
 
+- Always run LENS together with this plan for any shot that goes to a video or image model (Sammy, Dec 2026): blocking places the camera, lens decides how each shot looks. Never hand a shot list to seedance-director without the lens layer applied.
 - Keep Blocking Director the single final camera-planning authority; preserve scene-grammar specialists rather than replacing their choreography or interaction logic.
 - Classify every shot as STABLE, MOTIVATED, or KINETIC.
 - Part 1 of a story obeys the FIRST 3 SECONDS LAW (4D): frame 1 already moving, the versus seen and readable with the sound off by 3 s, shot 1 cut by 3 s.
@@ -510,3 +513,241 @@ When the Style Lock permits graphic impact treatment, list impact-frame cues (fl
 ## 7. Color script and accent in the frame
 
 Place the shot where the style-director COLOR SCRIPT turns on the story turn, not mid-beat. When a SIGNATURE ACCENT object is in the scene, give it at least one shot where it is the brightest, most saturated thing in frame.
+
+---
+
+# FEATURE ADDITION — PERFORMANCE COVERAGE (Dec 2026 creator study)
+
+This feature is additive. It comes from a frame-by-frame study of 13 videos by a top AI animation creator (Curve Studios\Creator study). His characters feel alive partly because the camera is built to catch performance: hands, faces and reactions, not only the space. These rules work with character-performance-director.
+
+## 1. Every beat ends on a face or a telling object
+
+- After each action, the next shot (or a hold) is the reaction: a close-up of the face, or an insert of the object that shows the result.
+- Comedy gets the held reaction of the straight one, one beat longer than feels normal (0.5 to 1 s).
+- Reaction close-ups use the character's reaction type from their card (double take, slow burn, deadpan, eye take).
+
+## 2. Inserts carry the action without words
+
+- The Insert Pass (section 5) also looks for character inserts: the hand on the throttle, the door handle, the gear stick, the key, the phone ringing, typing, counting money, fingers on strings, the stolen bag.
+- A scene with little dialogue should tell its turns through inserts and faces. Inserts are also the cheapest, sharpest shots for AI video.
+
+## 3. Performance angles
+
+- **Low hero angle from the floor:** power, swagger, threat, someone standing up to it. Eye level stays the default for trust and feeling (4E law 4).
+- **Top-down or drone:** open the world and close the film, often as a mirrored pair (the opening from above, the ending from above changed).
+- **Extreme close-up:** the biggest face of the scene (eyes, mouth at the mic, a grin, glasses reflecting the screen).
+- **Tilted angle:** chaos only (flight, a crash, a fall). It returns to level when calm returns.
+- **Inside-the-car and POV:** dashboard, mirror, windshield, through the glasses.
+
+## 4. Tracking shots with the character's walk
+
+When a character moves with purpose, the camera travels with them and shows their personality walk:
+
+- **Side track:** speed and travel, the background racing past (boat, car, run).
+- **Follow from behind:** the audience goes with them into the unknown.
+- **Lead in front, backing away:** a confident walk toward camera; face and attitude lead.
+- **Orbit:** circling a character at their moment of power or realisation.
+- **Push-in:** on a realisation or a held look. **Crash zoom:** on a deadpan face (KINETIC rules apply).
+
+The track keeps the character about the same size in frame. One main move per shot, each with a reason.
+
+## 5. Calm, then break
+
+- A scene can open on one slow continuous shot of idle personality and the world (a slow crane down from overhead, a held wide), then cut hard on the break into fast coverage.
+- The cut lands exactly on the break, and the music change is noted for sound-director in the HAND-OFF.
+
+## 6. Rhythm by piece
+
+- **Action and comedy:** about 1.5 to 2.5 s per shot, cut on the beat.
+- **Performance and music pieces:** long held shots that cycle wide, medium, then extreme close on the mouth or eyes.
+- **Set up and echo:** a shot shown early can return changed later (the gang lined up proud, then lined up robbed). Name the echo in the plan.
+
+## 7. Dial and camera feel
+
+- **BOLD:**
+  - clean, centred, symmetrical frames with clear space around the character
+  - bold angles
+  - fast cutting in action
+  - a title card over the opening image (an EDIT note)
+- **GROUNDED:** the default laws of this file with the performance shots above.
+- **REAL:**
+  - eye level
+  - slow pushes
+  - handheld at chest height with the subject slightly off-centre, a soft foreground cross once, and late reframes (from real-moment-director)
+  - long holds on faces
+
+## 8. Skip time (montage and ellipsis, from real-moment-director)
+
+For scenes without dialogue that show time passing or a job being done:
+
+- **Montage:** the task in short pieces. Give the start state, the end state, the shot count, and "fill the in-between with small real actions".
+- **Ellipsis:** show only the edges of the event. Going in, 2 to 3 fragments (hands, a door, a bag dropped), coming out, then one sign afterwards (a fresh cut, a full bag).
+
+Print the PERFORMANCE SHOTS used (reaction holds, character inserts, tracks, echoes) in the plan.
+
+---
+
+# FEATURE ADDITION — SHOT AND MOVE MENU (Dec 2026 research)
+
+A fuller menu of shot sizes, body-part shots, angles and camera moves, so the plan can reach the right shot instead of the same few. It combines:
+- the creator study
+- standard shot-size guides (B&H, Adobe, StudioBinder)
+- the 46-move AI Camera Movement Field Guide (GitHub: bilalcurmally-lgtm/ai-camera-movements-skill)
+- the 38-technique catalogue in Yang-Jiashu/camera-movement-skills
+
+references/camera-library.md still holds the axis, continuity and prompt-grammar rules.
+
+**This is a menu, not a quota.** Every choice still needs a reason (4B), and the simplest shot that tells the moment is often the right one (section 6).
+
+## 1. Shot sizes
+
+| Size | What it frames | Use |
+|---|---|---|
+| Extreme wide | Place, tiny figure | Scale, isolation, opening the world |
+| Wide / full | Whole body and surroundings | Geography, the personality walk, full-body poses |
+| Cowboy | Mid-thigh up | Swagger, standoffs, a hand near a holster or pocket |
+| Medium | Waist up | Gestures and talk |
+| Medium close-up | Chest up | Dialogue, reactions with some body |
+| Close-up | Face and shoulders | Feelings, reactions |
+| Choker | Forehead to chin | Pressure, a held look, the face filling the frame |
+| Extreme close-up | One detail | The decisive moment or object |
+| Italian shot | Both eyes only, side to side | Standoffs, staring down, the moment before action |
+| Single-eye macro | One eye fills the frame: iris, lashes, a reflection in the eye, a tear | Realisation, fear, the eye snapping open, what they see reflected in the eye |
+| Profile eye extreme close-up | The side of one eye and brow in profile | Watching, scheming, side-eye |
+| Mouth extreme close-up | Lips only | A whisper, a bite, singing at the mic, a smirk forming |
+| Two-shot / three-shot | Characters together | Relationship, contrast pairs side by side |
+| Over-the-shoulder | Past one shoulder onto the other face | Dialogue, confrontation (see the OTS geometry above) |
+
+For macro faces, write the change over time: "the eye snaps wide open, the pupil widens, the room's light reflected in the iris". A frozen eye is a wasted shot.
+
+## 2. Body-part shots and part-to-whole reveals
+
+- **Hands insert:** the action without words (keys, money, a trigger, a phone, guitar strings).
+- **Feet and legs shot:** a low shot on shoes or boots as they step, stop, turn or run. It is the classic entrance and the start of a run.
+- **Feet-to-face reveal:** start on the feet walking, then tilt up or crane up the body to the face. The character is introduced with attitude.
+- **Hand-to-face reveal:** start on a hand doing something (spinning a ring, tapping a table), pull back or tilt up to the face.
+- **Back-to-front reveal:** start behind the head or shoulders; they turn, or the camera arcs round to the face.
+- **Silhouette shot:** a figure dark against light (a doorway, a window, a sunset). Mystery or a power entrance.
+- **Reflection shot:** the face seen in a mirror, glasses, a puddle or a window (reflection-director rules apply).
+
+## 3. Angles
+
+| Angle | Feeling |
+|---|---|
+| Eye level | Trust and neutral (default for feeling) |
+| Shoulder level | Natural over-the-shoulder conversation |
+| Hip level / cowboy height | Standoffs, hands near the belt |
+| Knee level / ground level | Feet, speed, a child's or animal's view |
+| Low angle | Power, threat, a hero standing up |
+| Worm's-eye (straight up from the ground) | Huge power, towering, comic exaggeration |
+| High angle | Smallness, vulnerability, being watched |
+| Top-down / bird's-eye | Pattern, fate, geography, the opening and closing pair |
+| Dutch / tilted | Chaos, unease, drunkenness, a world off balance |
+| POV | Seeing through a character's eyes |
+| Profile | Watching, side-by-side journeys, rivals face to face |
+
+## 4. Camera moves
+
+Write each move as a real physical path, with the start framing and the exact end framing.
+
+**From a fixed spot (the camera turns, it does not travel):**
+- **Static / locked-off:** everything happens inside a still frame. Tension, observation, comedy holds.
+- **Pan:** turn left or right from a fixed spot. Reveal across, follow a glance.
+- **Tilt:** turn up or down from a fixed spot. Feet-to-face, a building's height, looking down at the result.
+- **Whip pan:** a fast snap to a new subject with blur, landing sharp. Surprise, a comic cut.
+
+**Lens moves (the camera stays, the view changes):**
+- **Slow zoom in / out:** gradual focus or widening. This is not a dolly; there is no parallax.
+- **Crash zoom:** a sudden punch onto a face or object. Comedy and shock (KINETIC rules).
+- **Dolly zoom (vertigo):** the camera moves back while zooming in, so the subject keeps its size and the background stretches. Realisation, dread.
+- **Rack focus:** focus shifts from one subject to another. Passing attention: the foreground hand, then the face behind it.
+
+**Physical travel:**
+- **Dolly / push in, pull out:** move closer for importance and intimacy, back for distance and reveal.
+- **Truck left / right:** slide sideways in a straight line. Parallax past foreground objects.
+- **Pedestal up / down:** rise or lower straight up, keeping the same angle.
+- **Slider:** a short, smooth sideways glide. Polish on a portrait or object.
+- **Push past (foreground wipe):** pass close by a foreground object that wipes the frame, then reveal the subject.
+- **Arc:** part of a circle around the subject, showing their other side.
+- **Orbit:** a full or large circle at constant distance and height. The hero moment.
+- **Crane up / down:** rise for a grand reveal or descend into the scene. For example, an overhead crane down into a calm opening.
+
+**Tracking with a moving subject:**
+- **Follow from behind** (rear follow, over the shoulder): the audience travels with them.
+- **Lead / reverse track:** the camera backs away in front as they walk toward it. Walk-and-talk, confident entrances.
+- **Side track (parallel):** keeps pace beside them. Speed, processions, a race.
+- **Low track:** near the ground beside feet, wheels or paws. Speed and contact.
+- **Vehicle track:** alongside or trailing a car, boat or bike, matched in speed.
+- **Chase shot:** pursues from behind with energetic but readable motion.
+
+**Human and special rigs:**
+- **Handheld:** small human movement for documentary realism and tension. Keep it subtle unless the dial calls for more.
+- **Body-mounted (snorricam):** the camera is fixed to the character, so their face stays still while the world swings. Drunk, panic, a high, a run.
+- **FPV drone:** a fast first-person flight through spaces. Speed and journey.
+- **Drone push in / pull back, helicopter:** epic approach, expanding scale, aerial following.
+- **First-person POV:** through their eyes, with their own hands in frame.
+
+**Time and transitions (often EDIT or POST, see 4E law 7):**
+- **Slow motion / speed ramp:** stretch the key moment, or speed up the travel and slow down on the hit.
+- **Time-lapse:** a locked view while time races (light, crowds, clouds).
+- **Match cut / match zoom:** two shots joined by matching shapes or positions.
+- **Occlusion wipe:** something passes the lens and the next place is revealed behind it.
+- **Pass-through:** the camera moves through a window, a keyhole or an eye into the next scene.
+
+## 5. Writing moves so the model obeys
+
+- Keep camera and subject action in separate sentences: "The camera tracks left alongside him. He walks fast, hands in pockets."
+- Name the start framing and the end framing: "start on his boots, end on his face, centred".
+- Name the difference when it matters: "the camera moves forward, no zoom"; "fixed camera position, the camera only tilts".
+- Give one main move per shot. A second only when it is one smooth path with the same reason.
+- Name the size and angle every time. The model should never have to guess.
+- On a single-picture start, keep big orbits modest. The unseen side is invented by the model.
+- Keep the moves of one scene in one family. If every shot has a different, unrelated move, the scene will not cut together.
+
+## 6. Choosing shots: weight first
+
+Research (Dec 2026) backs restraint over variety for its own sake:
+- **Motivated moves.** Professional practice is that every camera move must be motivated; "it looks cool" is not a reason.
+- **Deakins:** cinematography should serve the story and not draw attention to itself. A spectacular move can pull the audience out of the scene.
+- **Close-ups are earned.** Each one is justified by the emotion of that moment.
+- **Pace fits the piece.** Trailer editors warn against cutting fast just to look like a "real" trailer; cut at the pace the content needs.
+
+So:
+
+**First decide what kind of piece this is.**
+- **SCENE (a film or episode scene):**
+  - weight first
+  - hold when nothing calls for a cut or move
+  - a master or simple coverage for talk
+  - close-ups saved for the moments that matter
+  - one or two special shots at most, placed on the turn
+  - plain shots are not a failure; they give the big moment its weight
+- **SHORT (a standalone teaser, meme, music piece or X clip under about 30 to 60 s):**
+  - denser coverage, more variety and a faster rhythm are fine, because the piece must make the most of every second
+  - the creator study's clips are mostly this kind
+- Name the kind at the top of the plan: `Piece: SCENE` or `Piece: SHORT`.
+
+**When a shot is called for, reach for the one that fits the moment** (a guide, not a checklist):
+
+| Moment | Shots to consider |
+|---|---|
+| Opening the world | top-down crane down, drone push in, time-lapse, or a simple held wide |
+| A character's entrance | feet-and-legs shot, feet-to-face reveal, silhouette in a doorway, lead track |
+| Introducing someone with attitude | hand-to-face reveal, low hero angle, cowboy shot |
+| Ordinary talk | master or medium, shoulder-level OTS, two-shot. Keep it simple. |
+| A secret, a lie, scheming | profile eye, rack focus from hands to face, slow push-in |
+| A standoff | Italian shot, hip level, a long static hold |
+| A realisation or shock | single-eye macro, dolly zoom, a slow push; crash zoom only in comedy |
+| A threat arriving | worm's-eye, push past a foreground object, back-to-front reveal |
+| A comedy beat | static frame for the gag, then the reaction close-up held |
+| Singing, whispering, intimacy | mouth close-up, choker |
+| Travel and chase | side track, vehicle track, chase shot, FPV drone, low track on the feet |
+| Panic, drunk, dizzy | body-mounted, Dutch angle, handheld |
+| A power moment | orbit, worm's-eye, slow motion |
+| Changing scene | match cut, occlusion wipe, pass-through, or a plain cut |
+| Ending | crane up or drone pull back, top-down mirroring the opening, or a held final face |
+
+**Three habits:**
+1. **Save the special shots.** Dolly zoom, Italian shot, orbit, single-eye macro and slow motion keep their power when used rarely, about once per film, on the moment that earns them.
+2. **Change size only for a reason.** A new shot should show something new: a closer feeling, a new detail, new geography. Two shots of the same size in a row are fine when the scene wants a steady rhythm.
+3. **Simple between the big ones.** Plainer shots around the turn make the turn land.
