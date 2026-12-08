@@ -133,6 +133,14 @@ Describe position relative to actual landmarks, not only screen-left/right. Do n
 
 The inherited state is the next shot's starting condition, not a frozen pose for the entire clip. An authored action may change it. An insert does not teleport off-screen characters or reset objects: their last established state persists until an action changes it.
 
+### Write the render record for the film ledger
+
+The Prompt Checker (`Curve Studios\Tools\Prompt Checker`) checks the next clip starting from the state you record here, so the next clip is checked against what the render really shows.
+
+1. After each render, write `clipNN-render.json` next to that clip's file in the project's `checker` folder: for each person and prop whose end state the video shows, the same fields as a starting state in `HOW-TO-USE.md`: position (`at`, measured against the same landmarks), body facing (an angle or `"toward:<id>"`), who they are looking at (`look_at`), posture (and face-up/face-down when lying), who holds a prop and in which hand (`held_by`, `held_hand`).
+2. Leave out anything the video does not show; never copy the planned value in its place.
+3. Run `node film.mjs "<project>\checker"`. Its "WHAT THE RENDER CHANGED" lines list every difference from the plan (for example "Lady: planned on the Man's left, render shows on his right"). Tell Sammy each one before the next prompt is built; the render is the truth for the next clip unless he decides to repair the clip.
+
 ## 5. Bind references for the next shot
 
 Provide a short usable legend with the images:

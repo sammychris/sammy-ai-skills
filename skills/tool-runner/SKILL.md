@@ -45,6 +45,18 @@ Makes every image in an anthology episode's BUILD.md. Character and creature she
 - If `last run.txt` ends with "Run Images needs your help", stop and report that line and the lines under it; Sammy sorts it out on his screen.
 - Site details live in `sites.json`; `Learn the sites.bat` (Sammy's double-click, free) saves page photos to `learn/` when a site changes. Fixing `sites.json` is brain work.
 
+### Prompt Checker (Desktop\Curve Studios\Tools\Prompt Checker)
+Checks every clip's movement before a Seedance render, plays it as a playback page, and keeps the film ledger. No AI, no credits. Full details: `HOW-TO-USE.md` in that folder.
+- **Brain (never the helper):** reads Sammy's prompt and writes or changes the clip's movement file (`<project>\checker\clip01.json`, `clip02.json` ...) and, after a render, the render record (`clipNN-render.json`). Reads the report, decides which fixes to suggest, and shows Sammy the REDs. Translation and judgment are where mistakes happen, so they stay with the brain.
+- **Who runs it:** a check takes about one second, so the brain runs it itself in the device shell (rule 2). A helper runs it only when it is already doing other tool steps in the same trip (for example saving the files and running `compile.py`).
+- **Helper's exact job, when it runs it:**
+  1. Save the movement files the brain wrote, word for word, to the exact paths the brain gives. Change nothing in them.
+  2. In the device shell, from the Prompt Checker folder, run exactly: `node film.mjs "<project>\checker"` (a whole film) or `node check.mjs "<file>"` (one clip), whichever the brief names.
+  3. Return the complete printed report as-is, every line, plus the paths of the files it wrote (`film-report.txt`, `film-ledger.json`, `clipNN-playback.html`, any `-fixed.json`).
+  4. Never: edit, fix, rename or delete a clip file, `-render.json` or any other file; copy an auto-fixed file over the original; summarise, shorten or explain the report; decide anything about REDs; open the playback page.
+  5. If the command prints an error instead of a report ("The scene file itself has mistakes", or a Node error), stop and return that text as-is. If it fails twice, stop and report in plain words.
+- After changing any Prompt Checker code, the brain (not the helper) runs `node run-tests.mjs`; every test must pass.
+
 ### Picture Desk (Desktop\Curve Studios\Tools\Picture Desk)
 One script, `picture_desk.py`, for every picture edit: no AI, no credits. It never changes or deletes the original; it saves new files.
 - Brain: decides the exact command and numbers (which page, the strip names, which panel to turn, the box to crop or cover). It looks at the result (a contact sheet) and judges it.
