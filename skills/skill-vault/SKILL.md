@@ -28,6 +28,17 @@ When the skill work for the session is finished (or before the chat ends, alongs
 - **New or second Claude account:** clone the repo, then add the skills he wants: SKILL.md-only skills as save cards (up to 3 per card), skills with extra files as `.skill` packages (zip of the skill folder).
 - **Compare first:** list which repo skills are newer than the account's copies and add only those.
 
+## 5. Tools: push every change automatically (repo sammychris/sammy-tools)
+Sammy's tools (code and settings) live in a second private repo, **sammychris/sammy-tools**: `curve-studios-tools/` (every folder in Desktop\Curve Studios\Tools), `clip-desk/` (Desktop\video tool), `x-reply-helper/`, `x-scheduler-operator/`, `continuity-sandbox-archive/`, and `backup-script/`. Its README table says where each folder lives on the PC.
+
+Unlike skills, tools are pushed **right away, without asking**, every time Claude changes a tool (Sammy, Dec 8 2026):
+1. Make and test the change on the PC as usual (the tool on the PC is the local copy).
+2. In the device shell run `python3 "Desktop\Curve Studios\Tools\GitHub Backup\backup-to-github.py"` (path under `~/mnt/Desktop/...`). It packs only code and settings into `Desktop\_sammy-tools-upload.tgz` and lists what it left out (pictures, videos, sign-ins, packages, backups, logs, big files, anything that looks like a password, cookie or key).
+3. Stage the upload, attach sammychris/sammy-tools with `add_repo` (access `push`) and clone it, replace the tool folders with the upload's contents (so deleted files are removed too), commit `Update tools: <names> (<date>)` and push to `main`. The PC shell cannot reach GitHub; the push goes from the cloud side.
+4. Delete the upload file from the Desktop and report in one line: which tools went up and the commit link. Tell Sammy if the script left out anything new.
+- A new tool folder on the PC: add it to the script's list and to the README table in the same push.
+- Never put pictures, videos, sign-ins, cookies, tokens or keys in the repo.
+
 ## Notes
 - Push only after his yes, and push changed skills only.
 - Built-in Anthropic skills (docx, pdf, xlsx, pptx, docs and similar) stay out of the repo; it holds his own skills.
