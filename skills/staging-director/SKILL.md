@@ -56,10 +56,20 @@ From scene-director (or gathered fast if absent):
 2. **The relationship + power** — who holds it, who wants something (governs who dominates the space and who gets the light).
 3. **The headline emotion + the turn** — the feeling the room must serve, and the moment it shifts (a power flip = a staging change).
 4. **The location** — from environment-designer if it exists; if not, note the light-relevant facts (where windows/sources are) and flag that environment-designer should lock the place.
+5. **The place picture** — the location image that will be attached to the Seedance prompt (`@Image` of the place). Seedance follows this picture in every wide shot, so the stage is built from it (Rule 0 below). If there is no place picture yet, say so and build the stage in words first; the place picture is then made to match the stage (top view like a map, plus other sides).
 
 If meaning is undefined, do not author a room on top of nothing — route back to scene-director first. A stage authored without meaning is just furniture.
 
 ---
+
+## RULE 0 — BUILD THE STAGE FROM THE PLACE PICTURE
+
+The stage must agree with the place picture, or Seedance follows the picture in wide shots and the words in close-ups, and the room changes from shot to shot (THE TASTER, Dec 2026: the picture showed the throne on a raised step apart from the table and the musicians beside the throne; the prompt said the table was in front of the queen and the musicians were at the far wall, so wide shots and close-ups disagreed).
+
+1. **Look at the place picture first** and list its fixed landmarks in plain words, exactly as the picture shows them: furniture, raised steps, doors, windows, the table end, where the musicians or background people stand, gaps between things. Note what is missing (for example "no table in front of the throne").
+2. **Place every person and every prop that the story uses against those landmarks** ("TASTER stands between the throne and the end of the long table, one step to the QUEEN's left"; "the QUEEN's goblet stands on the end of the long table, within her reach"). A prop that someone uses needs a real surface in the picture within reach.
+3. **When the story needs something the picture lacks** (a table in front of the throne), stop and ask Sammy: change the picture, or change the staging to fit the picture. Never write a landmark the picture does not show.
+4. **Hand the map to the Prompt Checker** as the first clip's starting stage (`checker\clip01.json`, landmarks as entities with `"landmark": true`). From then on the stage is not a global block: the checker tracks every move and writes one short stage line per shot from where everyone is at the start of that shot (`node stage-into-scene.mjs` puts the lines into the scene's `stage` fields; compile.py prints them after each shot).
 
 ## RULE 1 — THE AXIS (born here)
 

@@ -22,6 +22,14 @@ Accept a scene, story, world bible, or plain request ("design the wanderer's cam
 ---
 
 
+## WORKING WITH STAGING-DIRECTOR
+
+This skill decides **what the place is** (look, history, landmark, light sources, which furniture exists). staging-director decides **where everyone and everything is in it for a scene** (positions, distances, which surface each prop sits on). The place and the stage must agree, or Seedance follows the picture in wide shots and the words in close-ups and the room changes between shots.
+
+- **No place picture yet:** take staging-director's list of what the scene needs from the room (for example "a table within the queen's reach", "musicians where the taster can turn to them", "a door frame-left for the exit") and design the place around it. The place-picture prompt includes a top view like a map plus the other sides, describing only the place, so every needed surface, door and standing area is visible and placeable.
+- **Place picture already exists (locked location):** the picture is the truth for what exists. When staging-director reports that a scene needs something the place lacks, propose the smallest change to the place and its picture (keep the landmark and palette) and wait for Sammy's OK before any image run; or confirm that staging should adapt to the picture instead.
+- Name every fixed thing a scene will use in plain, absolute words ("the throne stands on a raised step, one step back from the end of the long table; the musicians stand to the right of the throne"). These names become the landmarks in the Prompt Checker's stage map.
+
 ## LOCATION PERSISTENCE MODE
 
 Choose before output:
