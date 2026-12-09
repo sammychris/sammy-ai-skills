@@ -60,7 +60,8 @@ The writer never translates or checks its own prompt: whoever wrote it fills gap
   2. Inputs ONLY: the strips and `shots.txt`, the character and place pictures, the names and ids from the clip file's `entities`, and the brief. Never the prompt, the plan or the chat.
   3. Fill the form for every shot ("can't tell" when unsure), save `clipNN-seen.json`, run `node film.mjs "<project>\checker"`, and return the "WHAT THE VIDEO REALLY SHOWS" part unchanged.
 - **All jobs, never:** change the prompt, fix anything, copy a `-fixed.json` over the original, or summarise someone else's report. If a command prints an error, return it as-is; after two failures, stop and say so in plain words.
-- **Brain:** writes the prompt with the skills, reads the result lines only (RESULT, GAPS, MEANING), fixes the prompt lines they point to, reruns only the failed step, and gives Sammy one line: "clear, ready to render" or "fixed n lines: ...". Sammy does not read the reports.
+- **Keep it cheap:** each helper start costs about 80k tokens whatever the brief, so start as few as possible. A multi-clip episode gets ONE translator for all its clips, ONE Haiku retelling for all, ONE judge for all; never one helper per clip. Rerun only the failed step, for the failed clip. Start Jobs C and D as the read-only helper type (Explore): they return their text and the brain saves it.
+- **Brain:** writes the prompt with the skills, runs `node status.mjs "<project>\checker"` (one line per clip: movement, gaps, meaning, video, then READY / NOT READY) and reads only that, opening a full report only for a line that is not clear. Fixes the prompt lines they point to, reruns only the failed step, and gives Sammy one line: "clear, ready to render" or "fixed n lines: ...". Sammy does not read the reports.
 - After changing any Prompt Checker code, the brain (not the helper) runs `node run-tests.mjs`; every test must pass.
 
 ### Picture Desk (Desktop\Curve Studios\Tools\Picture Desk)
