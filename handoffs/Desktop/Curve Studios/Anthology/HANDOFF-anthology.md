@@ -349,3 +349,10 @@ None yet.
 - **Remakes (about 126 credits on top of 462 Mage + 4 Hailuo):** THE SMALL THINGS (first went to Hailuo 5.0 because the box lacked `Site: mage`: PROP and VEHICLE sheets need that line, only CHARACTER/CREATURE/WORLD go to Mage by default); BEE (Mage blocked her twice as a minor; passed with a long-sleeved ankle-length smock and sandals); THE BRIDGE (first had a canal down the street and blue sea; reworded "dry cobbles, no water in the street, black river far below").
 - **Run Images trouble:** when a set comes back short ("only 3 of 4"), Sammy clicks Skip, then the made pictures are pulled from Mage history (`fetch_latest` job) or downloaded by Sammy, and Claude names them by looking. The fetch job hung once; downloading by hand was faster. Old/wrong versions are in `10 HALF TRUTH\images\old\`.
 - **Note:** the Man on the Hill came out with a short beard (not in the build); kept.
+
+## 2026-12-08 — 10 HALF TRUTH: the thirst/drowning line (approved by Sammy)
+- **Source:** an X post Sammy saw ("some men die of thirst while others die drowning"). Not copied word for word; rebuilt as Wren's own line, backed by the old image of dying of thirst beside water (Ancient Mariner) and the fact that boiling is the path between the two deaths.
+- **Plant, Scene 4:** Tam points at the two cups. "How did Papa die?" "Thirst." "And Mama?" "The river."
+- **Payoff, Scene 8 (the hill, when he hands her the glass):** Wren: "My father died of thirst. My mother drowned. They both listened to you." The man, gently: "Then they both heard something true." Held two-shot, glass untouched, lake behind, no music.
+- **Rule:** only these two beats. Not the old woman, no text card. Can also feed the X caption at posting time (x-post-writer).
+- **Files changed:** STORY.md (Scenes 4, 8, 9 wording, small-moments table, mirrored images, note in section 10), BUILD.md (THE LINE note under section 8).
