@@ -1,6 +1,6 @@
 ---
-name: skill-vault
-description: Keeps Sammy's skills backed up in his private GitHub repo sammychris/sammy-ai-skills. Use whenever a skill of his is created or changed in a session (ask once at the end, then push all changed skills together), and when he says push my skills, pull my skills, back up my skills, or set up skills on another account or PC.
+name: "skill-vault"
+description: "Keeps Sammy's skills backed up in his private GitHub repo sammychris/sammy-ai-skills: ask once at the end of a session to push changed skills, and pull skills onto a PC or another account."
 ---
 
 # Skill Vault

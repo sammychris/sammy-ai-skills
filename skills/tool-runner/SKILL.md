@@ -47,14 +47,18 @@ Makes every image in an anthology episode's BUILD.md. Character and creature she
 
 ### Prompt Checker (Desktop\Curve Studios\Tools\Prompt Checker)
 Checks every clip's movement before a Seedance render, plays it as a playback page, and keeps the film ledger. No AI, no credits. Full details: `HOW-TO-USE.md` in that folder.
-- **Brain (never the helper):** reads Sammy's prompt and writes or changes the clip's movement file (`<project>\checker\clip01.json`, `clip02.json` ...) and, after a render, the render record (`clipNN-render.json`). Reads the report, decides which fixes to suggest, and shows Sammy the REDs. Translation and judgment are where mistakes happen, so they stay with the brain.
-- **Who runs it:** a check takes about one second, so the brain runs it itself in the device shell (rule 2). A helper runs it only when it is already doing other tool steps in the same trip (for example saving the files and running `compile.py`).
-- **Helper's exact job, when it runs it:**
-  1. Save the movement files the brain wrote, word for word, to the exact paths the brain gives. Change nothing in them.
-  2. In the device shell, from the Prompt Checker folder, run exactly: `node film.mjs "<project>\checker"` (a whole film) or `node check.mjs "<file>"` (one clip), whichever the brief names.
-  3. Return the complete printed report as-is, every line, plus the paths of the files it wrote (`film-report.txt`, `film-ledger.json`, `clipNN-playback.html`, any `-fixed.json`).
-  4. Never: edit, fix, rename or delete a clip file, `-render.json` or any other file; copy an auto-fixed file over the original; summarise, shorten or explain the report; decide anything about REDs; open the playback page.
-  5. If the command prints an error instead of a report ("The scene file itself has mistakes", or a Node error), stop and return that text as-is. If it fails twice, stop and report in plain words.
+The writer never translates or checks its own prompt: whoever wrote it fills gaps without seeing them. Two jobs go to a **fresh Sonnet 5.5 helper** (never Haiku), each started new, with no planning chat:
+
+- **Job A - Fresh translator (before the render).** Inputs ONLY: the final Seedance prompt (`prompt.txt`), the pictures attached to it, `HOW-TO-USE.md`, the save path, and (for clip 2 onward) the earlier clip files in the same `checker` folder. Never the story, the planning chat or the skills.
+  1. Translate literally into `<project>\checker\clipNN.json` by the rules in HOW-TO-USE ("Fresh translator"). Anything the checker needs that the prompt does not say gets a neutral value plus an `unstated` note.
+  2. Run `node film.mjs "<project>\checker"` from the Prompt Checker folder.
+  3. Return the complete report, every line, plus the file paths.
+- **Job B - Fresh video reader (after the render).**
+  1. Run `node frames.mjs "<take.mp4>" "<scene folder>\scene.json" "<project>\checker\clipNN-frames"` (finds the real cuts and makes one picture strip per shot).
+  2. Inputs ONLY: the strips and `shots.txt`, the character and place pictures, the names and ids from the clip file's `entities`, and the "Video reader" section of HOW-TO-USE. Never the prompt, the plan or the chat.
+  3. Fill the form for every shot ("can't tell" when unsure), save `clipNN-seen.json`, run `node film.mjs "<project>\checker"`, and return the "WHAT THE VIDEO REALLY SHOWS" part unchanged.
+- **Both jobs, never:** change the prompt, fix anything, copy a `-fixed.json` over the original, summarise or judge the report. If the command prints an error, return it as-is; after two failures, stop and say so in plain words.
+- **Brain:** writes the prompt with the skills, reads both reports, suggests fixes for REDs, gaps and video differences, and shows them to Sammy; he approves.
 - After changing any Prompt Checker code, the brain (not the helper) runs `node run-tests.mjs`; every test must pass.
 
 ### Picture Desk (Desktop\Curve Studios\Tools\Picture Desk)

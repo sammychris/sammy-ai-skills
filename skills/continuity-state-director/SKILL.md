@@ -137,9 +137,10 @@ The inherited state is the next shot's starting condition, not a frozen pose for
 
 The Prompt Checker (`Curve Studios\Tools\Prompt Checker`) checks the next clip starting from the state you record here, so the next clip is checked against what the render really shows.
 
-1. After each render, write `clipNN-render.json` next to that clip's file in the project's `checker` folder: for each person and prop whose end state the video shows, the same fields as a starting state in `HOW-TO-USE.md`: position (`at`, measured against the same landmarks), body facing (an angle or `"toward:<id>"`), who they are looking at (`look_at`), posture (and face-up/face-down when lying), who holds a prop and in which hand (`held_by`, `held_hand`).
-2. Leave out anything the video does not show; never copy the planned value in its place.
-3. Run `node film.mjs "<project>\checker"`. Its "WHAT THE RENDER CHANGED" lines list every difference from the plan (for example "Lady: planned on the Man's left, render shows on his right"). Tell Sammy each one before the next prompt is built; the render is the truth for the next clip unless he decides to repair the clip.
+1. The record is read by a fresh Sonnet 5.5 video reader (tool-runner, Job B), never by the session that wrote the prompt, so it shows what the video holds, not what was hoped for. `frames.mjs` finds the real cuts and makes one start | middle | end strip per shot; the reader fills `clipNN-seen.json` for every shot: who is in frame, posture, screen side, what is in each hand, where they look, which things are visible, and notes on anything odd.
+2. "can't tell" whenever unsure; never the planned value in its place.
+3. `node film.mjs "<project>\checker"` prints "WHAT THE VIDEO REALLY SHOWS vs the plan" shot by shot (for example "TASTER is left of QUEEN in the video, but the plan has them the other way round"). Tell Sammy each one before the next prompt is built; the video is the truth for the next clip unless he decides to repair the clip.
+4. A hand-written `clipNN-render.json` (end positions with landmarks) still works when exact spots matter.
 
 ## 5. Bind references for the next shot
 

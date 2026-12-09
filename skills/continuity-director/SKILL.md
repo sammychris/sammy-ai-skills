@@ -21,13 +21,13 @@ Every project keeps a **film ledger**: one movement file per clip in the project
 
 For every clip, before the Seedance prompt is compiled:
 
-1. Write the clip's file from the stage map and the shot states (one line per movement, in story order). Follow the translation rules in `HOW-TO-USE.md`: camera where the prompt puts it; `holds` for eyes that stay on someone; `reset` for a scene change or time skip; moves only when written; dialogue and expressions go in `expressions`.
-2. Run `node film.mjs "<project>\checker"` from the Prompt Checker folder. It checks every clip in order, so a redo of an earlier clip rechecks everything after it. Running the command can go to the tool-runner helper; reading the report and choosing fixes stays here.
+1. This skill plans the stage and the shot states, and the prompt is written from them. The clip's movement file is NOT written here: a fresh Sonnet 5.5 translator (tool-runner, Job A) that sees only the final prompt and its pictures translates it into `checker\clipNN.json`, marks everything the prompt never says as `unstated`, and runs `node film.mjs "<project>\checker"`. The writer can't see the gaps in its own words; a fresh reader can.
+2. Read the returned report. Each clip is checked in order, so a redo of an earlier clip rechecks everything after it. Gaps (" . " lines) are things Seedance will decide on its own: write the ones that matter into the shot or its stage line.
 3. RED = a real mistake. The checker adds the smallest missing bridge itself and shows the fix it proved; GREY = a knock-on that disappears once the earlier mistake is fixed. Show Sammy the REDs with their fixes; after his yes, write the fixes into the shots and run again until there is no RED.
 4. CHECK notes are judgment calls (side-profile faces, a camera position the prompt does not state). Mention them in one line each.
 5. The checker never rewrites emotion, faces, style or camera wording; only the movement that the fix needs changes.
 
-After each render, continuity-state-director writes `clipNN-render.json` (what the video really shows at the end); the next clip is then checked from that, not from what this prompt planned.
+After each render, a fresh Sonnet video reader (tool-runner, Job B) writes `clipNN-seen.json` from picture strips of the real shots; the report lists every difference from the plan shot by shot, and the next clip is checked from what the video really shows, not from what this prompt planned.
 
 ## Authority
 
