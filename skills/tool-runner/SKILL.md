@@ -47,18 +47,20 @@ Makes every image in an anthology episode's BUILD.md. Character and creature she
 
 ### Prompt Checker (Desktop\Curve Studios\Tools\Prompt Checker)
 Checks every clip's movement before a Seedance render, plays it as a playback page, and keeps the film ledger. No AI, no credits. Full details: `HOW-TO-USE.md` in that folder.
-The writer never translates or checks its own prompt: whoever wrote it fills gaps without seeing them. Two jobs go to a **fresh Sonnet 5.5 helper** (never Haiku), each started new, with no planning chat:
+The writer never translates or checks its own prompt: whoever wrote it fills gaps without seeing them. Four fresh helper jobs, each started new with no planning chat, each given ONE short brief from `Prompt Checker\briefs\` and nothing else (that keeps them cheap). Run them in this order and rerun only a step that failed:
 
-- **Job A - Fresh translator (before the render).** Inputs ONLY: the final Seedance prompt (`prompt.txt`), the pictures attached to it, `HOW-TO-USE.md`, the save path, and (for clip 2 onward) the earlier clip files in the same `checker` folder. Never the story, the planning chat or the skills.
-  1. Translate literally into `<project>\checker\clipNN.json` by the rules in HOW-TO-USE ("Fresh translator"). Anything the checker needs that the prompt does not say gets a neutral value plus an `unstated` note.
+- **Job A - Fresh translator (Sonnet 5.5, before the render).** Brief: `briefs\translator.md`. Inputs ONLY: the final Seedance prompt (`prompt.txt`), the pictures attached to it, the brief, the save path, and (for clip 2 onward) the earlier clip files in the same `checker` folder. Never the story, the planning chat or the skills.
+  1. Translate literally into `<project>\checker\clipNN.json`. Anything the checker needs that the prompt does not say gets a neutral value plus an `unstated` note, including any he/she that could mean two people.
   2. Run `node film.mjs "<project>\checker"` from the Prompt Checker folder.
   3. Return the complete report, every line, plus the file paths.
-- **Job B - Fresh video reader (after the render).**
+- **Job C - Retell (Haiku 5.5, before the render, after Job A is clean).** Brief: `briefs\retell.md`. Inputs ONLY: `prompt.txt` and its pictures. Writes `clipNN-retell.md`: the story in 2-3 sentences, one plain line per shot in its own words, and everything that confused it.
+- **Job D - Meaning judge (Sonnet 5.5, right after Job C).** First run `node intent.mjs "<scene folder>\scene.json" "<project>\checker\clipNN-intent.txt"`. Brief: `briefs\judge.md`. Inputs ONLY: the intent file, the retelling and `prompt.txt`. Writes `clipNN-meaning.md`: "MEANING: CLEAR", or each shot where Haiku understood something different from what we meant, with the prompt line and a clearer line that SHOWS the meaning.
+- **Job B - Fresh video reader (Sonnet 5.5, after the render, only when a next clip continues from this one or something looks wrong).** Brief: `briefs\video-reader.md`.
   1. Run `node frames.mjs "<take.mp4>" "<scene folder>\scene.json" "<project>\checker\clipNN-frames"` (finds the real cuts and makes one picture strip per shot).
-  2. Inputs ONLY: the strips and `shots.txt`, the character and place pictures, the names and ids from the clip file's `entities`, and the "Video reader" section of HOW-TO-USE. Never the prompt, the plan or the chat.
+  2. Inputs ONLY: the strips and `shots.txt`, the character and place pictures, the names and ids from the clip file's `entities`, and the brief. Never the prompt, the plan or the chat.
   3. Fill the form for every shot ("can't tell" when unsure), save `clipNN-seen.json`, run `node film.mjs "<project>\checker"`, and return the "WHAT THE VIDEO REALLY SHOWS" part unchanged.
-- **Both jobs, never:** change the prompt, fix anything, copy a `-fixed.json` over the original, summarise or judge the report. If the command prints an error, return it as-is; after two failures, stop and say so in plain words.
-- **Brain:** writes the prompt with the skills, reads both reports, suggests fixes for REDs, gaps and video differences, and shows them to Sammy; he approves.
+- **All jobs, never:** change the prompt, fix anything, copy a `-fixed.json` over the original, or summarise someone else's report. If a command prints an error, return it as-is; after two failures, stop and say so in plain words.
+- **Brain:** writes the prompt with the skills, reads the result lines only (RESULT, GAPS, MEANING), fixes the prompt lines they point to, reruns only the failed step, and gives Sammy one line: "clear, ready to render" or "fixed n lines: ...". Sammy does not read the reports.
 - After changing any Prompt Checker code, the brain (not the helper) runs `node run-tests.mjs`; every test must pass.
 
 ### Picture Desk (Desktop\Curve Studios\Tools\Picture Desk)
