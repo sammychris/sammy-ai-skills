@@ -84,7 +84,9 @@ Every clip runs the full chain below, and every skill is implemented in full, ne
 ### START SCENE / next approved scene
 
 1. **Check, then pull once:** reuse the existing `<PROJECT>_HISTORY.md`; read it once when committed context is not already reliably present. Restore accepted recurring anchors, environments, style, props/devices, behavior, continuity end-states, and prior production canon.
-2. **scene-director** — develop the complete rough scene, meaning/tone/turn, raw specialist material, and story-level `SPATIAL RELATIONSHIP LOCKS`.
+**Skill stamps (Dec 2026):** each skill in this chain, when it finishes, adds its name to scene.json `"skills_run"`. The scene's kinds go in `"kind"` (dialogue, fight, fight-hand, fight-weapons, one-vs-many, war, chase, flight, dance, effects, destruction, reflection, crowd, transformation, performance). `compile.py` stops if a skill this scene needs has no stamp; a skill left out on purpose goes in `"skills_skipped"` with its reason. A stamp means the skill really ran in this session, never a name added to pass the check.
+
+2. **scene-director** — develop the complete rough scene, meaning/tone/turn, raw specialist material, and story-level `SPATIAL RELATIONSHIP LOCKS`. Also write scene.json `"intent"`: the story beats in order, one plain line each, including any hidden meaning the viewer must get (for example "the leaf she chews protects her from the poison she put in the wine"). The meaning judge compares the prompt against these lines.
 3. **style-director** — inherit the Global Style Lock and resolve any scoped Style Exception.
 4. **staging-director** — establish the normal stage geometry: positions, distances, axis, eyelines, light, paths, entrances/exits.
 5. **Primary scene specialist only when needed** — dialogue / MMA / weapon / cinematic fight / shonen / superpower / web acrobatics / war / assault / vehicle / flight / dance / transformation. Use the smallest necessary set. A nested specialist is allowed only when its movement grammar genuinely sits inside the primary action (for example web-acrobatics inside broader superpower action). Specialists own craft grammar and return camera-read requirements, not a competing final shot list.
@@ -98,10 +100,11 @@ Every clip runs the full chain below, and every skill is implemented in full, ne
 12. **Storyboard** — optional/on request or when it would materially solve a difficult spatial/visual review problem. It cannot rewrite continuity or upstream direction.
 13. **production-reference-director** — create only missing/changed-state references that passed the audit and are explicitly authorized.
 14. **seedance-director** — compile the accepted scene package under its own contract. When the project has the Scene Handoff Tool, compile through it (`tools/compile.py`): it builds the numbered pictures, prompt, checklist (NEW/OLD, IMAGE/DESCRIPTION, who is in each shot), stage map and continuity record into one ready folder and zip, and it blocks the build when a routing rule is broken. Every clip's handoff to the user includes the STAGE and LAST FRAME pictures, the stage map, the continuity record and the checklist.
-15. User tests/reviews. Corrections stay scoped and rerun only affected skills.
+15. **Check chain before the render** (tool-runner, Prompt Checker): `compile.py` has already passed the skill stamps and the swap checks (he/she that could mean two people, a name written two ways, a name with no picture). Then the fresh Sonnet translator plus the code (Job A), the Haiku retelling (Job C) and the Sonnet meaning judge (Job D). Fix what they point to and rerun only the failed step until RESULT is clean and MEANING is CLEAR. Tell Sammy in one line, then wait for `GENERATE`.
+16. User tests/reviews. Corrections stay scoped and rerun only affected skills.
     - **Render review:** check every returned render face by face against its prompt (`tools/review.py` sheets), then route defects to **shot-repair-director**. When several renders exist, pick the best pieces from each and join them into the final cut (`tools/splice.py`). The final cut, not the raw render, supplies the next clip's STAGE and LAST FRAME.
     - For an independently generated continuation clip, invoke **continuity-state-director** on the prior accepted clip + continuity ledger, and carry the STAGE picture and LAST FRAME through the Scene Handoff Tool. The new clip's first shot is a fresh shot, never a continuation of the last frame.
-16. **Final scene approval = COMMIT.** Append one immutable scene commit to `<PROJECT>_HISTORY.md`.
+17. **Final scene approval = COMMIT.** Append one immutable scene commit to `<PROJECT>_HISTORY.md`.
 
 ## What a scene commit stores
 
