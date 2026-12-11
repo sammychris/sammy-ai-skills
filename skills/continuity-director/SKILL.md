@@ -13,16 +13,18 @@ Act as script supervisor for independently generated video shots. Preserve the p
 
 Do not rely on a model remembering a prior shot. Restate the constraints that matter to the current shot, but do not bury the action under unrelated repetition.
 
-## Prompt Checker and film ledger (runs on every clip before Seedance)
+## Prompt Checker and film ledger (scenes with physical action, once per scene, before Seedance)
+
+**When (Sammy, Dec 10 2026):** run it on scenes with physical action (fights, grabs, props passed, people moving between spots), ONCE on the whole scene (all its clips in one film run), never clip by clip. Talky scenes skip it. Fix only real order mistakes (a missing pick-up, reaching too far, a position jump) in a few words; never add words to the prompt to please face/eye/side warnings, and never put its stage lines into the prompt (they made the QUIET COOK prompt twice as long and the model dropped people). The brain may write the movement file itself; the fresh translator is optional.
 
 The checks in this skill are enforced by code: the **Prompt Checker** in `Curve Studios\Tools\Prompt Checker` (how-to and scene format: `HOW-TO-USE.md` there). It holds the stage and checks every shot from where the last one ended: distance and reach, posture bridges (sit → stand, face-up → face-down), facing and eyes (already looking, looking or turning to the wrong side), hands (which hand holds what), camera side and who is left of whom on screen, direction of travel on screen, and any face, expression or dialogue written for someone the camera cannot see.
 
 Every project keeps a **film ledger**: one movement file per clip in the project's folder, `checker\clip01.json`, `clip02.json` ... Clip 1 defines everyone; later clips list only new people/things and the camera, and everyone else is carried in from where the last clip really ended.
 
-For every clip, before the Seedance prompt is compiled:
+When it runs, before the Seedance prompt is compiled:
 
 1. This skill plans the stage and the shot states, and the prompt is written from them. The clip's movement file is NOT written here: a fresh Sonnet 5.5 translator (tool-runner, Job A) that sees only the final prompt and its pictures translates it into `checker\clipNN.json`, marks everything the prompt never says as `unstated`, and runs `node film.mjs "<project>\checker"`. The writer can't see the gaps in its own words; a fresh reader can.
-2. Read the returned report. Each clip is checked in order, so a redo of an earlier clip rechecks everything after it. Gaps (" . " lines) are things Seedance will decide on its own: write the ones that matter into the shot or its stage line.
+2. Read the returned report. Each clip is checked in order, so a redo of an earlier clip rechecks everything after it. Gaps (" . " lines) are things Seedance will decide on its own: write the ones that matter into the shot in a few words.
 3. RED = a real mistake. The checker adds the smallest missing bridge itself and shows the fix it proved; GREY = a knock-on that disappears once the earlier mistake is fixed. Show Sammy the REDs with their fixes; after his yes, write the fixes into the shots and run again until there is no RED.
 4. CHECK notes are judgment calls (side-profile faces, a camera position the prompt does not state). Mention them in one line each.
 5. The checker never rewrites emotion, faces, style or camera wording; only the movement that the fix needs changes.
@@ -209,7 +211,7 @@ AFFECTED SHOTS AFTER CORRECTIONS
 <minimal set>
 ```
 
-No Chinese duplicate by default. No mandatory storyboard or per-shot ledger files. The one required validation is the Prompt Checker film run above (one movement file per clip).
+No Chinese duplicate by default. No mandatory storyboard or per-shot ledger files. The Prompt Checker film run above is required only for scenes with physical action (one movement file per clip, checked together as one scene).
 ---
 
 # FEATURE ADDITION — RELATIONAL CONTINUITY LOCKS

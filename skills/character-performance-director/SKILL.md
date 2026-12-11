@@ -181,7 +181,7 @@ Emotion is the result of the action working or failing; we don't play the emotio
 
 ### 3.2 One turn per shot
 
-- Each shot holds **one emotional turn** and **2 to 3 visible actions**, then lets the last pose **settle** for a moment.
+- Each shot holds **one emotional turn** and **2 to 3 visible actions**, then lets the last pose **settle** for a moment. Of those, **only ONE is the personality touch** (see section 8); the rest is plain story action. Never stack 4-5 acting notes in one shot.
 - More than that and the model blurs it. Less and the shot is empty.
 
 ### 3.3 The body: bold, readable poses
@@ -239,6 +239,7 @@ Emotion is the result of the action working or failing; we don't play the emotio
 ### 3.7 Real-life texture (from real-moment-director, used on every dial)
 
 - **The moment before:** each character arrives mid-something, still finishing a laugh, carrying shopping, out of breath. The first frame shows it.
+- **The threat's entrance (Sammy, Dec 10 2026):** when danger arrives, it arrives through the character's signature detail before the face: the cigarette drawn on and flicked away, the boots stepping into frame, the hand on the hidden gun. Hand blocking-director this detail for the episode's first shot; the menace is in how the person waits and moves, never in a wide of them standing.
 - **Keeps working:** the listener keeps doing their task and reacts late. The task stops when the talk hits something important; that stop is a strong moment.
 - **One incident when it fits:** a small thing from the place, like a fly waved off, a phone buzzing on the next desk, a pelican flapping. It sits in a pause or in the background.
 
@@ -342,6 +343,7 @@ blocking-director builds the final shot list. This skill tells it which performa
 
 ## 8. Writing it into the prompt (Scene Handoff Tool, simple format)
 
+- **Full personality in the decisions, one action per shot in the prompt (Sammy, Dec 10 2026).** The personality card holds the whole person (who they are, energy, walk, voice, habits); it never goes into the prompt as a description. Each shot carries ONE behaviour that comes from that personality, plus at most one or two words of manner ("says lazily", "a small kind smile"). Spread the personality across the scene: the same trait shows through a different action in each shot, so it builds (Vance's laziness: his hand dragging over the stools, then the gun laid down with a lazy clack, then never looking at the money). Never stack four or five acting notes in one shot: the model drops them all. Tested on THE QUIET COOK QC1: take 1 (4-5 notes per shot, 12,900-character prompt) lost the details; take 2 (one per shot, 6,800 characters) showed every personality and won by a mile.
 - **Picture tags** carry the look from the card in a few words: "Picture 1: BRUNO, round tortoise courier in a tight vest and backwards cap, half-closed eyes."
 - **One line per shot**, timed to the audio, with camera, then the acting in visible words, then the reaction or settle:
 

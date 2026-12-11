@@ -52,7 +52,7 @@ New story: `tools/new_movie.py "<Curve Studios>/<STORY>" [--aspect 16:9]` makes 
 **Default: Run Scene, no Claude needed.** Sammy double-clicks `Tools/Run Scene/Run scene.bat`.
 - It takes the newest ready pack (or a scene folder dragged onto the .bat).
 - Enter = CapCut website (default); or he types dreamina, flova or pixverse.
-- It opens the site in its own Chrome window (Sammy signs in there once per site), uploads every file in attachments.json order, pastes prompt.txt and reads it back, then shows a box on the page: file count, prompt check, settings to check (model, ratio, 480p, seconds), files to add by hand, and "Generate?".
+- It opens the site in its own Chrome window (Sammy signs in there once per site), uploads every file in attachments.json order, then the pack's sound or video file (e.g. the scene audio = @Audio1; since Dec 10 2026), pastes prompt.txt and reads it back, then shows a box on the page: file count, prompt check, settings to check (model, ratio, 480p, seconds), files to add by hand, and "Generate?".
 - Sammy clicks Generate; the script clicks the site's Generate button once. It never generates without that click and does not watch the page.
 - Site addresses and which box is which live in `Tools/Run Scene/sites.json`. When a site changes its page or Run Scene shows "needs your help" twice, fix sites.json (or run.js) — a Sonnet helper can do this; Opus checks the fix.
 

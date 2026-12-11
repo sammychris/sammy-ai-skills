@@ -76,6 +76,14 @@ Process:
 
 ---
 
+## ONE SHEET PER SCENE — words or one combined sheet (Sammy, Dec 10 2026)
+
+Before writing any picture prompt for a scene, list everything new the scene needs: characters, vehicles, props. For each, choose:
+1. **Words only:** one-off characters and things (seen once, never again) are described in the prompt. No sheet.
+2. **One combined sheet:** everything new that needs a picture goes on ONE sheet together (people with their props and vehicles), each view separate with clear space, no labels. It is then cropped into separate references (one face per crop).
+
+Never one sheet per item: it wastes credits. Example (QUIET COOK EP02): the getaway DRIVER and his CAR on one sheet: the car front, side, back and inside on the top row; the driver full body front and side, face close-up front and side profile on the bottom row; cropped into DRIVER and CAR.
+
 ## OUTPUT — three deliverables, in this order
 
 ### 1. Design Brief

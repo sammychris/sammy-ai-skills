@@ -46,7 +46,8 @@ Makes every image in an anthology episode's BUILD.md. Character and creature she
 - Site details live in `sites.json`; `Learn the sites.bat` (Sammy's double-click, free) saves page photos to `learn/` when a site changes. Fixing `sites.json` is brain work.
 
 ### Prompt Checker (Desktop\Curve Studios\Tools\Prompt Checker)
-Checks every clip's movement before a Seedance render, plays it as a playback page, and keeps the film ledger. No AI, no credits. Full details: `HOW-TO-USE.md` in that folder.
+Checks a scene's movement before a Seedance render, plays it as a playback page, and keeps the film ledger. No AI, no credits. Full details: `HOW-TO-USE.md` in that folder.
+**Since Dec 10 2026 (Sammy):** only for scenes with physical action, once on the whole scene. Jobs C (retell) and D (meaning judge) are RETIRED: never start them. Job A is optional: the brain may write the movement file itself (about 5 minutes). Job B (video reader) stays as written.
 The writer never translates or checks its own prompt: whoever wrote it fills gaps without seeing them. Four fresh helper jobs, each started new with no planning chat, each given ONE short brief from `Prompt Checker\briefs\` and nothing else (that keeps them cheap). Run them in this order and rerun only a step that failed:
 
 - **Job A - Fresh translator (Sonnet 5.5, before the render).** Brief: `briefs\translator.md`. Inputs ONLY: the final Seedance prompt (`prompt.txt`), the pictures attached to it, the brief, the save path, and (for clip 2 onward) the earlier clip files in the same `checker` folder. Never the story, the planning chat or the skills.
