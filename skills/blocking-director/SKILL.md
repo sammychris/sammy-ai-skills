@@ -165,6 +165,13 @@ On X, video autoplays muted in the feed, and viewers decide to stay or scroll wi
 5. **Shot 1 lasts 1.5–3 s and cuts by 3 s.** Choose one opener: a tracking or push-in shot already moving with the hero; a close insert of the key object or face mid-action; or a striking face close-up at the peak of a reaction. Shot 2 adds new information (usually the threat or the reveal).
 6. **Frame 1 works as a thumbnail:** faces clear, strong contrast, the main subject large in frame.
 
+7. **Never open on people just standing or on a plain place view (Sammy, Dec 10 2026).** QUIET COOK EP01 opened on a wide of two men standing in the rain: a picture of a place, not a moment, and the weakest opening in the series. Open on **the moment before** something bad happens, through a detail that shows who is coming and that something is wrong:
+   - **The threat's signature detail:** a mouth drawing on a cigarette in the rain, the butt flicked down and crushed under a boot, a hand checking the gun under the coat, a ring tapping a car roof.
+   - **Feet first:** boots stepping into frame toward the door; the face withheld (back of the head, a shadow) until the wide.
+   - **Then the place, now loaded:** the wide or the over-the-shoulder toward the target (the lit diner, the couple small in the window). The audience now knows more than the people inside (Hitchcock's bomb under the table: tell the audience about the bomb, and the calm scene becomes suspense).
+   - **Stillness is allowed, emptiness is not:** a slow, quiet opener works when the frame holds a threat in extreme close-up (Leone's waiting gunmen); a wide with nothing happening never works.
+   Order: detail (who) → place (where) → the threat's view of the target (what is about to happen). Ask character-performance-director for the threat's signature item and idle habit, and use it in shot 1.
+
 Print a **HOOK LINE** at the top of the Blocking plan for part 1:
 ```text
 HOOK (0–3 s, sound off): [what the viewer sees: who, the threat, the motion in frame 1] — opener: [tracking / push-in / insert / face close-up]
@@ -268,6 +275,14 @@ Impact recoil, shake, whip, snap zoom, and collision impulses remain split betwe
 - End moving shots with usable motion into the cut; avoid a frozen tail.
 - Re-anchor position and facing after every cut.
 - Keep enough reactions, inserts, and geography to protect the edit.
+
+### 8. Write the shots short (Sammy, Dec 10 2026)
+
+The skills decide; the prompt reports only the result. Tested on THE QUIET COOK QC1: the same 15 shots at 6,800 characters beat the 12,900-character version "by a mile" (people stayed in frame, details landed).
+- **Positions once at the top** (2-4 lines). They hold until a shot changes them; no per-shot stage lines.
+- **Each shot:** one camera line + one or two plain action sentences (who is in frame and on which side, the main action, the spoken line, one personality touch). The story sets the shot count; shots stay short, so a longer clip just grows.
+- **Name everyone who stands in the frame** in wide and group shots. Never call it a "two-shot" when three people stand there: the model drops the third (Ben vanished from the revolver and grab shots in QC1 take 1).
+- **Never in the prompt:** the skills' reasoning, eyeline essays, positions of people off screen, faces/clothes/rooms the pictures already show.
 
 ## Output format
 
@@ -751,3 +766,46 @@ So:
 1. **Save the special shots.** Dolly zoom, Italian shot, orbit, single-eye macro and slow motion keep their power when used rarely, about once per film, on the moment that earns them.
 2. **Change size only for a reason.** A new shot should show something new: a closer feeling, a new detail, new geography. Two shots of the same size in a row are fine when the scene wants a steady rhythm.
 3. **Simple between the big ones.** Plainer shots around the turn make the turn land.
+
+---
+
+# FEATURE ADDITION — SCREENS THAT CARRY NEWS, AND FOOT CHASES (Dec 11 2026, research-backed)
+
+Both are menus, not recipes. Pick the option that fits the scene; only the principle is fixed.
+
+## 1. A screen carries the news (TV, phone, laptop, a video)
+
+**Principle:** when the news on a screen matters, the audience looks at ONE thing at a time: the screen, or the face. Never frame the screen and another action so that they compete (QUIET COOK EP03: a TV sharp in the foreground with a boxing fight soft behind it split the attention and read weak; the later shots of Marlow turning to the wall TV, taking the remote and holding his wrist to the frozen picture read real). Screenwriting practice says the same: unless the characters are staring at the TV, the audience is split between two streams of information (John August).
+
+Options (choose by the scene):
+1. **Background TV, a line stops them:** the TV is already on, playing like noise, while the character works; one line or sound catches them; they stop and turn; then the screen gets its own shot. The most realistic version (the TV droning when he walks in, The Manchurian Candidate).
+2. **Open on the screen:** start on the news itself, then reveal who is watching. Best as an episode opener or when the news matters more to the audience than to the character.
+3. **Over the shoulder of the watcher:** the watcher a dark foreground shape, the screen sharp beyond. Works only when the watcher is doing nothing else.
+4. **Screen insert, then a push-in on the face:** the insert carries the information, the slow push-in ends on the realisation.
+
+Also:
+- A propped phone playing to nobody does not make sense (EP03 take 1); someone must be watching, or it must be a TV in the room.
+- No lucky channel-flip onto exactly their story unless the news is running it everywhere.
+- Screens in AI video grow fake writing: keep screens free of text in the prompt ("no writing on screen"), or plan to cover them in the edit.
+
+## 2. Foot chases
+
+**Principle:** the chaser runs for real, and the chase shows who they are. A chase overrides the personality walk: a heavy, slow character sprints, and his weight shows as effort, not slowness (QUIET COOK EP04: Ben written "at a heavy steady stride", three shots mostly from behind, read as a jog).
+
+Give the chase real time: about 5-6 s and 4-5 shots at least. Pick from:
+- **Side track:** the camera keeps pace beside the runner, the background racing past (speed).
+- **Low by the feet:** boots splashing, sliding, sneakers scrambling (force).
+- **The runner looking back:** his face over his shoulder (fear).
+- **The chaser's view of the gap:** the runner ahead, the gap shrinking.
+- **Tighter and tighter:** shot sizes close in as the gap closes.
+- **One obstacle or stumble:** a slip, keys dropped, a fence, a car door that won't open; it makes the catch believable.
+- **The grab as its own impact shot:** the hand slams onto the arm or collar, then a short hold (reaction hold rules apply).
+
+Always:
+- More than one angle; never a chase filmed only from behind.
+- A steady frame: let the runners' movement carry the energy, no fake shake (also safer for AI video).
+- The key person near the centre of the frame, so the viewer always knows who is where.
+- Close-ups and cutaways make the chase feel faster than the runners are.
+- Cut on the rhythm: each cut picks up the motion of the last.
+
+Sources (Dec 11 2026): John August on TV in scenes; Shot Zero, The Manchurian Candidate scene anatomy; StudioBinder push-in; Backstage reaction shots; Videomaker dynamic chase scenes; No Film School action tricks and chase rhythm; StudioBinder chase shots; Empire best foot chases (Point Break).
