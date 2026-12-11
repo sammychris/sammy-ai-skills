@@ -36,7 +36,7 @@ Known small issues / ideas:
 - [x] `recap_helper.py`: watcher + Chrome door on 127.0.0.1:47913 (only chrome-extension origin + X-Recap header; exclusive bind so only one helper runs). **A waiting plan goes before Listening new clips** (2026-11-17 fix: 22 waiting clips had blocked a build for hours). `HF_HUB_OFFLINE=1`: never downloads models (a stuck download had frozen it).
 - [x] Builds save with x264 **veryfast** (2026-11-17: medium was ~4 s per video second on this 4-core PC, 10 min builds). `"best_quality": true` in a plan for the slow setting. Word times estimated (instant); `"exact_words": true` listens (~13 s a line).
 - [x] `recap_queue.py` (Telegram + queue + download), `chrome-extension\` v1.2, `recap_cleanup.py`.
-- [x] Skill **movie-recap-director** in the claude.ai account (backup copy in `skill-update\`). All PC skill copies were compared with the account and removed: every skill lives once, in the account.
+- [x] Skill **movie-recap-director** in the claude.ai account (old backup copy moved to `C:\Users\SAMMY\Old skill copies`, Dec 11; the live backup is GitHub sammy-ai-skills). All PC skill copies were compared with the account and removed: every skill lives once, in the account.
 
 ## 5. Decisions (and why)
 - **Voice = CapCut "Narrative Male"**; Microsoft voices are "very robotic" to Sammy. Speed 1.36 on CapCut files (his choice). Never re-pitch.
