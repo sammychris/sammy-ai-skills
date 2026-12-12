@@ -129,7 +129,7 @@ for(let i=0;i<4;i++){document.querySelectorAll('article').forEach(a=>{const t=a.
 Object.entries(S).map(([k,v])=>k+' :: '+v)
 ```
   Quotes: on `x.com/notifications`, items containing "Quote", with the same date check. If a reply needs context, open only that one and read the first 2 articles as text.
-- **Post-notification accounts:** on `x.com/notifications`, click the "New post notifications for …" item by its text (the time or a span, not the avatar). It opens `/i/timeline`. Collect posts newer than today 00:00 Lagos. Skip reposts, ads and merch, and image-only posts you can't read.
+- **Post-notification accounts:** open `x.com/notifications/device_follow` directly (fastest, always works). Fallback: on `x.com/notifications`, click the "New post notifications for …" item by its text (the time or a span, not the avatar); it opens `/i/timeline`. Typing `/i/timeline` directly redirects to Home, so never use it. Collect posts newer than today 00:00 Lagos. Skip reposts, ads and merch, and image-only posts you can't read.
 - **Someone's posts:** their profile, their own recent posts only (skip replies, reposts, ads). Skip any where an article already contains his reply. Pick the asked number (default 3 to 4), favouring AI film, filmmaking, tools and new posts.
 - **His likes:** `x.com/sammychrise/likes`, newest first. "My likes in my History panel" = `x.com/i/history` → Likes tab.
 - **Comments on his new posts:** open his newest posts from `x.com/sammychrise` (or the ones he names) and read the replies on each post page. Do NOT use the old mentions list for this. Ignore everything else.
