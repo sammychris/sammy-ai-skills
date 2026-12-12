@@ -1,3 +1,74 @@
+# START HERE (Dec 12 2026): THE QUIET COOK, where the last Claude stopped
+
+Read this section first. Older notes are below it; where they disagree, this section wins.
+
+## The goal right now
+Sammy wants ONE clear, short way to write Seedance prompts, so that a fresh reader can catch a mistake before he pays for a video. EP06's video had wrong shots because of how I wrote the prompt, not because of Seedance (his two storyboards from the same prompt repeated the same faults).
+
+## The shot form (being tested, not installed anywhere)
+Every shot: CAMERA (where it is, which way it faces) / LEFT / CENTRE (if needed) / RIGHT / BACKGROUND / ACTION (one action + the spoken line). Outside shots with vehicles add TRAVEL (which way each one drives).
+Reader's questions: 1 can the camera really see this from there? 2 is each thing in one place only? 3 do sides, lanes and travel match the shot before? 4 is there only one action?
+Planned roles: blocking-director plans the shots, seedance-director writes them in this form, compile.py (the "pack builder") blocks empty parts, a fresh Opus at LOW effort with continuity-director reads the final text + pictures only.
+
+## The test waiting for Sammy
+- File: `THE QUIET COOK/Scenes/QC8/storyboard test.txt` (seven EP06 shots that failed before, in the new form). Pictures 01-07 in `THE QUIET COOK/Scenes/QC8/ready`.
+- Read twice by fresh Opus readers; faults fixed. The last small fix (panel 5) was not read again.
+- Sammy makes ONE storyboard image on Dreamina (Seedream 5.5, 16:9) and says when it is in Downloads.
+- Then: check each panel against its own lines and tell him plainly pass or fail. A storyboard proves the picture, not the movement.
+- If it passes AND he says yes: put the form in seedance-director and compile.py together, make compile.py require seedance-director and refuse empty parts, add the blind reader + a list of known Seedance mistakes to continuity-director, and use one position rule everywhere (inside each shot, never a global block). Back up first. If it fails: change the form first.
+
+## What was found
+- compile.py copies my shots word for word and drops positions, continuity and the scene lighting line. seedance-director was never run on any scene file.
+- Approved short seedance-director of Oct 20 was never installed: `Tools/Scene Handoff Tool/backups/seedance-director-SKILL-simple-format-2026-10-20.md`.
+- Prompt Checker and the 3D preview only test my plan, not the prompt text. The blind read tests the prompt.
+- Sammy's older car scenes that worked: The Last Stop (prompts in `Documents/Codex/2026-08-01/i/work/the-last-stop/.film-pipeline/FILM_PIPELINE.sqlite`, table shot_packets) and `Videos/Old work/4 Dramas/Final The escape.mp4` (its prompt was not found; made from 13 takes of 15 s, about 6 shots each).
+
+## Where each episode is (THE QUIET COOK, folder `THE QUIET COOK/`)
+| Ep | Files | State |
+|---|---|---|
+| 01 | `Scenes/QC1/videos/QC_master_full_v2.mp4` (69 s) | Picture done, not released. Needs music, subtitles, captions. `Audio/SCORE PLAN.md` is timed to this cut |
+| 02 The Driver | `Scenes/QC3/videos/QC3_take1_kitfix.mp4`, `Audio/EP02 audio.wav` | Done, not released |
+| 03 | `Scenes/QC4/videos/EP03_master.mp4` (35 s), `Audio/EP03 subtitles.srt` | Done. The TV news banner has made-up words to cover in the edit |
+| 04 The Sheriff | `Scenes/QC6/videos/QC6_take1.mp4`, `Audio/EP04 subtitles.srt` | Generated, kept |
+| 05 The Box | `Scenes/QC7/videos/QC7_take1_timed_sound.mp4` | Done with its sound. Slow standoff at the start of the fight could be trimmed |
+| 06 Highway | `Scenes/QC8/videos/QC8_take2.mp4` = base | SAMMY edits it himself. My mixed cut was deleted. After his edit write a new timed sound prompt. Take 2 line times: "They're still back there." 2.3-3.1; "Hold on." 12.6-14.0; "Green pickup. I have the plate." 27.7-29.6 |
+| 07 The Motel | `Scenes/QC9/`; video in Downloads `dreamina-2026-12-11-6507-QC9...mp4` (4421 is the same) | Generated from a pack built the OLD way, with the grounded fight skill. Sammy: leave it. Not filed, not reviewed, no sound |
+| 08-10 | pictures already made and cropped | Not built. Build one at a time |
+Outlines: `SERIES - 30 episodes.md`. Characters, voices: `STORY.md`. Picture prompts: `BUILD.md`, `PICTURES.md`. Crew for EP07-EP11: RUNNER leads PIKE and CROW. City: New Orleans.
+
+## Release and other jobs waiting
+- Release steps: `Curve Studios/RELEASE-WORKFLOW.md`. THE QUIET COOK has NO end card.
+- Music (after the picture): Sammy's idea is to add action-beat music like his TikTok narration videos if the plain version does not do well on X. Music is never asked for in Seedance or Seed Audio.
+- Run Images cannot drive Dreamina (stuck on a hidden button), so Sammy makes pictures by hand.
+- Longer goal (Sammy): a system fast enough for 8 videos a day, without mistakes.
+- Lagos sitcoms (`LAGOS SITCOMS/`): Full Permission EP03 and Silent Partner EP02 are next there, later.
+- Other style tests (THE TASTER, THE COIN and so on): paused, see the older notes.
+
+## Out of date in the older notes below (ignore)
+- "Sound first before every pack": now video first, then sound, since EP06.
+- "Build EP06-EP10 as one batch": now one episode at a time.
+- "Mage only": pictures are on Dreamina now, Seedream 5.5.
+- `EP06_cut_v1.mp4` and its sound prompt: deleted.
+- "Positions once at the top" of the prompt: may change if the new shot form passes.
+- "Shot 13 rendered fine": wrong, the car faced the wrong way.
+
+## More to know
+- Whole conversation, words only: `CHAT LOG - Quiet Cook to Dec 12.md` beside this file. Search it, do not read it all.
+- Claude checks: story sense check = fresh Sonnet; continuity = the main Claude; Prompt Checker (`Tools/Prompt Checker/HOW-TO-USE.md`, scene files qc6, qc8, qc9) = script run once.
+- Skills: `C:/Users/SAMMY/sammy-ai-skills`; push only on his yes; he installs them himself in the Claude chat or Desktop app.
+- Screens with news get their own shot; foot chases need 4-5+ angles with a real sprint (menus are in blocking-director).
+- Sound: timed prompt written with sound-director on the finished clip; that version hit every punch in EP05.
+
+## How Sammy wants to work (do not break these)
+- Before building an episode, show a short list of the skills (including which fight or chase skill) and wait for his yes. Fights use cinematic-fight-director. Load every required skill fresh; skills_run lists only what really ran.
+- Three checks every scene: story-sense-check by a fresh Sonnet, continuity-director + continuity-state-director, Prompt Checker once; plus the blind read of the final prompt.
+- Never cut or mix his takes without showing the shot list and getting a yes. Never delete without telling him. Never change a skill or tool without his yes.
+- Video first, sound after. No end card, no music in the prompts. Hale is a woman. Pictures on Seedream 5.5, never Hailuo.
+- He uses voice typing: "Cadence / Sidens / students / silence director" = Seedance or seedance-director ("students" can also mean Claude); "diving scene" = driving scene; "drum / form / poem checker" = Prompt Checker; "Park" = pack builder.
+- He is tired of repeated mistakes: short plain answers, check before saying something is right, own mistakes plainly.
+
+---
+
 # HANDOFF: Daily Post Content — style test  (creative)
 
 **Last updated:** 2026-12-10 (evening)
@@ -150,3 +221,18 @@ None recorded yet in this file.
 - Dec 11: Sammy REJECTED EP06_cut_v1 (built without his OK; take 1 is garbage except one shot; the bad side shot was not removed). Take 2 is the base. Never cut or mix takes without showing Sammy the shot list and getting his yes first.
 
 - Dec 11: EP07 "The Motel" built (Scenes/QC9, 18 shots, 30 s, PASS): scene-director approved by Sammy, dialogue + mma + full chain, fresh Sonnet FIX 8/10 applied, continuity + Prompt Checker (qc9-motel.json) all clear. Ready for Run scene. City named: New Orleans (EP16).
+
+- Dec 12: BLIND READ TEST on the EP06 prompt (reader sees only prompt.txt + pictures, describes camera / behind / faces / second reading per shot). Known faults in take 2: shot 1 (headlights ahead through the windscreen), shot 7 (road ahead seen in Ben side window; this is the "side view shows the middle of the road" Sammy meant, NOT shot 4), shot 15 (cracked windscreen drawn behind CARMAN). Opus flagged all 3 as "two parts cannot both show" (also 5 and 13, which rendered fine); Sonnet rated shot 1 LOW, 7 vague, 15 caught. Neither predicted the headlights would land in front. Both missed the extra cars in shots 4 and 9. Wording: "from the dashboard looking back at" flipped twice; "from the dashboard facing them: RUTH at frame-left, BEN at frame-right" (shot 6) rendered right in the same clip. Method not yet a rule: waiting for Sammy.
+
+- Dec 12: BLIND READ TEST round 2 (fresh Opus + continuity-director, EP06 prompt, verdict PASS / UNCLEAR / CONTRADICTION + smallest fix). Low effort and normal effort gave the same 3 contradictions (1, 7, 13), both real in take 2. CORRECTION: shot 13 did NOT render fine: the black car faces the camera, pointing back the way it came, while the truck drives away. Shot 15 = UNCLEAR in both, right reason. Not predicted by anyone: headlights in front (1), extra cars (4, 9). Recommended: Opus LOW + continuity-director, last step, on the final prompt. Waiting for Sammy to make it a rule.
+
+- Dec 12: STORYBOARD TEST by Sammy (EP06 prompt pasted into Dreamina image, 2 different boards in Downloads). Same faults as video take 2 from the same words: shot 3 headlight glare in front/side window instead of behind (3 of 3), shot 7 road/bridge in Ben side window (3 of 3), shot 9 a third vehicle (3 of 3; the line gives the black car two positions), shot 13 black car front faces us (3 of 3), shot 15 cracked glass behind CARMAN (2 of 3). Shot 1 was drawn RIGHT in both boards, wrong in both video takes. So the prompt is the cause. Writing rule found: one shot = one picture the camera can really see; name camera facing, sides and which glass; one position per thing; no facts outside the frame. Proposed: make a storyboard from the final prompt before paying for the video. Six rewritten shots given to Sammy to test. EP07 video is already in Downloads (not filed or reviewed).
+
+- Dec 12 ROOT CAUSE: compile.py "simple" format (simple_prompt, line ~602) leaves out positions, core_continuity, the scene lighting line and the scene negatives ON PURPOSE (Oct 2026 decision), but the Dec 10 rule says positions once at the top. So QC6-QC9 prompt.txt never contained them, while the checks read scene.json. seedance-director was not run on QC6-QC9 (its backward check reads only the final payload). Not fixed yet: waiting for Sammy.
+
+- Dec 12 HISTORY: seedance-director on the account and GitHub is the OLD long version (identical to Tools/Scene Handoff Tool/backups/seedance-director-SKILL-before-simple-format-2026-10-19.md). The Oct 20 simple-format version (approved after WRONGWHERE EP06A) exists only in that backups folder; only compile.py got the change. compile.py BASE_SKILLS does not require seedance-director; none of 142 scene files is stamped with it. Three rules disagree on positions: current skill = block at top; Oct 20 = only inside the shot; Dec 10 = once at top; tool = none. CORRECTION to the root cause note: do NOT just put the blocks back (Oct: global states leaked onto other people). Evidence so far favours camera facing + frame sides inside each shot (EP06 shot 6 rendered right). Plan: storyboard test of the 7 rewritten EP06 shots FIRST, then change skill + tool together.
+
+- Dec 12 WORKING EXAMPLE FOUND: THE LAST STOP SC-005 (Codex, Aug 2026). Clip: Downloads/Videos and audio/Raw takes Hailuo/Hailuo_Video_SC-005 - THE LAST STOP 6 shots_541004828967575557.mp4. Prompts: Documents/Codex/2026-08-01/i/work/the-last-stop/.film-pipeline/FILM_PIPELINE.sqlite, table shot_packets. The car points the same way in all 6 shots. Every shot states: camera side, what is at frame-left and frame-right, which way the car nose points, where off-screen things are, start state, one action, end state. EP06 shots mostly lack these. Caveat: one parked car, 6 shots in 15 s (EP06: two moving cars, 15 shots in 30 s); the photo still showed too early in shot 1. Proposed shot method: camera + facing, frame-left / frame-right / background, vehicle nose direction, start, one action, end, kept short.
+- Dec 12 THE CHASE SAMMY MEANT: Videos/Old work/4 Dramas/Final The escape.mp4 (61 s, about 28 cuts; built from 13 raw 15 s Flova takes of Aug 4, 5-9 cuts each, opening made 6 times). Its prompt was NOT found on this PC. Correction: its cutting pace equals EP06, so "fewer shots" is not proven; the difference seen is 15 s clips with about 6 shots, and simple repeated camera spots. Raw takes also had faults (cars swapping sides, storyboard panels leaking in).
+- PROPOSED SHOT FORM (untested, waiting for Sammy): CAMERA (where, facing) / LEFT / RIGHT / BEHIND / ACTION, outside shots add TRAVEL. Reader questions: can the camera see it from there; is each thing in one place; do sides and travel match the last shot; is there one action. No skill or tool changed.
+- Dec 12 STORYBOARD TEST READY: THE QUIET COOK/Scenes/QC8/storyboard test.txt (7 EP06 shots in the new form: CAMERA / LEFT / CENTRE / RIGHT / BACKGROUND / ACTION / TRAVEL). Two fresh Opus-low reads: the first found 1 contradiction + 5 unclear panels, the second 1 unclear, fixed in two lines (that last fix not reread). Waiting for Sammy to generate it on Dreamina. If it passes: put the form in seedance-director + compile.py.
