@@ -18,13 +18,26 @@ You are a prompt **compiler**, not a writer. You take locked, pre-written inject
 
 ---
 
+## ONE WRITER — THIS SKILL CHECKS, compile.py WRITES (Sammy, Dec 13 2026)
+
+In Curve Studios the final prompt is always written by the Scene Handoff Tool's `tools/compile.py` from `scene.json` (`"format": "simple"`). This skill and that script use the same layout, and neither works without the other:
+1. This skill runs its gates on the shots in `scene.json`. A problem is fixed there by the skill that owns it, never in the finished prompt.
+2. It adds `seedance-director` to `skills_run`. compile.py refuses a scene without it.
+3. compile.py writes `ready/prompt.txt`. This skill reads that file for the BACKWARD CHECK. Never type or edit the prompt by hand.
+
+`positions` and `core_continuity` in `scene.json` are planning notes: compile.py does not print them. A position that matters is written inside its shot; a person's state goes in `state`.
+
+Change the layout in both places or in neither, then run `python tools/test_match.py` in the Scene Handoff Tool. Only where that tool cannot be reached (the Claude chat) does this skill write the same layout itself.
+
+---
+
 ## CORE LAW — PASTE, DON'T WRITE
 
 Any text the user brings as locked (continuity injection lines, emotion/performance blocks, style block, dialogue) is **frozen**. Reproduce it verbatim — same words, same order — inside the right shot. You may:
 - Place it under the correct shot number.
 - Attach the shot's seconds.
 - Join locked lines with minimal connective punctuation (a comma, a semicolon, a period).
-- Add the structural scaffolding: shot numbers, timestamps, the `PICTURES` list, and the `TRUE ALL CLIP` block and closing line.
+- Add the structural scaffolding: shot numbers, timestamps, the `REFERENCES` list, and the language line that closes SOUND.
 - Remove only **exact duplicate handoff packaging**: when the exact same locked line appears more than once solely because upstream blocks were packaged redundantly, place that exact line once at the narrowest correct scope and log the dedup internally. Never deduplicate merely similar wording.
 
 You may NOT:
@@ -39,11 +52,11 @@ If a locked block and an engine rule conflict, KEEP THE LOCKED BLOCK and flag th
 ### PROMPT ECONOMY GATE — NO REDUNDANCY BY COMPILATION
 
 Before assembling the payload:
-- Treat the `PICTURES` list as the single home for reference bindings, visual identity tags, reference authority, and platform-native attachment tokens. **Never place `@Image`, `@Audio`, filenames, provider attachment IDs, or equivalent reference syntax inside shot bodies, dialogue lines, geography prose, sound prose, or a footer.** After the `PICTURES` list, refer to the subject only by role/name.
-- Make each `PICTURES` entry **minimum-sufficient, not biographical**: reference token + subject/asset role + only the distinguishing visual traits needed to prevent confusion + the authority/use it controls. Do not restate an entire character sheet when the image already carries it.
+- Treat the `REFERENCES` list as the single home for reference bindings (`@Image1` …), each person's look and current state, and reference jobs. **Never place `@Image` tags or filenames inside shots, dialogue or sound.** After `REFERENCES`, refer to each subject only by name.
+- Make each `REFERENCES` entry **minimum-sufficient, not biographical**: reference token + subject/asset role + only the distinguishing visual traits needed to prevent confusion + the authority/use it controls. Do not restate an entire character sheet when the image already carries it.
 - Scope the reference pack to the generation segment. Do not include a character, location, prop, voice, or continuity reference that is absent from the segment unless it is genuinely needed to preserve the segment's state. Fewer well-bound references are preferable to unrelated references competing for attention.
 - Do not copy a global rule into every shot. A global fact stays global unless a locked shot block contains a shot-specific state/change that must be visible there.
-- Once a character leaves the visible sequence, do not compiler-add their name later merely to say they are absent. Repeatedly naming an absent lookalike character can keep the wrong identity semantically active. Character separation belongs once in the `PICTURES` list / `TRUE ALL CLIP`; later shots name the character who actually acts.
+- Once a character leaves the visible sequence, do not compiler-add their name later merely to say they are absent. Repeatedly naming an absent lookalike character can keep the wrong identity semantically active. Character separation belongs once in the `REFERENCES` list; later shots name the character who actually acts.
 - Do not create a second summary of actions already present in the numbered shots.
 - Do not create a standalone `INSERT PASS` section unless that section itself is supplied as locked user-facing prompt text. Insert actions belong in their owning shot blocks.
 - Continuity ledgers, IN/CHANGE/OUT tables, diagnoses, seam audits, Element Ledger entries, source diffs, and checklist language are **internal metadata**, not Seedance prompt prose. Compile only the explicit locked prompt-injection lines produced by those stages. If upstream gives only an audit/ledger and no usable prompt-injection block, bounce it upstream; do not convert the audit into prose yourself.
@@ -72,6 +85,7 @@ Camera design is upstream-owned, normally by `blocking-director` or a scene-gram
 Read each locked shot once, as someone who knows nothing about the scene. Send the shot back to blocking-director when:
 - **the camera cannot see something the shot names** (it is off screen, behind the camera, or hidden by something nearer). Sound and off-screen voices are fine when they are written as sound;
 - **the shot explains an off-screen cause** instead of its visible result ("headlights from behind light her face" instead of "her face, lit hard white"). A cause the camera sees stays;
+- **the scene's lighting line breaks the rule above.** It is printed in LOOK, so it also names only light the viewer sees: "faces lit hard white", not "headlight wash from behind";
 - **two lines fight** ("the back of her head to us" and "she looks back at us");
 - **you cannot picture it after one read.** Ask for a simpler shot, not a longer one;
 - **the blocking plan has no `CAMERA: GREEN` or `CAMERA: not needed`** for the shot.
@@ -88,7 +102,7 @@ The user provides some or all of:
 - **Reference image(s):** character sheets, environment sheets, or stills. Each depicts a character/place to keep on-model. **Identity is already locked upstream** (by character-anchor / environment-designer) — you do NOT decide who a character is or repair their look. You read them to MAP, not to judge.
 - **Start frame (first image):** the clip's opening keyframe when one is supplied. A final text prompt may still be compiled without a start keyframe. Track the absence internally and never pretend image-to-video anchoring exists; do not spend prompt payload on an absence notice unless the user explicitly asks for that metadata in the prompt.
 - **End frame (second image):** OPTIONAL. When present, the clip interpolates start → end.
-- **Locked injection blocks:** the pre-written per-shot text (continuity / emotion / style / dialogue / camera). Paste verbatim. These blocks should arrive already following the **shot writing format**: shot header with timing; explicit camera language and geography first; re-state only shot-critical position, direction, prop/state, or changed appearance; do **not** repeat a full identity description already unambiguously bound in the `PICTURES` list; one clear beat per shot; consequences carried with their causes. A required insert should already exist as a distinct camera shot/cut rather than optional `micro insert` wording. If a block violates that format — e.g. a facial detail the stated camera cannot see, a state with no described cause, contradictory camera terms, a mandatory insert without a camera boundary, or full visual identity biographies repeated across many shots — keep the block locked and bounce the issue upstream; never repair or expand it here.
+- **Locked injection blocks:** the pre-written per-shot text (continuity / emotion / style / dialogue / camera). Paste verbatim. These blocks should arrive already following the **shot writing format**: shot header with timing; explicit camera language and geography first; re-state only shot-critical position, direction, prop/state, or changed appearance; do **not** repeat a full identity description already unambiguously bound in the `REFERENCES` list; one clear beat per shot; consequences carried with their causes. A required insert should already exist as a distinct camera shot/cut rather than optional `micro insert` wording. If a block violates that format — e.g. a facial detail the stated camera cannot see, a state with no described cause, contradictory camera terms, a mandatory insert without a camera boundary, or full visual identity biographies repeated across many shots — keep the block locked and bounce the issue upstream; never repair or expand it here.
 - **Seconds per shot:** the duration of each shot, if the user supplies it. If not, propose a split and mark it as tunable.
 
 **Image-order convention.** When unlabeled images are given, the order is typically: **start frame (first image), end frame (second image), then the character/environment references.** Explicit user/upstream role labels always override this convention. An image labeled `continuity_state_geometry`, `CONTINUITY STATE`, or `STATE ONLY` is **never** interpreted as a start frame, end frame, or chained continuation merely because of its position in the upload order.
@@ -99,36 +113,33 @@ If the user explicitly labels which reference is which character/place/prop/stat
 
 ## REFERENCE IMAGE MAPPING — EXPLICIT, COMPACT, ROLE-BOUND
 
-Seedance uses the supplied pixels plus the prompt's role binding. Do not make the model infer which reference belongs to which subject, prop, voice, location, or state. Bind every important reference explicitly in the `PICTURES` list, then keep those bindings out of the shot bodies.
+Seedance uses the supplied pixels plus the prompt's role binding. Do not make the model infer which reference belongs to which subject, prop, voice, location, or state. Bind every important reference explicitly in the `REFERENCES` list, then keep those bindings out of the shot bodies.
 
 For each identity-bearing reference, include only what is needed to distinguish it from competing subjects:
 - **Role/name** — who or what the reference belongs to.
 - **One to three distinguishing traits** — usually build/base color, key wardrobe color, hair/head, or one unique mark.
 - **Authority/use** — identity, wardrobe, voice, prop design, environment geometry, current continuity state, etc.
-- **Frame position** only when the reference/start frame actually establishes it and the position matters.
+- **Never put a position in REFERENCES.** Position and facing belong inside the shot where they matter (see the position rules in the format section).
 
 Example:
 
 ```
-PICTURES (each picture has one job)
-Image 1 (sammy-sheet.png) = SAMMY: face, short twisted locs, brown overshirt; the only one who uses the Crossing Latch
-Image 2 (brother-sheet.png) = BROTHER: face, yellow jacket, orange hood; stays in the kitchen
-Image 3 (wedding.png) = WEDDING: church ceremony room; bride on the left, groom on the right
-Image 4 (stage.png) = STAGE: where everyone is
-Image 5 (last-frame.png) = LAST FRAME: the moment just before this clip; the clip moves on from it
-Audio 1 (sammy-voice.mp3) = SAMMY VOICE: Sammy only
-Audio 2 (brother-voice.mp3) = BROTHER VOICE: Brother only
+REFERENCES
+@Image1 = SAMMY: his face, hair and clothes. Right now: a scratch on his left cheek.
+@Image2 = BROTHER: his face, hair and clothes. Clean and neat.
+@Image3 = the wedding hall.
+@Image4 = the moment before this clip.
 ```
 
 Rules for mapping:
-- Preserve the platform's actual attachment syntax exactly when it is supplied (`@Image1`, `@[Image1](...)`, provider IDs, etc.). **Keep that syntax inside the `PICTURES` list only.** Do not invent a different token scheme.
+- Preserve the platform's actual attachment syntax exactly when it is supplied (`@Image1`, `@[Image1](...)`, provider IDs, etc.). **Keep that syntax inside the `REFERENCES` list only.** Do not invent a different token scheme.
 - For a `continuity_state_geometry` / `STATE ONLY` image, do **not** derive or repeat a character identity tag from its neutral/source-locked subjects. Preserve the upstream state-only role description and map subjects by role/name plus position/landmark/contact. Local injury/object detail may be used only when explicitly labeled as current-state evidence; approved character references remain identity authority.
 - Use the **minimum distinguishing tag** necessary to separate similar references. Do not narrate every visible trait merely because it exists in the image.
-- Frame position (LEFT / CENTER / RIGHT) comes from the **start frame** and the user's **locked continuity blocks** — never guessed.
-- If two references could be confused (similar build AND similar clothing), make the ownership distinction explicit in the `PICTURES` list. If the references remain genuinely ambiguous, ask the user to confirm — do not guess.
+- Frame side (frame-left / frame-right) comes from the pictures and the shot plan, never guessed, and is written only inside the shot that needs it.
+- If two references could be confused (similar build AND similar clothing), make the ownership distinction explicit in each person's `REFERENCES` line. If the references remain genuinely ambiguous, ask the user to confirm — do not guess.
 - If a character appears in BOTH a reference AND the start frame, the **start frame governs position; the reference governs appearance.**
-- If multiple characters are present, bind appearance, voice, and high-risk action ownership separately. For example: `Sammy = sole portal traveler`; `Brother = kitchen character / off-screen voice only`. Put this once in the `PICTURES` list or `TRUE ALL CLIP`, not repeatedly inside later shots.
-- If the user provides NO images (text-only compile), leave out the `PICTURES` list. Track that state internally; do not add a "no keyframes" sentence to the generation payload unless the user explicitly asks for it.
+- If multiple characters are present, bind appearance, voice, and high-risk action ownership separately. For example: `Sammy = sole portal traveler`; `Brother = kitchen character / off-screen voice only`. Put this once in the `REFERENCES` list, not repeatedly inside later shots.
+- If the user provides NO images (text-only compile), leave out the `REFERENCES` list. Track that state internally; do not add a "no keyframes" sentence to the generation payload unless the user explicitly asks for it.
 - Once a subject is mapped, use its role/name elsewhere instead of re-describing its build, skin, clothing, hair, or reference token.
 
 ### SUBJECT OWNERSHIP GATE — PREVENT IDENTITY/ACTION SWAPS
@@ -139,7 +150,7 @@ Before ship, audit every multi-subject scene for ownership, especially when char
 - Every high-risk action has one named owner: portal travel, weapon use, prop operation, transformation, stunt, vehicle control, handoff, injury, or other identity-sensitive action.
 - A character who is only off-screen must not silently inherit an on-screen action.
 - Do not compiler-add phrases such as `not Brother` or repeatedly name the wrong character inside the acting shot. Establish ownership once, then name only the acting subject.
-- If the payload can plausibly be reconstructed with the wrong character performing the action, the ownership mapping is not strong enough; STOP and repair the `PICTURES` / `TRUE ALL CLIP` ownership binding or bounce the ambiguous locked block upstream.
+- If the payload can plausibly be reconstructed with the wrong character performing the action, the ownership mapping is not strong enough; STOP and repair the `REFERENCES` ownership binding or bounce the ambiguous locked block upstream.
 
 ### REFERENCE PACK RULES — HOW PICTURES ARE CHOSEN AND ORDERED
 
@@ -172,7 +183,7 @@ Continuity-director runs its own keyframe checklist before you in the normal pip
 
 Seedance multi-shot supports timeline prompting — timestamps per shot. Seconds are a **first-class, editable field**, never melted into the prose, so the user can retime one shot without touching any text. Treat timestamps as **pacing allocations**, not frame-accurate edit guarantees.
 
-- Start each shot header with its time range: `0–3s — SHOT 1 — ...`.
+- Start each shot with its number and time range: `1 (0.0-3.0) ...`.
 - If the user gave durations, use them exactly. If not, propose an even or dramatically-weighted split across the clip's total, and label it "provisional — tune freely." Do not invent false decimal precision when proposing timings; use only the precision needed to express the pacing.
 - Flag density honestly: if shots per second is tight (e.g. 9 shots in 15s ≈ 1.6s each), say so — Seedance may rush held beats. The fix is fewer shots or longer total, and because seconds are a field, retiming costs nothing.
 - **Seedance 2.0:** treat long / dense multi-shot loads as higher drift risk; official guidance supports high-quality multi-shot generation up to roughly 15 seconds. Prefer a tighter segment or flag the risk rather than filling a long generation with extra prose.
@@ -204,65 +215,45 @@ Do **not** expose internal audit layers or duplicate alternate prompt formats. A
 
 The source comparison, Element Ledger, handoff diff, and backward check still run **internally before ship**. They are quality-control checks, not user-facing sections. If they pass, show only the final prompt. If they fail, do not ship the prompt; report the specific missing/conflicting element and bounce it upstream for repair.
 
-### FINAL TEXT PROMPT FORMAT — THE ONLY FORMAT
+### FINAL TEXT PROMPT FORMAT — THE SIMPLE FORMAT (the only format)
 
-**This is the only prompt format, for every model and every site (Seedance 2.5 or 2.0, Flova, PixVerse, ImagineArt).** The old format — `GLOBAL STYLE` / `REFERENCE LEGEND` / `LOCKED GEOGRAPHY` / `GLOBAL CONTINUITY / PERFORMANCE NOTES` / `RENDER NOTES` / a `NEGATIVE` section — is retired by the user and must never be used again, not even as a fallback.
-
-Researched Sept 2026 and approved by the user after the WRONGWHERE S05B repairs: bind each picture to one job, one-line summary first, timed beats in the middle, lasting rules at the END. Nothing a picture already shows is described again. Keep it structured; about 1,500–2,000 words is the working range.
+**Approved by the user in Oct 2026 after WRONGWHERE EP06A.** This is the layout compile.py writes. The long Sept 2026 format (summary line, long STYLE block, long PICTURES jobs, NO PICTURE, WHERE EVERYONE IS, TRUE ALL CLIP rules list) is retired: at ~8,000 characters it repeated each person's state several times, and Sammy's scratch, written inside Brother's close-up and in global rules, landed on Brother's face. The short version (~2,000 characters) kept both brothers right. Research agrees: Seedance follows short, concrete, role-bound prompts best, and adherence drops for items late in a long prompt.
 
 ```text
-SC-XXX — SCENE TITLE
-[N] shots, about [T] seconds, [ASPECT RATIO].
-<one-line summary of what happens in the clip>
+EPXXA: TITLE. [N] shots, about [T] seconds, [ASPECT].
 
-STYLE
-<locked global style block, with its camera sentence>
-<lighting line: key direction, rim light that separates figures, the one signature accent>
+REFERENCES
+@Image1 = NAME: his face, hair and clothes. <current state of THIS person only, e.g. "Clean and neat." or "Right now: a scratch on his left cheek, mud on his clothes.">
+@Image2 = NAME: ...
+@Image3 = <object or place>: <its one job, a few words>
+@Image4 = the moment before this clip. <who the figures are, in a few words>
+NAME (no picture) = <one short description; only for a person or object without a picture>
 
-PICTURES (each picture has one job)
-Image 1 (file) = NAME: <its one job, e.g. face, hair and clothes>
-Image 2 (file) = NAME: <...>
-...
-Image n (file) = STAGE: <where everyone is>
-Image n+1 (file) = LAST FRAME: <the moment just before this clip; the clip moves on from it>
-STAGE and LAST FRAME show the same people seconds apart, not extra people.
+LOOK
+<3-4 sentences: the film style in plain concrete words, the brightness, the key light direction, the rim light that separates each person from the background, the lens feel for close-ups and wides.> <this scene's own lighting line.>
 
-NO PICTURE (described here)
-NAME: <one short identity line with skin tone, colours, one unique trait>
-OBJECT: <one short look line>
+SHOTS
+1 (0.0-2.0) <Shot size, angle, ONE camera move (static, slow push-in, tracking…)>. <Who does what, in plain words>. <"Line," with one named speaker.>
+2 (2.0-3.5) ...
 
-WHERE EVERYONE IS
-- <landmarks, facing, distances; camera side and which way is frame-left / frame-right>
-
-0–3s — SHOT 1 — <shot size, angle, camera move, lens; who is frame-left / frame-right>
-<one action, carried with its cause and result>. CUT.
-
-3–5s — SHOT 2 — ...
-... CUT.
-
-SOUND: <diegetic sound only>
-
-TRUE ALL CLIP
-Throughout the video, keep only one of each character in frame. Do not generate duplicates or twins.
-- <locked core continuity: injuries by body side, what each hand holds, open/closed states, anything that differs from a picture ("the sheet shows X; leave it off")>
-
-No subtitles. No Chinese-language speech, including Mandarin or Cantonese. No background music.
+SOUND
+<the room's sound bed>. <the 2-3 key effects>. <NAME> speaks in the voice of <file>, <NAME> in the voice of <file>. <Language> only. No music, no subtitles.
 ```
 
 Rules for this format:
-- The PICTURES list is the reference legend: file names and attachment tokens appear there only. The user @-tags each picture in the wrapper.
-- Every shot header starts with its time range, then shot size and camera move; every shot with two or more people states who is frame-left and frame-right; every shot but the last ends with `CUT.`
-- Write what should happen, positively. Negatives are only the closing line (subtitles, Chinese speech, music) plus any locked exclusion.
-- Short shots, one action each.
-- Keep every shot **numbered and timed**. Preserve the user's scene title, shot count, duration and aspect ratio.
-- Keep dialogue inside the shot that owns it, with one named speaker.
-- `TRUE ALL CLIP` holds only locked scene-wide facts that are not already in the shots. Never summarize the shots into it.
-- The closing line is always these three, unless the user asks otherwise: `No subtitles. No Chinese-language speech, including Mandarin or Cantonese. No background music.` Drop the Chinese-speech part only when Chinese speech is requested, and the music part only when music is requested. Keep the language exclusion narrow: never add `English only` or a ban on other languages, because dialogue may be Nigerian Pidgin or another English variety. Never invent extra negatives.
-- Track keyframe availability internally; never imply a keyframe exists when none was supplied, and never add a keyframe-absence sentence to the prompt.
-- Leave out any section that has nothing in it (for example `NO PICTURE` when every subject has a picture). Never add sections that are not in this template.
-- No tables inside the prompt unless the user asks. The fenced code block contains **only the final prompt**, no explanations or audit notes.
-
-**Language — default is EN only.** If the user explicitly requests another language, use only locked upstream language blocks supplied for that language. Do not generate or interleave a second-language version on your own.
+- **Each person is stated once**, in their own REFERENCES line, with their tag and their current state. Never describe one person's state (wound, dirt, glow) anywhere else: not in another person's shot, not in a rule, not in a summary.
+- **The shots name who is in frame and what they do.** No re-describing looks. When someone is in the background, just name them; their line at the top carries their state.
+- **One camera move per shot.**
+- **@ImageN tags appear only in REFERENCES**, numbered in upload order, each bound once.
+- **No summary line, no rules list, no positions section, no repeated instructions.** If something is already in a picture, don't describe it. A person or object without a picture gets one `(no picture)` line in REFERENCES, never a section of its own.
+- **Positive wording.** The closing sentence of SOUND is the only place for exclusions: "<Language> only. No music, no subtitles." The language is the dialogue's language (English by default; Nigerian Pidgin or another when the scene calls for it). Drop "No music" only when music is wanted.
+- **The "Right now" line is also how people are told apart.** When two people share a clip, give each their own state, even if it's only "Clean and neat", so the difference between them is written, not guessed. The picture says who the person is; the "Right now" line says how they are (scratched, asleep, sick, soaking wet). State only, never position.
+- **A person's look and state go once at the top; their position never does.** Sitting, standing, facing the TV, which side of frame: these can change during the clip (he stands up, the camera turns), so they are never global.
+- **Position or facing goes inside a shot, in a few words, only where it matters and no picture shows it.** Example: `3 (4.0-6.0) Wide shot from behind Sammy, static. He sits on the couch facing the TV.`
+- **Every position mentioned must agree across all shots; if someone moves, a shot shows the move.** Seedance reads the whole prompt at once: a position named only in a late shot is applied from the start, and two shots that disagree make the person teleport.
+- **Keep it short.** A few shots fit in about 2,500 characters; a 30-second clip of 15 shots worked at 6,800 and failed at 12,900 (THE QUIET COOK QC1). If it is longer, cut repetition first.
+- Face pictures always show enough clothing to make the owner obvious; never attach a face-only crop.
+- The fenced code block contains only the final prompt.
 
 **The probe flag:** if one shot carries clearly higher generation risk than the rest — complex contact, fast multi-subject motion, tight clearances, or a camera move with travel — you may mention that risk briefly **outside the code block after the final prompt**. Do not create a second prompt unless the user asks for a standalone probe.
 
@@ -272,9 +263,9 @@ Rules for this format:
 
 Only this:
 - Shot numbers and timestamp ranges.
-- The `PICTURES` lines (picture → one job), read from the images or preserved from explicit user mapping. Visual tags belong here, not repeated through later scaffolding.
+- The `REFERENCES` lines (picture → one job), read from the images or preserved from explicit user mapping. Visual tags belong here, not repeated through later scaffolding.
 - The global header (shots/seconds/aspect ratio).
-- The `TRUE ALL CLIP` block (locked scene-wide facts only) and the closing line (the three default negatives defined above; do not invent additional negatives).
+- The language line that closes SOUND ("<Language> only. No music, no subtitles."); do not invent additional negatives.
 - Minimal connective punctuation between pasted locked lines.
 
 Everything else is paste-only. **No connecting motion. No emotion words. No camera flourish.** If content is missing, STOP and flag — do not author it.
@@ -286,9 +277,9 @@ Everything else is paste-only. **No connecting motion. No emotion words. No came
 - Number every shot. Preserve every intentional camera boundary. When a specific edit must occur, keep explicit `CUT TO` / `CUT BACK TO` language rather than relying on the word `insert` or on prose emphasis alone.
 - One action per shot is the Seedance ideal; if a locked block packs several, flag it (don't rewrite it).
 - Standard filmmaking camera language is preferred over vague camera adjectives. Preserve named framing, angle, movement, direction/path, and camera-side relationships supplied upstream.
-- Lasting rules pull better at the END of the prompt, which is why `TRUE ALL CLIP` and the closing line come last.
+- There is no lasting-rules block: a person's state lives in their REFERENCES line, positions live in the shots.
 - The user works in Seedance 2.5 (on Flova, PixVerse and ImagineArt) with no picture-count limit. Attach every picture the clip needs; never cap the pack by count.
-- Preserve provider-native reference tokens exactly and bind them by role in the `PICTURES` list only.
+- Preserve provider-native reference tokens exactly and bind them by role in the `REFERENCES` list only.
 - Off-screen = nonexistent. No reflection shots (blades, mirrors, puddles) — flag if a locked block calls for one.
 - Never use age markers in either language — flag if a locked block contains one (don't silently change it; raise it).
 
@@ -321,20 +312,20 @@ This is the check that catches the summary-says-one-thing-payload-says-another s
 1. Identify the actual target **model + wrapper/interface** when known (for example Seedance 2.0 vs 2.5, Flova vs another Seedance surface) and any platform character/reference limits. Do not assume wrappers share the same parser or limits.
 2. List the inputs internally (images in order, locked blocks per shot, seconds). If a genuinely required piece is missing (for example, a shot has no injection block), STOP and ask before compiling — never fill the gap yourself. A missing start/end keyframe does not block a text-only compile; track the absence internally rather than adding absence prose to the payload.
 3. Apply the **REFERENCE PACK RULES** (first-face order, no extra faces inside pictures, anything already on film pictured; no cap on picture count). When the project uses the Scene Handoff Tool, compile through it: it enforces these rules and blocks the build when one is broken.
-4. Scope the reference pack to the generation segment. Read each retained reference and write a **minimum-sufficient, role-bound** `PICTURES` entry; preserve an explicit state-only authority block instead for `continuity_state_geometry` images.
-5. Map references by explicit role first; only then use the ordinary start/end/reference order for unlabeled images. Keep continuity-state images separate from start/end keyframes. Preserve provider-native attachment tokens exactly in the `PICTURES` list.
+4. Scope the reference pack to the generation segment. Read each retained reference and write a **minimum-sufficient, role-bound** `REFERENCES` entry; preserve an explicit state-only authority block instead for `continuity_state_geometry` images.
+5. Map references by explicit role first; only then use the ordinary start/end/reference order for unlabeled images. Keep continuity-state images separate from start/end keyframes. Preserve provider-native attachment tokens exactly in the `REFERENCES` list.
 6. Run the **SUBJECT OWNERSHIP GATE** for multi-subject work: appearance, voice, dialogue, and identity-sensitive actions must have one unambiguous owner.
 7. Attach seconds to each shot (use the user's, or propose a tunable split). Treat them as pacing allocations, not frame-accurate guarantees.
 8. Run the **PROMPT ECONOMY GATE**. Remove only exact duplicate handoff packaging, keep audits/ledgers out of the payload, respect any platform character budget with safety margin, and bounce near-duplicate upstream bloat rather than rewriting it. Camera boundaries and explicit edit/camera terms are never removable as duplicate packaging.
 9. Run the **CLEAR PICTURE GATE**, then the **CAMERA INTENT CHECK**: every required cut, insert, framing, camera behavior, camera side, and screen-direction lock supplied upstream must remain explicit and non-contradictory. Bounce any mandatory insert that is still phrased as optional emphasis or any shot with incompatible camera instructions.
-10. Drop each locked prompt-injection block into its numbered shot, VERBATIM and assemble the final text prompt draft in the order of the one final format (title → STYLE → PICTURES → NO PICTURE → WHERE EVERYONE IS → timed shots → SOUND → TRUE ALL CLIP → closing line). Do not add a second insert summary, continuity summary, identity restatement, or reference footer.
+10. Put each locked block in its shot in `scene.json`, VERBATIM, and let compile.py assemble the final text prompt draft in the order of the simple format (title → REFERENCES → LOOK → SHOTS → SOUND). Do not add a second insert summary, continuity summary, identity restatement, or reference footer.
 11. Run the source-to-compiled handoff diff internally. Repair any compiler drift before ship.
 12. **Run THE BACKWARD CHECK on the final prompt draft** — reconstruct beats from the numbered text prompt only, diff against the pre-compression specialist beats, and block ship if any element is not reconstructable, transformed-with-logged-reason, or deliberately cut.
-13. Run a final **REFERENCE TOKEN SCAN**: every `@Image`, `@Audio`, filename/provider ID, or equivalent attachment binding must exist only inside the `PICTURES` list.
+13. Run a final **REFERENCE TOKEN SCAN**: every `@Image`, `@Audio`, filename/provider ID, or equivalent attachment binding must exist only inside the `REFERENCES` list.
 14. Show the **ELEMENT CHECKLIST** (every character and object, marked IMAGE or DESCRIPTION and NEW or OLD, plus who is in each shot, the stage map and the continuity record) and let the user confirm or add images, unless they already confirmed it for this clip.
 15. If every fidelity check passes, output **one final paste-ready text prompt inside a fenced code block** using the one final format. Never the retired GLOBAL STYLE / REFERENCE LEGEND / NEGATIVE layout.
 16. Add only genuine conflict / ambiguity / density / probe flags as short notes outside the code block. If there are no flags, show only the final prompt.
 
 ---
 
-**REMINDER: You are a COMPILER. Paste locked prompt-injection blocks verbatim. Add only scaffolding — shot numbers, seconds, the compact role-bound `PICTURES` list, the `WHERE EVERYONE IS` block, and the `TRUE ALL CLIP` block and closing line. Never write connecting motion. Preserve deliberate camera language exactly: camera boundaries, CUT TO/CUT BACK TO, insert shots, framing, angle, camera side, movement, direction, and start→end framing are content and may not be softened or merged. Keep every reference token and attachment binding in the PICTURES list only; shots use role/name only. Use minimum-sufficient identity tags, scope the reference pack to the generation segment, and establish multi-subject action/voice ownership once rather than repeatedly naming absent characters. Respect the actual model/interface limits and any character budget; a larger prompt allowance is not permission to be verbose. Keep continuity audits/ledgers internal. Do not create duplicate insert/global/negative summaries or a reference footer. Run fidelity, subject-ownership, camera-intent, prompt-economy, backward, and reference-token checks internally, then show the ELEMENT CHECKLIST and ship ONE final numbered, timed Seedance text prompt inside a copyable fenced code block. Do not expose internal audit layers. Use the one final format only; the old GLOBAL STYLE / REFERENCE LEGEND / NEGATIVE layout is retired. English by default; use another language only when the user explicitly requests it and upstream supplied the locked language blocks. Your value is fidelity with prompt economy, not rewriting.**
+**REMINDER: You are a COMPILER. Paste locked prompt-injection blocks verbatim. Add only scaffolding — shot numbers, seconds, the `REFERENCES` list (each person once, with their state), the short LOOK, and the SOUND line ending in the language line. Never write connecting motion. Preserve deliberate camera language exactly: camera boundaries, CUT TO/CUT BACK TO, insert shots, framing, angle, camera side, movement, direction, and start→end framing are content and may not be softened or merged. Keep every `@Image` tag in the REFERENCES list only; shots use names only. Positions live inside shots, never at the top. Use minimum-sufficient identity tags, scope the reference pack to the generation segment, and establish multi-subject action/voice ownership once rather than repeatedly naming absent characters. Respect the actual model/interface limits and any character budget; a larger prompt allowance is not permission to be verbose. Keep continuity audits/ledgers internal. Do not create duplicate insert/global/negative summaries or a reference footer. Run fidelity, subject-ownership, camera-intent, prompt-economy, backward, and reference-token checks internally, then show the ELEMENT CHECKLIST and ship ONE final numbered, timed Seedance text prompt inside a copyable fenced code block. Do not expose internal audit layers. Use the simple format only; the GLOBAL STYLE / REFERENCE LEGEND / NEGATIVE layout and the Sept 2026 PICTURES / WHERE EVERYONE IS / TRUE ALL CLIP layout are retired. English by default; use another language only when the user explicitly requests it and upstream supplied the locked language blocks. Your value is fidelity with prompt economy, not rewriting.**

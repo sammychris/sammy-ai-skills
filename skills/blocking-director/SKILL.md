@@ -294,7 +294,7 @@ Impact recoil, shake, whip, snap zoom, and collision impulses remain split betwe
 ### 8. Write the shots short (Sammy, Dec 10 2026)
 
 The skills decide; the prompt reports only the result. Tested on THE QUIET COOK QC1: the same 15 shots at 6,800 characters beat the 12,900-character version "by a mile" (people stayed in frame, details landed).
-- **Positions once at the top** (2-4 lines). They hold until a shot changes them; no per-shot stage lines.
+- **Positions go inside the shot that needs them**, in a few words ("RUTH at frame-left"), never in a list at the top: the prompt layout has no positions list, so a position written only there is lost. Every position must agree from shot to shot; if someone moves, a shot shows the move.
 - **Each shot:** one camera line + one or two plain action sentences (who is in frame and on which side, the main action, the spoken line, one personality touch). The story sets the shot count; shots stay short, so a longer clip just grows.
 - **Name everyone who stands in the frame** in wide and group shots. Never call it a "two-shot" when three people stand there: the model drops the third (Ben vanished from the revolver and grab shots in QC1 take 1).
 - **Name only what this camera sees.** A thing that is off screen, or hidden behind something nearer, is not named. If it matters, write what it does to the picture: "Ruth has twisted round, her face toward us, lit hard white", not "headlights from the car behind fall on her face".

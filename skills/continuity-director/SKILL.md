@@ -446,7 +446,7 @@ Write the block only for shots with physical action. Static dialogue shots with 
 
 ## Prompt wording
 
-Write the fix into the shot as positive, concrete action: "slams the hat down flat on the desk in front of him; the hat lies on the desk", not a list of things that must not happen. Name the resting place in the shot where the object lands and in the TRUE ALL CLIP state.
+Write the fix into the shot as positive, concrete action: "slams the hat down flat on the desk in front of him; the hat lies on the desk", not a list of things that must not happen. Name the resting place in the shot where the object lands, and again in a later shot only if that shot shows it.
 
 ## Ownership boundary
 

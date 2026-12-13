@@ -55,15 +55,15 @@ python3 scripts/bank.py ingest sheet.png --bank men.json "THE NERVOUS ONE=nervou
 ## 3. Cast a role
 1. Read the bank: `python3 scripts/bank.py list --bank men.json`. It shows each face, its status and who it already plays.
 2. Pick the face that best fits the role by age, build, face and origin, taken from the real film the story copies (Brick Top: small, old, sharp). It must be SAFE, or RISKY with strong changes, and not already used in this project.
-3. Record it, and get the PICTURES line:
+3. Record it, and get the picture line:
 ```
 python3 scripts/bank.py use 4 --bank men.json --as "THE BOSS" --project "Nemesis" --changes "slimmer, white combover, big round glasses, houndstooth three-piece suit, flat tweed cap"
 ```
 4. In the Seedance prompt:
    - Attach `men-04.png` as its own picture, using the printed line ("use his face only; in this film: …").
-   - Keep the changes in the shots and in TRUE ALL CLIP.
+   - Keep the changes in that person's own REFERENCES line (`state` in scene.json), nowhere else.
    - The leads' pictures come first.
-   - Add a head count in WHERE EVERYONE IS ("N people and no one else").
+   - Give the head count in the shot that shows the group ("N people and no one else").
 
 **Rules:**
 - **One face, one role per project.** Two roles from the same face look like brothers. `use` warns about this.
