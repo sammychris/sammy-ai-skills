@@ -67,6 +67,15 @@ Camera design is upstream-owned, normally by `blocking-director` or a scene-gram
 
 ---
 
+### CLEAR PICTURE GATE — SEND BACK, DO NOT REWRITE (Sammy, Dec 13 2026)
+
+Read each locked shot once, as someone who knows nothing about the scene. Send the shot back to blocking-director when:
+- **the camera cannot see something the shot names** (it is off screen, behind the camera, or hidden by something nearer). Sound and off-screen voices are fine when they are written as sound;
+- **the shot explains an off-screen cause** instead of its visible result ("headlights from behind light her face" instead of "her face, lit hard white"). A cause the camera sees stays;
+- **two lines fight** ("the back of her head to us" and "she looks back at us");
+- **you cannot picture it after one read.** Ask for a simpler shot, not a longer one;
+- **the blocking plan has no `CAMERA: GREEN` or `CAMERA: not needed`** for the shot.
+
 ### EVENT CHAIN GATE — NO COMPILE WITHOUT IT
 
 Before compiling, check the blocking plan's **EVENT CHAIN LEDGER** (blocking-director, Show-the-Bomb Law). Every event, meaning every shot fired, fall, crash, jump, slap, spill or reveal, must have a SETUP shot, a TRIGGER shot, an ACT shot and an EFFECT shot, each a separate numbered shot in the prompt.
@@ -317,7 +326,7 @@ This is the check that catches the summary-says-one-thing-payload-says-another s
 6. Run the **SUBJECT OWNERSHIP GATE** for multi-subject work: appearance, voice, dialogue, and identity-sensitive actions must have one unambiguous owner.
 7. Attach seconds to each shot (use the user's, or propose a tunable split). Treat them as pacing allocations, not frame-accurate guarantees.
 8. Run the **PROMPT ECONOMY GATE**. Remove only exact duplicate handoff packaging, keep audits/ledgers out of the payload, respect any platform character budget with safety margin, and bounce near-duplicate upstream bloat rather than rewriting it. Camera boundaries and explicit edit/camera terms are never removable as duplicate packaging.
-9. Run the **CAMERA INTENT CHECK**: every required cut, insert, framing, camera behavior, camera side, and screen-direction lock supplied upstream must remain explicit and non-contradictory. Bounce any mandatory insert that is still phrased as optional emphasis or any shot with incompatible camera instructions.
+9. Run the **CLEAR PICTURE GATE**, then the **CAMERA INTENT CHECK**: every required cut, insert, framing, camera behavior, camera side, and screen-direction lock supplied upstream must remain explicit and non-contradictory. Bounce any mandatory insert that is still phrased as optional emphasis or any shot with incompatible camera instructions.
 10. Drop each locked prompt-injection block into its numbered shot, VERBATIM and assemble the final text prompt draft in the order of the one final format (title → STYLE → PICTURES → NO PICTURE → WHERE EVERYONE IS → timed shots → SOUND → TRUE ALL CLIP → closing line). Do not add a second insert summary, continuity summary, identity restatement, or reference footer.
 11. Run the source-to-compiled handoff diff internally. Repair any compiler drift before ship.
 12. **Run THE BACKWARD CHECK on the final prompt draft** — reconstruct beats from the numbered text prompt only, diff against the pre-compression specialist beats, and block ship if any element is not reconstructable, transformed-with-logged-reason, or deliberately cut.

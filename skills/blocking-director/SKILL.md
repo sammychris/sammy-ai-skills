@@ -106,6 +106,21 @@ For a required locked-off view, reinforce `STATIC/FIXED CAMERA` with plain langu
 
 If the camera is intentionally left open, mark the unresolved property in the Blocking plan as `INTENTIONALLY OPEN — [framing | angle | movement | edit] — [reason]`. This is the only case where the downstream compiler may preserve an unspecified camera choice. Silence is not permission for improvisation.
 
+### 4A-2. Put the camera in a real place (mandatory, Sammy, Dec 13 2026)
+
+For every shot, answer these in order, before writing any words:
+
+1. **What must the viewer understand in this shot?** One plain sentence ("the black car is now right beside Ruth, and she sees it"). Two answers = two shots.
+2. **Where does the camera have to stand for that to be visible?** Name a real spot on the stage.
+3. **Is that spot free?** Nobody may be sitting or standing there. "At the driver's side" is the driver's body.
+4. **What is between the camera and the subject?** A person, seat, door or car body in between hides it. Move the camera; never write around it.
+5. **Which way does each person's face point from there?** To see the face of someone who looks back, the camera stands where they are looking.
+
+Then run the camera step of the Prompt Checker once on the whole scene (`Curve Studios\Tools\Prompt Checker`, `node camera.mjs scenes/<name>-camera.json`, format in `HOW-TO-USE.md`). It is needed for every shot with two or more people, the inside of a vehicle, two vehicles, or a thing that must be seen. A shot of one person against a plain background may skip it; print `CAMERA: not needed`.
+No RED may remain when the shot list is handed on. Fix a RED by moving the camera or the map, not by adding words. If a RED looks like a false alarm, show it to Sammy with the reason; never drop it silently.
+
+Prefer the simplest view that shows the point: straight from the front, straight from behind, or one person from the side. A sideways view across a car with two people in it came out wrong in 4 of 4 EP06 shots.
+
 ### 4B. Cinematic camera laws (mandatory)
 
 Correct camera is not the same as cinematic camera. Apply these laws to every shot after 4A. They come from cinematography practice: Bruce Block's *The Visual Story* (contrast and affinity control visual intensity), the actor-camera synchronization principle (the camera syncs with the actor's movement, inner state, and framing), and the working rule that light, movement, and composition are all driven by character emotion.
@@ -282,6 +297,9 @@ The skills decide; the prompt reports only the result. Tested on THE QUIET COOK 
 - **Positions once at the top** (2-4 lines). They hold until a shot changes them; no per-shot stage lines.
 - **Each shot:** one camera line + one or two plain action sentences (who is in frame and on which side, the main action, the spoken line, one personality touch). The story sets the shot count; shots stay short, so a longer clip just grows.
 - **Name everyone who stands in the frame** in wide and group shots. Never call it a "two-shot" when three people stand there: the model drops the third (Ben vanished from the revolver and grab shots in QC1 take 1).
+- **Name only what this camera sees.** A thing that is off screen, or hidden behind something nearer, is not named. If it matters, write what it does to the picture: "Ruth has twisted round, her face toward us, lit hard white", not "headlights from the car behind fall on her face".
+- **One read, one picture.** If a person cannot picture the shot after reading it once, cut things out of it. Never explain it with more words.
+
 - **Never in the prompt:** the skills' reasoning, eyeline essays, positions of people off screen, faces/clothes/rooms the pictures already show.
 
 ## Output format
@@ -316,6 +334,8 @@ REACTION HOLDS
 Shot N — [CUT TO / CUT BACK TO / CONTINUOUS when required] [shot size] — [angle/viewpoint] — [camera behavior]
 Mode: STABLE | MOTIVATED | KINETIC
 Why: [motivation — subject moves | inner state changes | reveal | HOLD: no motivation]
+Viewer understands: [one plain sentence]
+Camera spot: [the real place it stands] — free: yes — between it and the subject: [nothing | name it] — CAMERA: [GREEN | not needed]
 Lens: [WIDE | NORMAL | TELEPHOTO] feel — [reason] | Height: [LOW | EYE LEVEL | HIGH] — [reason]
 Depth: [foreground (meaning) → subject → background], or none for inserts
 [1–3 lean sentences describing camera side/path, subject facing/screen direction, start→end framing when relevant, and physical blocking. Name the lead. Do not write dialogue or detailed emotional performance.]

@@ -31,6 +31,18 @@ When it runs, before the Seedance prompt is compiled:
 
 After each render, a fresh Sonnet video reader (tool-runner, Job B) writes `clipNN-seen.json` from picture strips of the real shots; the report lists every difference from the plan shot by shot, and the next clip is checked from what the video really shows, not from what this prompt planned.
 
+## Camera step and the fresh Opus read (Sammy, Dec 13 2026)
+
+This is separate from the film run above. The film run checks movement over time, only on action scenes. The **camera step** (`camera.mjs`, same folder) checks what one camera can see, and talky scenes need it too. blocking-director runs it; this skill does not pass a scene whose shots lack `CAMERA: GREEN` or `CAMERA: not needed`.
+
+After that, one fresh Opus reads the final shot text once, with the approved `scene.json` beside it. For each shot it answers:
+1. **What is in this picture?** One sentence. If it cannot say, the shot is UNCLEAR.
+2. **Can this camera see everything the shot names?** Is anyone sitting where the camera stands, or in the way?
+3. **Do any two lines fight?**
+4. **Does it match the approved story:** who does it, why, what they carry, what is damaged, which way they look?
+
+Every warning is fixed or shown to Sammy before anything is generated, the UNSURE ones too. An UNCLEAR shot is made simpler, never longer, and the changed shots are read again. This is not the story sense check: that one reads the story, not the camera.
+
 ## Authority
 
 Use:
@@ -203,6 +215,9 @@ PHYSICS CHECK
 
 PROMPT CHECKER
 <clip file; FILM RESULT line; each RED with its fix and Sammy's decision; CHECK notes>
+
+CAMERA AND READ
+<camera step result per shot; each warning of the fresh Opus and what was done about it>
 
 BLOCKERS
 <contradictions or missing authoritative inputs>
