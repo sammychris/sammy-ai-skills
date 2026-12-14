@@ -13,9 +13,9 @@ Act as script supervisor for independently generated video shots. Preserve the p
 
 Do not rely on a model remembering a prior shot. Restate the constraints that matter to the current shot, but do not bury the action under unrelated repetition.
 
-## Prompt Checker and film ledger (scenes with physical action, once per scene, before Seedance)
+## Prompt Checker and film ledger (every scene, once, before Seedance)
 
-**When (Sammy, Dec 10 2026):** run it on scenes with physical action (fights, grabs, props passed, people moving between spots), ONCE on the whole scene (all its clips in one film run), never clip by clip. Talky scenes skip it. Fix only real order mistakes (a missing pick-up, reaching too far, a position jump) in a few words; never add words to the prompt to please face/eye/side warnings, and never put its stage lines into the prompt (they made the QUIET COOK prompt twice as long and the model dropped people). The brain may write the movement file itself; the fresh translator is optional.
+**When (Sammy, Dec 13-14 2026):** every scene, talking scenes too, ONCE on the whole scene (all its clips together), never clip by clip. It runs in the one check round of the BUILD ORDER in Curve Studios `CLAUDE.md`, printing only the problems (command in `Tools/TOOLS.md` section 10). Fix only real order mistakes (a missing pick-up, reaching too far, a position jump) in a few words; never add words to the prompt to please face/eye/side warnings, and never put its stage lines into the prompt (they made the QUIET COOK prompt twice as long and the model dropped people). The brain writes the movement file itself, with the clips, through `Tools/Episode Form`; no translator helper.
 
 The checks in this skill are enforced by code: the **Prompt Checker** in `Curve Studios\Tools\Prompt Checker` (how-to and scene format: `HOW-TO-USE.md` there). It holds the stage and checks every shot from where the last one ended: distance and reach, posture bridges (sit → stand, face-up → face-down), facing and eyes (already looking, looking or turning to the wrong side), hands (which hand holds what), camera side and who is left of whom on screen, direction of travel on screen, and any face, expression or dialogue written for someone the camera cannot see.
 
@@ -23,7 +23,7 @@ Every project keeps a **film ledger**: one movement file per clip in the project
 
 When it runs, before the Seedance prompt is compiled:
 
-1. This skill plans the stage and the shot states, and the prompt is written from them. The clip's movement file is NOT written here: a fresh Sonnet 5.5 translator (tool-runner, Job A) that sees only the final prompt and its pictures translates it into `checker\clipNN.json`, marks everything the prompt never says as `unstated`, and runs `node film.mjs "<project>\checker"`. The writer can't see the gaps in its own words; a fresh reader can.
+1. This skill plans the stage and the shot states, and the prompt is written from them. The brain writes one movement file for the scene (`Prompt Checker\scenes\<name>-moves.json`) and runs `node check.mjs` on it. The fresh eyes are the Opus final reader below.
 2. Read the returned report. Each clip is checked in order, so a redo of an earlier clip rechecks everything after it. Gaps (" . " lines) are things Seedance will decide on its own: write the ones that matter into the shot in a few words.
 3. RED = a real mistake. The checker adds the smallest missing bridge itself and shows the fix it proved; GREY = a knock-on that disappears once the earlier mistake is fixed. Show Sammy the REDs with their fixes; after his yes, write the fixes into the shots and run again until there is no RED.
 4. CHECK notes are judgment calls (side-profile faces, a camera position the prompt does not state). Mention them in one line each.
@@ -33,15 +33,15 @@ After each render, a fresh Sonnet video reader (tool-runner, Job B) writes `clip
 
 ## Camera step and the fresh Opus read (Sammy, Dec 13 2026)
 
-This is separate from the film run above. The film run checks movement over time, only on action scenes. The **camera step** (`camera.mjs`, same folder) checks what one camera can see, and talky scenes need it too. blocking-director runs it; this skill does not pass a scene whose shots lack `CAMERA: GREEN` or `CAMERA: not needed`.
+This is separate from the movement check above, which checks movement over time. The **camera step** (`camera.mjs`, same folder) checks what one camera can see. blocking-director runs it; this skill does not pass a scene whose shots lack `CAMERA: GREEN` or `CAMERA: not needed`.
 
-After that, one fresh Opus reads the final shot text once, with the approved `scene.json` beside it. For each shot it answers:
+In the same check round, one fresh Opus at effort `low` (Sammy, Dec 14 2026; always set it) reads all the clips' final shot text once, with the pictures and the approved story facts beside it. For each shot it answers:
 1. **What is in this picture?** One sentence. If it cannot say, the shot is UNCLEAR.
 2. **Can this camera see everything the shot names?** Is anyone sitting where the camera stands, or in the way?
 3. **Do any two lines fight?**
 4. **Does it match the approved story:** who does it, why, what they carry, what is damaged, which way they look?
 
-Every warning is fixed or shown to Sammy before anything is generated, the UNSURE ones too. An UNCLEAR shot is made simpler, never longer, and the changed shots are read again. This is not the story sense check: that one reads the story, not the camera.
+Every warning is fixed or shown to Sammy before anything is generated, the UNSURE ones too. An UNCLEAR shot is made simpler, never longer. The fixes are made together and not read again (BUILD ORDER). This is not the story sense check: that one reads the story, not the camera.
 
 ## Authority
 
@@ -226,7 +226,7 @@ AFFECTED SHOTS AFTER CORRECTIONS
 <minimal set>
 ```
 
-No Chinese duplicate by default. No mandatory storyboard or per-shot ledger files. The Prompt Checker film run above is required only for scenes with physical action (one movement file per clip, checked together as one scene).
+No Chinese duplicate by default. No mandatory storyboard or per-shot ledger files. The Prompt Checker movement check above is required for every scene (one movement file for the whole scene).
 ---
 
 # FEATURE ADDITION — RELATIONAL CONTINUITY LOCKS

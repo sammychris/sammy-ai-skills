@@ -32,7 +32,7 @@ The goal is to prevent expensive regeneration caused by:
 
 Never the model that wrote the story: a writer fills gaps from memory and misses them. The brain (Opus) hands the story to a FRESH helper with no part in writing it:
 - **Whole story / series / arc:** a fresh **Opus**, once per story or arc, before scene production.
-- **One scene or one episode:** a fresh **Sonnet**, each time a scene is built, after the scene's skills and before continuity-director. Never on single clips.
+- **One scene or one episode:** a fresh **Sonnet** at effort `medium`, never lower (Sammy, Dec 14 2026), once for the whole episode, after the clips are written. In Curve Studios it runs in the one check round of the BUILD ORDER in `CLAUDE.md`. Never on single clips.
 
 The helper runs this skill in full, questions everything (how did this come to be? who knew it, and how? why now?) and **reports problems only**, in the Required Output format. It does not rewrite. The brain decides each fix, applies the smallest repair, and tells Sammy.
 
