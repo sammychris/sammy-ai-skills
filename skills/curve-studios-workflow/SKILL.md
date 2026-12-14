@@ -42,9 +42,11 @@ How pictures link to the prompt: picture `01_...png` is "Image 1" in prompt.txt,
 
 ## 2. Making a scene ("make scene S07A")
 1. Run the film skills in full as film-router says (every skill implemented in full, continuity and spatial relationships every time).
-2. Build the pack with the Scene Handoff Tool from inside the story folder: `compile.py Scenes/<ID>/scene.json`. The pack lands in `<STORY>/Scenes/<ID>/ready/`; a rebuild replaces it.
-3. Show Sammy the checklist (every character/object marked IMAGE or DESCRIPTION) and the review page. Wait for his approval.
-4. Tell Sammy: "Ready. Double-click Run scene.bat."
+2. Write all the clips together through the ready-made form, `Tools/Episode Form/episode_form.py` (Sammy, Dec 14 2026). Type only what is new: story, shots, lines, light, sounds, where everyone stands, how each person looks now, and the skills that really ran. Never retype what the form already holds. The top of the file shows how.
+3. Check and fix in the BUILD ORDER of `CLAUDE.md`, which also sets the level of the two fresh readers.
+4. Build the pack with the Scene Handoff Tool from inside the story folder: `compile.py Scenes/<ID>/scene.json`. The pack lands in `<STORY>/Scenes/<ID>/ready/`; a rebuild replaces it.
+5. Show Sammy the checklist (every character/object marked IMAGE or DESCRIPTION) and the review page. Wait for his approval.
+6. Tell Sammy: "Ready. Double-click Run scene.bat."
 
 New story: `tools/new_movie.py "<Curve Studios>/<STORY>" [--aspect 16:9]` makes Characters/, Places/, Scenes/, STYLE.md and nothing else.
 
