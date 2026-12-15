@@ -39,12 +39,14 @@ CapCut must be **fully closed** while the tool writes. If CapCut is open it over
 {
   "project": "<name as in CapCut>",
   "clips": [
-    {"file": "C:/.../clip.mp4", "in": 0.0, "out": 4.0, "sound": 1.0, "zoom": "in", "transition": "flash_zoom"}
+    {"file": "C:/.../clip.mp4", "in": 0.0, "out": 4.0, "sound": 1.0, "zoom": "in", "transition": "flash_zoom",
+     "slow": [{"from": 2.0, "to": 2.8, "speed": 0.5, "sound": 0.0}]}
   ],
   "transition": "cross_fade",
   "cut_sound": {"file": "C:/.../whoosh.wav", "volume": 0.6, "lead": 0.2},
   "sounds": [{"file": "C:/.../hit.wav", "at": 1.3, "volume": 1.0, "fade_in": 0, "fade_out": 0}],
-  "music": [{"file": "C:/.../music.wav", "at": 0, "volume": 0.45, "fade_in": 1.5, "fade_out": 1.5}],
+  "music": [{"file": "C:/.../music.wav", "at": 0, "volume": 0.45, "fade_in": 1.5, "fade_out": 1.5,
+             "dips": [{"from": 5.2, "to": 5.8, "volume": 0.0, "ramp": 0.1}]}],
   "captions": [{"text": "Don't move.", "from": 9.0, "to": 11.5}],
   "caption_style": {"size": 7.0, "border": 0.10, "y": -0.78}
 }
@@ -52,6 +54,8 @@ CapCut must be **fully closed** while the tool writes. If CapCut is open it over
 - `sound`: the clip's own (Seedance) volume, 0 = muted, 1 = full. Keep it up (e.g. 0.6–1.0) when characters speak; mute only when voices are replaced.
 - `zoom`: "in", "out" or leave out. Slow 6% zoom over the shot.
 - `transition` on a clip = the transition after that clip; the top-level `transition` is the default for every cut.
+- `slow`: slow-mo pieces inside a clip, in the clip's own seconds; `speed` 0.5 = half speed; `sound` = the clip's volume during the slow piece (default 0, a natural silence).
+- `dips`: volume drops on a music or sound entry, in timeline seconds; `volume` 0 = silence; `ramp` = seconds to fade down and back (default 0.1).
 - Captions: Sammy's yellow-orange, thick black border; size 7 was the last setting (12 was too big).
 
 ## Mood Shifts (the same section lives in video-edit-director)
@@ -89,7 +93,8 @@ Read the story file, then mark each shift on the timeline: the exact time it lan
 - Every move goes on its own track so Sammy can adjust it by hand.
 - Silence drops, music lead-ins and cut-outs: use `music` and `sounds` entries with `at`, `volume`, `fade_in` and `fade_out`; risers and hits go in `sounds`.
 - Holds: set the clip's `in` / `out` so the face stays on screen longer.
-- Speed ramps: plan.json has no speed field yet. Until the pyCapCut rebuild adds one, list each ramp in the report as "by hand in CapCut: <clip>, <time>, Speed → Curve".
+- Speed ramps and slow-mo: a clip's `slow` list (times in clip seconds). The tool cuts the clip into pieces (normal, slow, normal), each piece at its own speed, and prints where each slow piece lands on the timeline. Slowing a piece makes the timeline longer, so time later sounds, music dips and captions from the build's printed timeline (or run `check`).
+- Silence drops and ducks: a music or sound entry's `dips` list (times in timeline seconds) lowers its volume with short ramps.
 
 ## Teaching new transitions
 CapCut can't add a transition by name alone. To learn more: build a practice timeline with many short shots (e.g. 10 shots → 9 cuts), Sammy DRAGS a different transition onto each cut (clicking in the list puts it on the selected/first cut), quits CapCut, then run `python3 capcut_edit.py learn "<project>"`. Each is saved under its CapCut name.
