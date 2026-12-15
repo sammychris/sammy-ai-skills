@@ -1,6 +1,6 @@
 ---
 name: "film-router"
-description: "Runs Samuel's film-production skills progressively for START FILM, START EPISODE, START SCENE, and CONTINUE. Uses one append-only PROJECT_HISTORY.md record as committed production canon, pulls it only when needed, and commits only fully approved scenes. Routes Story Director → Episode Director → Story Sense Check for episodic work, then Scene → Style → Staging → required specialist(s) → Blocking → performance/conditional layers → Continuity → minimal references → Seedance. Storyboards are optional review tools, not automatic gates. GENERATE remains the only render authorization."
+description: "Runs Samuel's film-production skills progressively for START FILM, START EPISODE, START SCENE, and CONTINUE. Uses one append-only PROJECT_HISTORY.md record as committed production canon, pulls it only when needed, and commits only fully approved scenes. Routes Story Director → Episode Director → Story Sense Check for episodic work, then Scene → Style → Staging → required specialist(s) → Blocking → performance/conditional layers → Continuity → minimal references → Seedance. Anime projects load anime-director first as the rulebook. Storyboards are optional review tools, not automatic gates. GENERATE remains the only render authorization."
 ---
 
 # Film Router
@@ -57,6 +57,8 @@ Use a Git-like production discipline without inventing Git commands:
 Sequential instructions execute sequentially: "APPROVE. Now compile." does both.
 
 ## The chain
+
+**Anime projects (Sammy, Dec 15 2026):** when the project is anime (the Style Lock names an anime or manga style, or Sammy says so), load **anime-director** before any other skill at START FILM, START EPISODE and START SCENE. Its section 6 rules overrule the live-action defaults of every skill that runs after it (story shape, camera, lens, acting, timing, effects, sound, editing, prompts). It adds `anime-director` to scene.json `"skills_run"`.
 
 ### START FILM / new project
 

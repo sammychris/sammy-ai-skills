@@ -16,6 +16,7 @@ Retired Dec 7 2026 (moved to `old/`, turned off on the accounts): real-moment-di
 
 | Skill | What it does |
 |---|---|
+| anime-director | Anime rulebook for Sammy's anime series (e.g. Agent B16): anime episode structure, visual grammar, fight timing… |
 | app-review-director | Independent QA and design reviewer for Sammy's mobile apps (LocalLoop first, then the escrow app). Codex/GPT b… |
 | assault-director | One-against-many assault choreographer for AI filmmaking: the lone fighter cutting through a crowd. NOT a duel… |
 | atmosphere-director | Global force-field and mass-destruction conductor for AI filmmaking — the layer ABOVE vfx-director. Where vfx-… |
