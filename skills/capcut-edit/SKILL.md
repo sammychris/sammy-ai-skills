@@ -1,6 +1,6 @@
 ---
 name: "capcut-edit"
-description: "Use when Sammy wants an edit built inside his CapCut desktop project: cuts, zooms, transitions, sound effects, music or captions he can still adjust by hand, or 'add a zoom / transition in CapCut'."
+description: "Use when Sammy wants an edit built inside his CapCut desktop project: cuts, zooms, transitions, sound effects, music, captions or mood shifts (slow-mo, silence drops, music lead-ins) he can still adjust by hand, or 'add a zoom / transition in CapCut'."
 ---
 
 # CapCut Edit
@@ -53,6 +53,43 @@ CapCut must be **fully closed** while the tool writes. If CapCut is open it over
 - `zoom`: "in", "out" or leave out. Slow 6% zoom over the shot.
 - `transition` on a clip = the transition after that clip; the top-level `transition` is the default for every cut.
 - Captions: Sammy's yellow-orange, thick black border; size 7 was the last setting (12 was too big).
+
+## Mood Shifts (the same section lives in video-edit-director)
+
+The moment just before the mood changes is where an edit earns its weight: calm → fight, talk → gun draw, joy → grief, tension → release. The audience feels the change coming a beat before it lands. The story file decides the shift; the edit sharpens what the story intends. Run this on every story episode built here.
+
+### Step 1. Find the shifts
+Read the story file, then mark each shift on the timeline: the exact time it lands, from-mood → to-mood, and its size (small / big / the episode's biggest). Most scenes have one or two real shifts. The biggest move goes on the biggest shift.
+
+### Step 2. The moves
+- **The breath (hold):** stay on a face or a still moment 0.5–1.5 s longer before the change, then cut fast. Animators call it anticipation: the longer the wind-up, the harder the hit feels. For: the quiet before a fight, a decision, a gun draw.
+- **Silence drop:** pull music and ambience down to near nothing for 0.3–1 s right before the hit, then the hit lands at full sound. For: impacts, gunshots, reveals.
+- **Speed ramp:** normal speed → slow at the key instant → snap back to full speed on contact or the draw. One moment only. For: a draw, the peak of a jump, the strike landing.
+- **Music lead-in (pre-lap / J-cut):** the next mood's music starts softly 1–2 s before the picture changes, then rises. For: into sadness, into action after calm.
+- **Music cut-out:** the action music stops dead as the sad moment lands, ambience stays, and the sad music enters 2–3 s later. For: a death or loss mid-fight.
+- **Riser into the hit:** a rising sound over the last 1–2 s, peaking exactly on the cut. For: calm → action.
+- **Smash cut:** a hard cut from quiet to loud (or loud to quiet), no transition. For: shock.
+- **Cut rhythm change:** longer shots before the shift and shorter after it for action; shorter before and longer after for sadness.
+
+### Step 3. Recipes (starting points)
+- **Calm → action:** breath on the face (about 1 s) → silence drop (about 0.5 s) → speed ramp on the first strike → action music hits on contact → shots get shorter.
+- **Before a gun draw:** hold on the eyes or hand, ambience only, sound drops to near silence, the draw at full speed with a sharp sound hit; a brief slow-mo on the aim if it fits.
+- **Action → sad:** music cuts out on the blow; hold or slow-mo on the reaction; only breath and ambience for 2–3 s; sad music fades in under the next shot; shots get longer.
+- **Tension → release or joy:** hold a little longer than comfortable, then the music opens on the release.
+
+### Rules
+- Time every move to the frame: drops, hits and ramps land on the exact frame of contact (check close frames around the moment, not the 1-per-second sheet).
+- AI clips are 24–30 fps, so keep in-edit slow-mo at 50% speed or faster and under about 1 s. A longer slow-mo is asked for in the Seedance prompt (tempo-director and blocking-director plan it), where it renders smooth.
+- One big move per shift; small shifts get a small move (a hold or a music lead-in). Keep the moves for real shifts so they keep their power.
+- Spoken lines stay fully audible: a silence drop sits between lines.
+- Music comes from score-director and the music tool (Seed Audio makes no music); this section decides only where music enters, stops and drops.
+- Report: one line per shift with its time and the move used.
+
+### In CapCut
+- Every move goes on its own track so Sammy can adjust it by hand.
+- Silence drops, music lead-ins and cut-outs: use `music` and `sounds` entries with `at`, `volume`, `fade_in` and `fade_out`; risers and hits go in `sounds`.
+- Holds: set the clip's `in` / `out` so the face stays on screen longer.
+- Speed ramps: plan.json has no speed field yet. Until the pyCapCut rebuild adds one, list each ramp in the report as "by hand in CapCut: <clip>, <time>, Speed → Curve".
 
 ## Teaching new transitions
 CapCut can't add a transition by name alone. To learn more: build a practice timeline with many short shots (e.g. 10 shots → 9 cuts), Sammy DRAGS a different transition onto each cut (clicking in the list puts it on the selected/first cut), quits CapCut, then run `python3 capcut_edit.py learn "<project>"`. Each is saved under its CapCut name.

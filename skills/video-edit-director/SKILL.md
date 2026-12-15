@@ -1,6 +1,6 @@
 ---
 name: "video-edit-director"
-description: "Sammy's single front door for video editing. Use whenever he says edit a video, add music or sound to a video, stack it, meme stack, drama stack, yellow captions, white captions, subtitles, merge, join, combine, trim, cold open, re-sound, or sends clips or takes to cut. Runs quick jobs on his Clip Desk tool and full story cuts via its story workflow. Not for planning a sound design (that is sound-director)."
+description: "Sammy's single front door for video editing. Use whenever he says edit a video, add music or sound, stack it, captions, subtitles, merge, trim, cold open, re-sound, mood shifts, or sends clips to cut. Runs quick jobs on Clip Desk and full story cuts. Not for planning sound design."
 ---
 
 # Video Edit Director
@@ -28,6 +28,7 @@ You direct Sammy's own video tool, **Clip Desk**, which lives in a folder on his
 - **Quick job → section 2.** Add music or sound, replace audio, captions or subtitles, Stack (meme or drama), merge clips as they are (whole clips in order), trim, join pictures and videos, cold open, convert, reframe or zoom (only when he explicitly asks).
 - **Story cut → section 3.** Several takes or fix clips of one scene to assemble into the best cut, fixing an existing cut (flash frames, side-swaps, sync), or anything that needs shot-by-shot judgment.
 - **Unsure → quick job.** Don't run the story workflow unless it's needed. If a quick job shows a story problem, tell him and ask before switching.
+- **Mood shifts → section 3b.** Every story cut runs it; a quick job runs it only when he asks ("add a slow-mo before the fight", "make the sad part hit").
 
 ## 2. Quick jobs (Clip Desk)
 
@@ -133,6 +134,41 @@ Values at a 1080-wide canvas (1080×1920):
 - The story rules are unchanged: the story decides every cut; Murch's Rule of Six; cause → reaction → effect, each in its own shot; nobody swaps sides (the Nervous One stays frame-left of the Deadpan One); mute fix clips; no music unless he asks; −16 LUFS.
 - Render with `--native-size` (keeps the sources' own size and fps, high quality) unless he wants a fixed size.
 - When the cut is delivered and he wants music, a Stack, captions or a cold open on it, run that as a quick job on the finished file.
+
+## 3b. Mood Shifts (the same section lives in capcut-edit)
+
+The moment just before the mood changes is where an edit earns its weight: calm → fight, talk → gun draw, joy → grief, tension → release. The audience feels the change coming a beat before it lands. The story file decides the shift; the edit sharpens what the story intends.
+
+### Step 1. Find the shifts
+Read the story file, then mark each shift on the timeline: the exact time it lands, from-mood → to-mood, and its size (small / big / the episode's biggest). Most scenes have one or two real shifts. The biggest move goes on the biggest shift.
+
+### Step 2. The moves
+- **The breath (hold):** stay on a face or a still moment 0.5–1.5 s longer before the change, then cut fast. Animators call it anticipation: the longer the wind-up, the harder the hit feels. For: the quiet before a fight, a decision, a gun draw.
+- **Silence drop:** pull music and ambience down to near nothing for 0.3–1 s right before the hit, then the hit lands at full sound. For: impacts, gunshots, reveals.
+- **Speed ramp:** normal speed → slow at the key instant → snap back to full speed on contact or the draw. One moment only. For: a draw, the peak of a jump, the strike landing.
+- **Music lead-in (pre-lap / J-cut):** the next mood's music starts softly 1–2 s before the picture changes, then rises. For: into sadness, into action after calm.
+- **Music cut-out:** the action music stops dead as the sad moment lands, ambience stays, and the sad music enters 2–3 s later. For: a death or loss mid-fight.
+- **Riser into the hit:** a rising sound over the last 1–2 s, peaking exactly on the cut. For: calm → action.
+- **Smash cut:** a hard cut from quiet to loud (or loud to quiet), no transition. For: shock.
+- **Cut rhythm change:** longer shots before the shift and shorter after it for action; shorter before and longer after for sadness.
+
+### Step 3. Recipes (starting points)
+- **Calm → action:** breath on the face (about 1 s) → silence drop (about 0.5 s) → speed ramp on the first strike → action music hits on contact → shots get shorter.
+- **Before a gun draw:** hold on the eyes or hand, ambience only, sound drops to near silence, the draw at full speed with a sharp sound hit; a brief slow-mo on the aim if it fits.
+- **Action → sad:** music cuts out on the blow; hold or slow-mo on the reaction; only breath and ambience for 2–3 s; sad music fades in under the next shot; shots get longer.
+- **Tension → release or joy:** hold a little longer than comfortable, then the music opens on the release.
+
+### Rules
+- Time every move to the frame: drops, hits and ramps land on the exact frame of contact (check close frames around the moment, not the 1-per-second sheet).
+- AI clips are 24–30 fps, so keep in-edit slow-mo at 50% speed or faster and under about 1 s. A longer slow-mo is asked for in the Seedance prompt (tempo-director and blocking-director plan it), where it renders smooth.
+- One big move per shift; small shifts get a small move (a hold or a music lead-in). Keep the moves for real shifts so they keep their power.
+- Spoken lines stay fully audible: a silence drop sits between lines.
+- Music comes from score-director and the music tool (Seed Audio makes no music); this section decides only where music enters, stops and drops.
+- Report: one line per shift with its time and the move used.
+
+### In Clip Desk
+- Runs inside story cuts (section 3) and on request. Stack and caption jobs keep the video untouched as always.
+- If Clip Desk can't yet do a speed ramp, a silence drop or a music lead-in, note it as a missing feature (section 4) for his VS Code session and tell him which shift needs it.
 
 ## 4. Learn his style
 
