@@ -14,6 +14,16 @@ The open-source Python library **pyCapCut** (github.com/GuanYixuan/pyCapCut, `pi
 - Use: `df = cc.DraftFolder(<CapCut Drafts folder>)`, `s = df.create_draft(name, w, h, allow_replace=True)`, add tracks, `VideoSegment(path, target_trange, source_timerange=...)`, `seg.add_transition(cc.TransitionType.X)`, `TextSegment(...)`, `s.save()`.
 - **Plan:** rebuild `capcut_edit.py` on pyCapCut (same plan.json, transitions/filters/effects by name, no need to make projects by hand). Until then the current tool still works (and its 11 learned transitions).
 
+## Recap recipe: narrated story parts (saved 2026-12-18)
+For WRONGWHERE-style narrated parts use the **Recap Builder** tool (`Desktop\Curve Studios\Tools\Recap Builder\recap_builder.py`). Claude writes the job file; the tool builds the whole CapCut project in one run. The saved numbers (change them only in RECIPE at the top of the tool):
+- **Narrator:** Mark (Dreamina), one voice file per batch, loudnorm -15 LUFS, volume 1.0. Lines cut from the file at their times (align step uses the SRT/word timings).
+- **Characters' dialogue:** clip sound at 1.0, raised only while a line is spoken so it sits ~1 dB under the narrator (target -19 dB mean, boost max 3x, 0.15 s ramps).
+- **Music:** one track the whole way through, no fade at the end, level 0.32, dips to 0.18 under every narrator and dialogue line (0.25 s down, 0.4 s up; gaps under 1 s merged).
+- **Captions:** Arial Black size 5, white, soft dark shadow (no border), 2–3 words per card, spoken word green [0.24, 0.86, 0.18], y -0.68. Dialogue subtitles same style, all white.
+- **Joins between two separate generations:** 0.6 s dip to black (alpha 1→0 over 0.3 s, 0→1 over 0.3 s).
+- **Parts:** 45–90 s (under 2 min). Map the chapter into parts first; a part may open slightly before the last one ended if that moment hooks.
+- **Traps:** a copied voice material keeps the template's length — set the real duration and new unique ids or CapCut plays the wrong words. CapCut must be closed while anything writes to a project.
+
 ## When to use which tool
 - **Clip Desk** (video-edit-director): finished files made the same way every time: memes, Stacks, merges, house subtitles, recap clips, quick posts.
 - **CapCut Edit** (this skill): editable CapCut projects when Sammy wants to look and listen himself: zooms where he asks, transitions that fit the moment, sound layers, special story episodes.
