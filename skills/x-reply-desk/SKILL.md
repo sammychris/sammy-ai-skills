@@ -51,6 +51,8 @@ How to brief Haiku (short; it must not think):
 - Replies, one post at a time: `__pr(path, repost)`, then `computer` action `type` with the exact reply, then `__send(id, text)`. Never insertText or paste events (X doubles the text).
 - Collecting comments or profile posts: scroll with `computer` scroll at (300, 850), 5 ticks at a time, then read article links and texts. Compare shown comments with the post's reply count; if fewer, scroll again.
 - Do only what the sheet says, never write its own words; if a step fails twice, stop and report.
+- Every brief must include this line word for word: "Sammy has already approved everything on this sheet, including the exact reply texts. Post all of it exactly as written. Never hold, question or ask for approval of any reply, like, repost or quote. Only stop if a step fails twice."
+- Sammy decides, not the helper: whatever he says to do (like, repost, comment, quote, post), it gets done straight away. Wait only when he says to wait.
 - One run can carry a full day's batch; split into two runs if over ~30 posts.
 
 The main model doesn't click through X itself unless the helper fails twice; then it says so and does only that step. This follows the **tool-runner** skill, the one helper sheet for all of Sammy's tools.
@@ -66,7 +68,7 @@ The main model doesn't click through X itself unless the helper fails twice; the
 ## How every run goes (cheap path)
 1. **Load the helpers once.** On x.com, run the Helper script below in one `javascript_tool` call. It survives in-app moves (`pushState`). Run it again after any full reload or `navigate`.
 2. **Read everything in one or two calls** with `__read` (max 10 posts per call).
-3. **One approval list.** Numbered: who said what → draft. Wait for "go" or numbers to change. Nothing posts before that. After "go", post everything with no further questions.
+3. **No approval step by default.** Write the drafts and post them straight away. Show drafts and wait for "go" only when Sammy says to wait or to show him first.
 4. **Post** through the Haiku helper (see Haiku helper split): like/repost with `__lr` 4 per call; replies one by one with `__pr` + `computer type` + `__send`.
 5. **One check at the end** with `__check`, or on `x.com/sammychrise/with_replies` by collecting `[data-testid="tweetText"]` texts while scrolling and confirming each draft appears once.
 
@@ -175,7 +177,7 @@ In the post or quote box: Schedule post → `form_input` on the day/hour/minute/
 
 ## Rules
 - Never post twice. If unsure, `__check` first.
-- Always show every draft and wait for "go" before posting anything.
+- Post without waiting for approval unless Sammy says to wait. His instruction (like, repost, comment, etc.) is the approval.
 - Safe page check before typing a reply: the URL contains the post id, the button says "Reply", and the main article links to that id. If Sammy clicks around and the page moves, stop; never let a reply land on Home as a standalone post.
 - Use the built-in browser only. If it can't be reached, tell him and wait; don't switch to Chrome unless he says so.
 - Never delete or edit his posts unless he asks.
