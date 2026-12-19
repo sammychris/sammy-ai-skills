@@ -32,6 +32,13 @@ Every 9:16 copy of a part (YouTube Shorts, TikTok, Reels) uses these. `Tools/Rec
 - Tag "WRONGWHERE · PART N / @sammychrise": unchanged (size 2.5, top-left on the video).
 - Music: one 9:16 project per part holds the TikTok/X song plus the YouTube song (Jazz In Paris, from the YouTube Audio Library) on its own muted track (`swap_music.py`). Sammy mutes one and exports.
 
+## Ending rules (Sammy, Dec 19 2026: fixed rules, never skip)
+1. **The cliffhanger ends on the picture, then black.** After the last line or cliffhanger beat, the screen cuts to black for about 1 s.
+2. **The end card ("Part 2 tomorrow", "Part 3 on my page", @sammychrise) appears only on the black**, after that beat. Never on top of the last shot: it kills the cliffhanger. The series tag stops when the video ends.
+3. **The music never drops to silence on the cliffhanger or the last line.** It carries through the cliffhanger, over the black and the end card, and fades only at the very end.
+4. Ducking under dialogue stays gentle (music level 0.32 down to about 0.22), so the music keeps its weight.
+Tools: Recap Builder add_subtitles.py (black + end card) and add_music.py (music to the end) do this by default.
+
 ## When to use which tool
 - **Clip Desk** (video-edit-director): finished files made the same way every time: memes, Stacks, merges, house subtitles, recap clips, quick posts.
 - **CapCut Edit** (this skill): editable CapCut projects when Sammy wants to look and listen himself: zooms where he asks, transitions that fit the moment, sound layers, special story episodes.
