@@ -24,6 +24,14 @@ For WRONGWHERE-style narrated parts use the **Recap Builder** tool (`Desktop\Cur
 - **Parts:** 45–90 s (under 2 min). Map the chapter into parts first; a part may open slightly before the last one ended if that moment hooks.
 - **Traps:** a copied voice material keeps the template's length — set the real duration and new unique ids or CapCut plays the wrong words. CapCut must be closed while anything writes to a project.
 
+## 9:16 version settings (Sammy approved, 2026-12-19)
+Every 9:16 copy of a part (YouTube Shorts, TikTok, Reels) uses these. `Tools/Recap Builder/make_vertical.py` applies them by itself.
+- Canvas 1080x1920; the 16:9 video sits in the middle at full width.
+- Heading (hook): above the video at y 0.42, font size 6, scale 1.4, two lines, key words green.
+- Captions: just under the video at y -0.36, font size 5, scale 1.3 (heavy white caps, spoken word green). Never lower: the app buttons cover the bottom fifth and the right edge.
+- Tag "WRONGWHERE · PART N / @sammychrise": unchanged (size 2.5, top-left on the video).
+- Music: one 9:16 project per part holds the TikTok/X song plus the YouTube song (Jazz In Paris, from the YouTube Audio Library) on its own muted track (`swap_music.py`). Sammy mutes one and exports.
+
 ## When to use which tool
 - **Clip Desk** (video-edit-director): finished files made the same way every time: memes, Stacks, merges, house subtitles, recap clips, quick posts.
 - **CapCut Edit** (this skill): editable CapCut projects when Sammy wants to look and listen himself: zooms where he asks, transitions that fit the moment, sound layers, special story episodes.
