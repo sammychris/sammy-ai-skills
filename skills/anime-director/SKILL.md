@@ -221,7 +221,7 @@ Shot size, angle, and one camera behaviour (static, slow push-in, pan, tilt, tra
 
 ## 8. Look and light
 
-**Series look:** dark seinen (calm, cold, mostly black and grey, strong shadows, realistic motion) that breaks into shonen intensity at the fight peak (saturated hot colours, speed lines, impact flashes, aura). The switch itself is a mood shift, chosen per beat on purpose.
+**Series look:** the Vinland Saga drawing style (crisp fine linework, hatched face shading, realistic adult anatomy, flat cel colour, hard shadows) in a dark seinen mood (calm, cold, mostly black and grey, strong shadows, realistic motion) that breaks into shonen intensity at the fight peak (saturated hot colours, speed lines, impact flashes, aura). The switch itself is a mood shift, chosen per beat on purpose.
 
 **Light rules:**
 - One strong light source per scene with hard-edged cel shadows (solid blocks of shadow colour).
@@ -290,7 +290,7 @@ The first time a character or monster appears on screen in the series (or in a s
 
 ### 11.3 Writing rules
 - **Order:** style first → characters → place and light → shots in time order → sound and dialogue → the short avoid line.
-- **Style block:** the same words in every clip of the series (11.4). "Japanese anime" goes first. If a render looks too realistic, add more visible 2D traits (bold linework, flat cel colour, hard shadows, painted backgrounds) instead of more "not realistic". Sammy's earlier rule of naming a series style (for B16, "in the style of modern MAPPA TV anime, like Jujutsu Kaisen") is kept as a test: run one draft with it and one without; keep it only if it looks better. (Quiet Cook EP16 on Kling named its style, "gritty 2D anime in the style of Megalobox", and it held the look.) The plain description stays in both.
+- **Style block:** the same words in every clip of the series (11.4). "Japanese anime" goes first. If a render looks too realistic, add more visible 2D traits (bold linework, flat cel colour, hard shadows, painted backgrounds) instead of more "not realistic". **B16 series style (Sammy, Dec 19 2026): Vinland Saga** (MAPPA seinen): crisp fine linework, hatched face shading, realistic adult anatomy, flat cel colour with hard shadows, grounded weighty fights; our night palette and Blood Edge effects stay. Name it in every prompt ("in the style of Vinland Saga") plus the plain description. (Quiet Cook EP16 on Kling named its style, "gritty 2D anime in the style of Megalobox", and it held the look.) The plain description stays in both.
 - **Identity lines:** each character's look in one fixed line (face, hair, build, main clothing colour, signature item), copied word for word into every clip, taken from the approved sheet. A change of state (blood on the face, torn coat, bandage soaked) is written in the shot where it first shows and then kept.
 - **Same name every time:** a character is called by the same label in every shot (B16, never "he" or "the agent" after the label).
 - **One main action per shot**, written as visible movement in plain words.
@@ -307,7 +307,7 @@ The first frame is a character and location reference board, not part of the vid
 B16 EP01 CLIP 3: TITLE. [N] shots, [T] seconds, 16:9.
 
 STYLE
-Japanese anime, 2D hand-drawn cel animation in a dark seinen TV-anime style: clean bold black linework, flat cel-shaded colour with hard-edged shadows, hand-painted backgrounds with soft atmospheric haze, readable silhouettes, stable anatomy, deep blacks and cold blue-grey night colours, one strong light source with a coloured rim light on hair and shoulders. At the fight peak: saturated black-red flame light, speed lines, smear motion on fast swings, sharp white impact flashes.
+Japanese anime in the style of Vinland Saga (MAPPA seinen TV anime), 2D hand-drawn cel animation: crisp fine black ink linework, fine hatching lines on faces for shadow and stubble, realistic adult faces and anatomy that stay identical shot to shot, flat cel colour with hard-edged shadows, detailed hand-painted backgrounds, grounded heavy movement where every step and blow has weight. Night scenes: deep blacks and cold blue-grey colours, one strong light source with a coloured rim light on hair and shoulders. At the fight peak: black-red flame light, speed lines, smear motion on fast swings, sharp white impact flashes.
 
 REFERENCES (all on the board in the first frame)
 B16: his face, hair and clothes as his panel shows. <fixed identity line from his sheet>. Right now: <this clip's state>.
