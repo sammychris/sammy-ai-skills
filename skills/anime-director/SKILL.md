@@ -269,24 +269,63 @@ The first time a character or monster appears on screen in the series (or in a s
 - Known weak spots: costume, hair and place drift on fast camera moves and across chained clips; the final beat can pass too fast.
 - **The board is a Preview-only workaround.** When the full Kling version with **Omni Reference** is available, drop the board: attach the character, place and prop sheets directly as references, name each one in the prompt by its reference tag, and keep the identity lines, style block and the rest of this layout. Remove the board line and the board item in the avoid line.
 
-### 11.2 The one picture: Sammy's reference board (Kling 4.5 Preview only; proven on Quiet Cook EP16, Dec 2026)
-**Build the board**
-1. One big **16:9** board (the video takes the shape of the first frame; never two boards side by side), at 3K or the largest size the image tool gives, saved as a high-quality JPG **under 10 MB**.
-2. Everything the episode needs on it, no limit: every character (his normal sheet: front, side, back plus a face close-up), every place (multi-view: wide, medium, close-up, from above), and the key props on their own panels (blade, case, file).
-3. Clean grid; each panel labelled in a grey band with the **real name used in the prompt** (B16, AOI, ONI, THE SHRINE), never "Character A".
-4. Never crop a picture; only add grey borders to fit.
-5. Before any image run or board build, list which pictures go on the board and wait for Sammy's go.
+### 11.2 The one picture: Sammy's reference board (Kling 4.5 Preview only; proven on Quiet Cook EP16 and AGENT B16 EP01, Dec 2026)
+The board is the only picture Kling sees, so it is built for one reader: a model that must find each person, place and state fast and never mix them up.
 
-**Write the prompt around it**
-- First line, word for word: `The first frame is a character and location reference board, not part of the video. Ignore the grid layout after the opening moment.` followed by one sentence that sets the opening (e.g. `The film opens at night in heavy rain.`).
-- A **REFERENCES** section (11.4): each label as `NAME: his face, hair and clothes as his panel shows.` plus the full identity line, plus `Right now:` for this clip's state (blood, bandage, torn coat). Props and places the same way (`THE SHRINE: the place from the board, at night, flooded.`).
-- Shot 1 opens on a strong, simple shot (an insert or a close-up) so the cut from the board is clean.
+**A. One board per clip, holding only what that clip shows**
+- Each clip gets its own board (`EP01 board - clip 2.jpg`). Never one board for the whole episode.
+- Put on it only the characters, places and props that appear in THAT clip. Anything extra invites the model to put it in the video (a baby that isn't in the clip, a weapon still hidden, a flat from the last scene).
+
+**B. Order of priority (sizes)**
+1. **Biggest: the characters and the place** (their sheets hold the look we must keep identical across the series).
+2. **Next: shared cast sheets** (minor characters, two or three to a sheet) and multi-view place pages. Never so small the faces blur.
+3. **Small: CURRENT STATE frames** (about 5 to 7% of the board each). They only show where everyone stands; they don't hold the look.
+4. **Smallest: props** (pistol, blade), at most about 5%, showing only the views the clip needs (e.g. the gun once; the blade open, sheathed, burning).
+
+**C. CURRENT STATE frames (from clip 2 on)**
+- Taken from the previous clip's real render: one frame per group of characters showing where they stand (e.g. B16 and Aoi in the boat; Hamada and Nana on the roof) plus the previous clip's last frame.
+- Kept together on the top row, in order, labelled `CURRENT STATE 1: ...`, `CURRENT STATE 2: ...`, `CURRENT STATE 3: WHERE CLIP 1 ENDED`.
+- The prompt says the clip continues from exactly these positions.
+
+**D. Labels**
+- A grey band above every panel with the exact name used in the prompt, in capitals (B16, AOI, THE ROOFTOP, B16'S PISTOL). Never "Character A". Never two panels with the same name.
+- A shared panel names each row: `NURE-ONNA (top row), HAMADA (middle), NANA (bottom)`.
+- The same label for the same thing in every clip of the series.
+
+**E. Layout: Kling Board (`Tools/Kling Board/board_fit.py`)**
+- 16:9, 3840x2160, JPG under 10 MB. Pictures run to the board edges: no empty grey strips; any slack sits inside the panels.
+- Never crop a picture; a whole item may be lifted out of a sheet (one gun, one blade), and a sheet may be split only along its own row bands.
+- The tool packs the panels with a split tree (side by side = same height; stacked = same width), tries thousands of layouts and keeps the one that fills the board with the biggest smallest character or place panel, CURRENT STATE frames and props capped as in B. It prints where every panel sits (top left, middle right...).
+- Before building, list which pictures go on the board and wait for Sammy's go.
+
+**F. Write the prompt around it**
+- First line, word for word: `The first frame is a character and location reference board, not part of the video. Ignore the grid layout after the opening moment.` followed by one sentence that sets the opening.
+- REFERENCES opens with a **board layout line** copied from the tool's output: `Board layout: top row, small, left to right: CURRENT STATE 1, ... Middle left: THE ROOFTOP. ... Bottom right: AOI.`
+- Each reference names its panel and where it sits: `B16: his face, hair and clothes as the B16 panel (bottom left) shows.` then the fixed identity line, then `Right now:` for this clip's state.
+- A CURRENT STATE line describes each state frame in words and says the clip continues from those positions.
+- Shot 1 opens on a strong, simple shot (an insert or a close-up) so the cut from the board is clean, and it starts from the CURRENT STATE positions.
 - The avoid line always starts with `the reference board, panels or labels after the opening moment`.
-- Trim the board flash (the first second or less) in the edit; plan the clip so the story still reads after the trim.
+- Trim the board flash (the first second or less) in the edit.
 
-**Continuing clips (clip 2 and 3):** the same board again (state changes written in `Right now:`), or the last frame of the previous clip's final cut when the moment continues directly; shot 1 then opens on a fresh angle.
+**What the research adds (Dec 19 2026: Kling, Higgsfield, invideo, OpenArt and others)**
+- **One job per panel, said in the prompt.** Sheets give the look only ("take his face, hair and clothes from the B16 panel; ignore its pose and grey background"). CURRENT STATE frames give positions only ("take where everyone stands; the look comes from the sheets"). Props give the object only.
+- **One person per sheet, said in the prompt.** A multi-view sheet can be copied literally, so the same person appears twice. Write: "Each sheet shows several views of ONE person; each person appears only once in the video."
+- **Say the sizes.** Models drift on scale between characters (a child grows to adult height). Write the heights plainly: "NANA is a small twelve-year-old, about chest height to HAMADA."
+- **Faces win.** The face close-up on each sheet is what holds identity; a face that is tiny on the board is close to useless. Keep each main character's panel at least about 12% of the board so the close-up stays sharp.
+- **A new look gets a new picture.** If a costume or body state changes for good (torn coat, new bandage, soaked to dry), add a state panel or a new sheet; an old sheet averages the old look into the new one.
+- **Freeze what works.** Once a board makes a good clip, keep its sheets and labels unchanged for the rest of the episode.
+- **When Omni Reference / Elements arrive (Kling 3.0+, O1):** up to 7 image inputs and named Elements (front plus extra angles); give each character its own Element and drop the board.
 
-**Optional test, start still:** instead of the board, the first frame is a real anime still of shot 1 made from the sheets, so there is nothing to trim. Only as a side-by-side test against the board; the board stays the method unless Sammy picks the still.
+**G. Steps for each new clip**
+1. Move the rendered clip from Downloads into the episode's clips folder.
+2. Pull the CURRENT STATE frames and the last frame from it.
+3. List the board's pictures (only what the next clip shows) and wait for Sammy's go.
+4. Run Kling Board with the labels in priority order; copy its position list into the prompt.
+5. Update the clip's REFERENCES, `Right now:` lines and CURRENT STATE line; fresh-helper read; READY or NOT READY.
+
+**When Omni Reference arrives:** drop the board; attach each sheet as its own reference, keep the same names, identity lines and CURRENT STATE frames.
+
+**Optional test, start still:** instead of the board, the first frame is a real anime still of shot 1 made from the sheets, so there is nothing to trim. Only as a side-by-side test against the board.
 
 ### 11.3 Writing rules
 - **Order:** style first → characters → place and light → shots in time order → sound and dialogue → the short avoid line.
