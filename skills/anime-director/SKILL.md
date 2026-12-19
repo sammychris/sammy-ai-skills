@@ -267,9 +267,9 @@ The first time a character or monster appears on screen in the series (or in a s
 - It writes dialogue, effects and ambience with lip sync, in English and many other languages.
 - It follows a shot order written in the prompt; long prompts are fine.
 - Known weak spots: costume, hair and place drift on fast camera moves and across chained clips; the final beat can pass too fast.
-- When CapCut adds multi-image references to Kling, use the character sheets as references and update this section.
+- **The board is a Preview-only workaround.** When the full Kling version with **Omni Reference** is available, drop the board: attach the character, place and prop sheets directly as references, name each one in the prompt by its reference tag, and keep the identity lines, style block and the rest of this layout. Remove the board line and the board item in the avoid line.
 
-### 11.2 The one picture: Sammy's reference board (the proven method, Quiet Cook EP16 on Kling, Dec 2026)
+### 11.2 The one picture: Sammy's reference board (Kling 4.5 Preview only; proven on Quiet Cook EP16, Dec 2026)
 **Build the board**
 1. One big **16:9** board (the video takes the shape of the first frame; never two boards side by side), at 3K or the largest size the image tool gives, saved as a high-quality JPG **under 10 MB**.
 2. Everything the episode needs on it, no limit: every character (his normal sheet: front, side, back plus a face close-up), every place (multi-view: wide, medium, close-up, from above), and the key props on their own panels (blade, case, file).
