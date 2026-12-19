@@ -269,10 +269,24 @@ The first time a character or monster appears on screen in the series (or in a s
 - Known weak spots: costume, hair and place drift on fast camera moves and across chained clips; the final beat can pass too fast.
 - When CapCut adds multi-image references to Kling, use the character sheets as references and update this section.
 
-### 11.2 The one picture: two options (test both; Sammy picks)
-- **Option A, start still (recommended to test first):** the picture is the real first frame of the clip: an anime still of shot 1, made from the approved sheets and place pictures with the image tools, with the people in that shot in their correct places and looks. Kling animates from it, so nothing flashes. Characters who appear later in the clip are held by their identity lines.
-- **Option B, reference board (the current method):** all characters and the place on one board, with the opening line "The first frame is a reference board, not part of the video. Cut instantly to the scene." Kling flashes the board at the start, so shot 1 is written as `1 (0.0–1.0) The reference board. Hard cut.` and the real shots start at 1.0 s. The first second is trimmed in the edit (plan the clip at 46 s, or accept 44 s of picture).
-- **Continuing clips:** when clip 2 or 3 continues the same moment, its picture can be the final cut of the previous clip's last frame. Shot 1 then cuts away to a fresh angle within the first second, and that second is trimmed.
+### 11.2 The one picture: Sammy's reference board (the proven method, Quiet Cook EP16 on Kling, Dec 2026)
+**Build the board**
+1. One big **16:9** board (the video takes the shape of the first frame; never two boards side by side), at 3K or the largest size the image tool gives, saved as a high-quality JPG **under 10 MB**.
+2. Everything the episode needs on it, no limit: every character (his normal sheet: front, side, back plus a face close-up), every place (multi-view: wide, medium, close-up, from above), and the key props on their own panels (blade, case, file).
+3. Clean grid; each panel labelled in a grey band with the **real name used in the prompt** (B16, AOI, ONI, THE SHRINE), never "Character A".
+4. Never crop a picture; only add grey borders to fit.
+5. Before any image run or board build, list which pictures go on the board and wait for Sammy's go.
+
+**Write the prompt around it**
+- First line, word for word: `The first frame is a character and location reference board, not part of the video. Ignore the grid layout after the opening moment.` followed by one sentence that sets the opening (e.g. `The film opens at night in heavy rain.`).
+- A **REFERENCES** section (11.4): each label as `NAME: his face, hair and clothes as his panel shows.` plus the full identity line, plus `Right now:` for this clip's state (blood, bandage, torn coat). Props and places the same way (`THE SHRINE: the place from the board, at night, flooded.`).
+- Shot 1 opens on a strong, simple shot (an insert or a close-up) so the cut from the board is clean.
+- The avoid line always starts with `the reference board, panels or labels after the opening moment`.
+- Trim the board flash (the first second or less) in the edit; plan the clip so the story still reads after the trim.
+
+**Continuing clips (clip 2 and 3):** the same board again (state changes written in `Right now:`), or the last frame of the previous clip's final cut when the moment continues directly; shot 1 then opens on a fresh angle.
+
+**Optional test, start still:** instead of the board, the first frame is a real anime still of shot 1 made from the sheets, so there is nothing to trim. Only as a side-by-side test against the board; the board stays the method unless Sammy picks the still.
 
 ### 11.3 Writing rules
 - **Order:** style first → characters → place and light → shots in time order → sound and dialogue → the short avoid line.
@@ -288,19 +302,21 @@ The first time a character or monster appears on screen in the series (or in a s
 ### 11.4 Layout (the only Kling layout)
 
 ```text
-[Option B only: The first frame is a reference board, not part of the video. Cut instantly to the scene.]
+The first frame is a character and location reference board, not part of the video. Ignore the grid layout after the opening moment. <one sentence that sets the opening>.
+
 B16 EP01 CLIP 3: TITLE. [N] shots, [T] seconds, 16:9.
 
 STYLE
 Japanese anime, 2D hand-drawn cel animation in a dark seinen TV-anime style: clean bold black linework, flat cel-shaded colour with hard-edged shadows, hand-painted backgrounds with soft atmospheric haze, readable silhouettes, stable anatomy, deep blacks and cold blue-grey night colours, one strong light source with a coloured rim light on hair and shoulders. At the fight peak: saturated black-red flame light, speed lines, smear motion on fast swings, sharp white impact flashes.
 
-CHARACTERS
-B16: <fixed identity line from his sheet>.
-AOI: <fixed identity line>.
-ONI: <fixed identity line from the monster card>.
+REFERENCES (all on the board in the first frame)
+B16: his face, hair and clothes as his panel shows. <fixed identity line from his sheet>. Right now: <this clip's state>.
+AOI: her face, hair and clothes as her panel shows. <fixed identity line>. Right now: <state>.
+ONI: its body as its panel shows. <fixed identity line from the monster card>.
+BLOOD EDGE: <prop line>, as its panel shows.
 
 PLACE AND LIGHT
-<the place in one or two sentences, from the place picture>. <this scene's light: source, direction, rim colour, weather>.
+THE SHRINE: the place from the board. <one or two sentences>. <this scene's light: source, direction, rim colour, weather>.
 
 SHOTS
 1 (0.0-2.5) Extreme close-up, static. B16's bandaged left palm; the edge of his blade presses into it. Rain drips from his fingers.
@@ -311,7 +327,7 @@ SOUND
 Heavy rain on still water, distant thunder. Effects: flesh-burn hiss on the blade, stone cracking, one deep blade ring on the final cut. Dialogue in English only, clear and lip-synced. B16 speaks in a low, quiet, rough adult male voice, calm and flat, American English: "Blood Edge." No music, no subtitles, no on-screen text.
 
 AVOID
-photorealistic, live-action, 3D render, realistic skin pores, western cartoon style, chibi, text or letters, style change between shots, extra limbs, bending blade.
+the reference board, panels or labels after the opening moment, photorealistic, live-action, 3D render, realistic skin pores, western cartoon style, chibi, text or letters, style change between shots, extra limbs, bending blade.
 ```
 
 ### 11.5 Draft, test and reroll
@@ -332,7 +348,7 @@ photorealistic, live-action, 3D render, realistic skin pores, western cartoon st
 4. **character-performance-director:** personality cards (once per character) and one behaviour per shot.
 5. **Shot lists for all three clips** (section 7), timed.
 6. **Continuity check** (continuity-director) in full on every clip: positions and sides, blade hand, bandage and blood state, damage state, weather, light, clip-to-clip seams.
-7. **The pictures** for each clip (Option A stills or Option B board).
+7. **The pictures** for each clip (the reference board, built as 11.2 says; list the pictures and wait for Sammy's go).
 8. **Kling prompts** for all three clips in the layout of 11.4.
 9. **Fresh-helper read:** a fresh helper reads each prompt alone and retells what happens shot by shot; any lost beat, missing setup, unclear speaker or wrong side is fixed. Sammy gets one line: READY or NOT READY.
 10. **Sammy says GENERATE.** Clip 1 renders first; after review, the start of clip 2 is adjusted to blend (continuity-state-director on clip 1's final cut), then clips 2 and 3.
@@ -366,7 +382,7 @@ photorealistic, live-action, 3D render, realistic skin pores, western cartoon st
 - Fight: probe, wall, turn, finisher; the blood cost shown (setup insert, the light, the drain); 2–3 impact frames per episode; one sakuga moment; wide resets; damage climbs; held beat at the end; human stake on screen.
 - Talk: inside budget; short lines on hits, longer lines in breaks with the face on screen; every voice line identical in all three clips; "Dialogue in English only."
 - Camera: one big move per clip at most; each shot one camera behaviour; screen sides stated after cuts; action centred.
-- Prompt: style block and identity lines word for word the same in all three clips; timed shots add up; only what each camera sees; sound line ends with no music, no subtitles, no on-screen text; Option B starts with the board shot and a trim note.
+- Prompt: style block and identity lines word for word the same in all three clips; timed shots add up; only what each camera sees; sound line ends with no music, no subtitles, no on-screen text; the board line opens the prompt and the avoid line starts with the board.
 - Episode runtime after trims stays above 2:00.
 
 ---
