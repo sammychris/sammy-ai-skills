@@ -1,102 +1,382 @@
 ---
-name: "anime-director"
-description: "Anime rulebook for Sammy's anime series (e.g. Agent B16): anime episode structure, visual grammar, fight timing, Kling prompts, and the anime rules every other film skill follows when the project is anime. Use for any anime story, episode, scene or prompt."
+name: anime-director
+description: "The one lead director for Sammy's anime series (e.g. Agent B16) made with Kling: it turns an approved anime story into 45-second clips and 3-clip episodes, and owns the episode shape, openings, monsters, fights, camera, look, dialogue timing, intro cards and the final Kling prompt; use it for any anime episode, scene, fight or Kling prompt."
 ---
 
 # Anime Director
 
-Makes an anime series feel like real Japanese anime, not a cartoon or a live-action film drawn over. It adds what the other skills leave out and leaves their jobs alone:
-- **story-director / episode-director:** the story. This skill shapes it into an anime episode.
-- **style-director:** the look (the named series style). This skill adds how anime *moves and cuts*.
-- **shonen-fight-director:** fight choreography. This skill adds anime fight *timing*.
-- **character-performance-director / character-bible:** who people are. This skill adds how anime *shows* it.
-- **blocking-director + lens:** final shots. This skill hands them anime shot types to use.
+This skill is the lead for anime. It does the jobs that scene, staging, fight, blocking, lens, tempo and prompt skills do for live-action Seedance films, rewritten for anime and for Kling. Two skills work beside it: **dialogue-scene-director** (the words) and **character-performance-director** (the acting). Story is built before it starts (story-director, episode-director, story-world-director, story sense check). Section 13 lists every handoff.
 
-We are storytellers. Every anime device here serves the story moment; a device with no story reason stays out.
+We are storytellers. Every anime device here serves the story moment. Each choice has a story reason, or it stays out.
 
-## 1. Episode structure (the anime shape)
-Real TV anime episodes are built in parts: recap → cold open (avant) → opening → A part → eyecatch (mid break) → B part → ending → C part (after-credits sting) → next-episode preview. For Sammy's short episodes use this compact version:
-1. **Cold open (first 3 s):** the most striking moment or a mystery (a body, a name, a monster's eye). Attack on Titan style: show the catastrophe, then hard cut to the title.
-2. **Title card:** 1 s, series name or episode name.
-3. **A part:** set up the target and the danger. Slow and quiet.
-4. **The turn (eyecatch moment):** a still, striking frame where everything changes.
-5. **B part:** the fight or the chase. Fast.
-6. **C part sting:** a short final shot that opens the next episode (a new enemy, a betrayal, a reveal).
-Rhythm: **jo-ha-kyū**: begin slowly, break, end fast. Each part has one clear job.
+---
 
-**Cold-open hooks that work in anime** (pick the one the story earns): extreme close-up of an eye with light catching in it; a blade sliding out with a metal gleam; a silhouette against a huge moon or red sky; a single impact flash then black; the title card slamming in on a sound hit.
+## 1. The ten laws (read these first; they win any conflict)
 
-**Few words, more fights:** dialogue budget per episode is a handful of short lines. A look, a stillness or a sound says the rest. Japanese lines, English subtitles.
+1. **One human truth per episode.** Under every fight sits one human thing: the monster is someone's mother, the survivor is a child like his dead sister, the order is wrong. Spectacle gets the view; the human truth keeps it.
+2. **Stakes before the first blow.** By the first clash the viewer knows why he fights and what can be lost (a survivor on screen, his blood running out, a partner pinned).
+3. **Each episode stands alone and feeds the season.** A stranger can land on any episode and enjoy a full beginning, middle and end. One thin clue or change carries the season forward.
+4. **The first 3 seconds are already moving and work with the sound off.** Frame 1 is mid-action or a loaded detail. Never the same opening type twice in a row (section 3).
+5. **The monster has one rule, and the fight is built around it.** He wins by understanding the rule and paying for it in blood (section 4).
+6. **Fights are real fights.** Clear moves, weight, a turn, a cost. Short talk lands on the blows or in the breaks between them (sections 5 and 6).
+7. **Stillness makes the speed.** Hold before the burst, strike fast, hold after. Holds always breathe (hair, coat, rain, breath).
+8. **Kling sees one picture and reads everything else.** Each character is described by the same identity line in every clip; the look is stated in the same style block every time (section 11).
+9. **English voices only.** Every spoken line has a named speaker, a fixed voice description, and the speaker's face on screen or a clear off-screen source (earpiece, radio, darkness).
+10. **Build the episode as one, cut it into three clips at the end.** After clip 1 renders, adjust the start of clip 2 to blend with it, without rewriting the story.
 
-## 2. Anime visual grammar (outside fights)
-Anime grew from limited animation: it relies on stillness, held drawings and focused motion, so every moving thing carries weight. Use that on purpose:
-- **Ma (stillness):** a held moment with almost nothing moving (only hair, coat, rain or smoke). Before a fight, after a death, before a decision.
-- **Held frame:** a pose kept still for a beat while only the eyes or mouth move.
-- **Eye close-up:** extreme close-up on the eyes for a decision, a threat or recognition. Static camera, small eye movement, slight blink.
-- **Still camera, then a cut:** long still wide shots, then a hard cut to a close-up for weight (Japanese film habit). Camera moves are rare, so when it moves, it means something.
-- **Pillow shots:** a quiet aside (rain on a lantern, a crow on a wire, a cup going cold) between beats to let a moment sit.
-- **Background-only shots:** establish a place with no people, painted-background feel.
-- **Pan across a still image:** the camera slides across a frozen wide moment (a battlefield, a skyline).
-- **Silhouette and sky:** a character dark against a moon or a red sky at a key moment.
-- **Dramatic freeze frame:** the action stops on one striking image (often with a colour or line change) at the turn.
-- **Slow push-in:** for a realisation, background soft, motion controlled.
-- **Alive in stillness:** a held shot still breathes: a slow breath in the shoulders, one blink, hair or coat moving in the wind. Stillness with these small motions reads as tension; with none it reads as a frozen render.
-- **Show, never state:** write what the body does (jaw tight, eyes narrowing, fingers resting on the grip), not what the character feels.
+---
 
-## 2b. Look by genre (pick one per series, keep it every scene)
-- **Dark seinen (Agent B16's base):** long static shots, cold desaturated colours with lots of black and grey, strong shadows, faces lit from below for danger, rim light around silhouettes, realistic motion, few speed lines. Psycho-Pass, Monster, Vinland Saga.
-- **Shonen action (B16's fights):** saturated hot colours on power and impacts, speed lines, impact frames, aura and energy effects. Jujutsu Kaisen, Demon Slayer.
-- B16 = seinen calm and darkness, breaking into shonen intensity only when the fight peaks. The switch itself is a mood shift.
-- **Light tells the mood:** rim light (gold, cyan or white) to separate a fighter from the dark; underlight for menace; backlight for a silhouette reveal; one strong light source so shadows are solid blocks of colour, not soft gradients.
-- Comedy devices (chibi pop, sweat drop, anger veins, blush circles) belong to comedy anime; B16 leaves them out.
+## 2. The episode shape
 
-## 3. Fight timing (add-on to shonen-fight-director)
-shonen-fight-director owns the moves. This skill adds the anime timing over them:
-- **Anticipation → impact → hold:** wind-up, a clear hit, then a held beat after it. Weight comes from timing, not from more motion.
-- **Impact frames:** one sharp, high-contrast frame (flash, inverted colours, burst lines) on the KEY hits only; on every hit they stop working.
-- **Speed lines and smears:** follow the exact path of the strike (curved punch, curved lines). Fast actions only.
-- **Anime effects menu** (use the one the moment needs): white flash that clears in about 0.3 s; screen shake on heavy blows; a cross-shaped highlight at the contact point; the character's shadow darkening when power rises; sparks on blade contact; dust burst on landing; aura only for real power-ups. Stylised fire and blood, solid shapes and bold colour, not realistic.
-- **Speed changes inside a sequence:** fast exchanges, then a slow or held moment, then fast again.
-- **Wide reset:** after close fast exchanges, cut to a wide to show where everyone is, then back in close.
-- **The quiet before:** every fight opens with ma (section 2) and the mood-shift moves in video-edit-director / capcut-edit.
+**Target:** about 2:15 = three Kling clips of 45 s. CapCut pays more over 2 minutes, so the finished cut (after trims) must stay above 2:00. Freeze frames, intro cards and the title added in the edit give a few extra seconds of buffer. Clip length follows the story: a clip may run 40 s if 40 s is all the story needs, as long as the episode stays above 2:00. Changing the clip count is Sammy's decision.
 
-## 4. Kling prompts for anime
-Kling is trained mostly on real-looking video, so the anime look must be stated in every prompt or it drifts to realism.
-- **Order:** visual style first → subject → action → setting → camera → lighting. One clear action per shot.
-- **Style anchor every shot, same words every time:** name the series style (Sammy's rule, e.g. "in the art style of Jujutsu Kaisen") AND describe the look in plain words (2D cel-shaded anime, bold clean outlines, flat colours, heavy black shadows, hand-painted backgrounds). Kling's own guide favours the plain description, so keep both, description included.
-- **Reference images:** attach the character sheet (and prop/place sheets) every time; say "keep his face, hair and coat exactly as in the reference".
-- **Multi-shot mode** when available: it keeps the art style steady across shots.
-- **Anime shot words that work:** static close-up on the eyes; slow push-in; held still frame; whip to impact; speed lines behind him; impact flash; wide shot, painted background; silhouette against the moon.
-- **Drafts first:** test at low resolution (480p where offered), finish at 1080p.
-- **Reroll one thing at a time** (only the action, or only the camera) so we know what fixed it.
-- **Keep the identity anchors** in every shot of a character: same face, hair outline, main costume colour and silhouette. Changes (damage, blood, torn coat) are named as changes, never left to drift.
-- **One look per scene:** the seinen or shonen palette is chosen per beat on purpose; never blend both by accident.
-- **Negative (short list):** photorealistic, 3D render, live-action, realistic skin texture, style change between shots.
-- Final prompt layout still comes from seedance-director / the Scene Handoff Tool format until a Kling test shows a change is needed; then update both together.
+**The anime parts, compressed into three clips:**
 
-## 6. Anime rules for the other skills
-When the project is anime, film-router loads this skill first and these rules overrule each skill's live-action defaults. Each skill keeps its own craft, depth and emotion; only these points change.
-- **story-director / episode-director:** the episode shape in section 1, the dialogue budget, a cold-open hook in the first 3 s, a C-part sting at the end.
-- **story-world-director:** the world follows the anime genre and its real folklore (researched yokai, oni and demon lore for B16), with places that work as painted backgrounds.
-- **character-bible / character-designer / character-anchor:** anime design language: a silhouette readable in solid black, one signature colour, hair shape as identity; sheets in the named series style.
-- **staging-director:** stage for readable silhouettes: clear left and right sides, open space for wide resets, a strong single light direction.
-- **blocking-director:** the camera is mostly still and each move means something. Prefer a hold then a hard cut to a close-up over tracking shots; pans across a still wide image; eye close-ups for decisions; a wide reset after close exchanges; pillow shots between beats; Dutch angle only for unease.
-- **lens:** 2D light: one strong source, solid-block shadows, rim light; depth from painted background layers (parallax), not realistic lens blur; flat cel-shaded skin; palette from section 2b.
-- **character-performance-director:** anime acting: restraint; the eyes and brows carry the feeling; held poses with breath, blink and wind; small precise gestures; big expressions saved for the peak. Cool characters like B16 stay almost still. Dial: GROUNDED for seinen beats, BOLD only at the fight peak.
-- **shonen-fight-director and the other fight skills:** section 3 timing; every fight opens with stillness.
-- **tempo-director:** holds are story time and get priced (0.5–1.5 s); strike bursts 0.2–0.4 s.
-- **vfx-director / atmosphere-director:** stylised anime effects (solid flame shapes, graphic smoke, sparks, ink-like blood), not realistic simulation.
-- **sound-director / score-director:** silence before hits, a sharp sting on reveals and on the turn, low ambience; Japanese voices; the music enters on the turn, not under everything.
-- **video-edit-director / capcut-edit:** Mood Shifts with anime moves: freeze frame, white flash, hard cuts; transitions are cuts and flashes, not dissolves or swipes.
-- **seedance-director / compile / prompts:** every prompt carries the anime style anchor and identity anchors from section 4, written for Kling.
+| Clip | Anime part | Job | Typical beats (seconds inside the clip) |
+|---|---|---|---|
+| **1 (0:00–0:45)** | Cold open + title + A part | Hook, the monster or the threat, the job | 0–3 hook already moving · 3–14 the cold open event (from the openings bank) · ~14–16 title hold shot (title text added in edit) · 16–36 B16's side: the order, his habit, partner line, intro card on first appearance · 36–45 arrival or first sight of danger, ending on an image that pulls into clip 2 |
+| **2 (0:45–1:30)** | The turn + B part, part 1 | The monster revealed, the first clash, he is losing | 0–3 a fresh shot (never a continuation of clip 1's last frame) · 3–10 ma: the lair, silence, one tell · 10–15 the turn: the monster's full reveal + its intro card · 15–38 first clash: probe, then the wall (the monster's rule beats him); human stake on screen · 38–45 the low point: he is thrown, cut or pinned; end on a strong held image |
+| **3 (1:30–2:15)** | B part, part 2 + C part | The cost, the reversal, the climax, the sting | 0–6 the cost begins: setup insert of the palm and blade, the cut, Blood Edge lights · 6–20 the reversal: he uses the monster's rule against it · 20–30 the sakuga climax: one technique line on the hit · 30–36 held beat: rain, smoke, dripping, breath · 36–45 aftermath and the C-part sting (the season clue or a new threat) |
 
-## 5. Checklist before handing on
-- Episode has: cold open hook, title card, A part, a still turn, B part fight, C part sting.
-- Every scene names its anime device(s) and the story reason for each.
-- Dialogue is a handful of short lines; the rest is shown.
-- Fights: anticipation, key-hit impact frames only, hold after hits, a wide reset.
-- Every Kling prompt carries the same style anchor and the reference sheets.
-- Held shots have small living motion (breath, blink, wind).
-- Every skill that ran followed its section 6 anime rule.
+**Rhythm:** jo-ha-kyū across the episode (slow, break, fast) and inside each fight. The A part is short and tense, never slow for its own sake: it carries the threat, B16's character and the job, with at least one strong image every few seconds.
 
-Sources studied (Dec 2026): GitHub anime skills (AKCodez seedance-anime-action, hellowind777 helloanime, others), Kling's anime prompt guide, anime structure and limited-animation references. Their comedy devices, numeric saturation values and Seedance-specific settings were left out on purpose.
+**Narration:** the generated clips carry no narrator. The episode reads clearly from pictures, dialogue and the earpiece. If the edit later needs a few narrator lines (for example a recap-style post), narrator-director writes them, never over dialogue.
+
+**Fight types rotate across the season:** duel with one strong monster · one against many · chase · fight in the dark · fight against what you can't see · silent fight (no dialogue) · bait fight · rescue under a time limit. Two episodes in a row never use the same fight type and the same opening.
+
+---
+
+## 3. Openings bank (rotate; never the same type twice in a row)
+
+| # | Opening | How it plays |
+|---|---|---|
+| O1 | **The monster's cold open** | Ordinary people on a normal night; the monster takes one before the title. B16 is not on screen yet. |
+| O2 | **Aftermath** | B16 walks into a place where it is already over: claw marks, a survivor hiding. He reads the scene. |
+| O3 | **The failed team** | A confident squad goes in first; we hear them die on the radio. Then B16 is sent alone. |
+| O4 | **Into the lair** | He is sent into the monster's home: a nest, a sleeping giant, a house where something lives in the walls. Silence, then it wakes. |
+| O5 | **They come for him** | B16 asleep in his flat; attackers come through the window; he fights half-awake. |
+| O6 | **The calm villain** | A smiling, polite voice gives an order; the horror is how calm it is. |
+| O7 | **The bait** | B16 pretends to be a victim to draw the monster out; the viewer thinks he is in danger. |
+| O8 | **The child's view** | The monster seen from a child's hiding place; B16 is the stranger who shows up. |
+| O9 | **The wrong target** | The "monster" he is sent to kill turns out to be a person, or a monster protecting something. |
+| O10 | **Mid-fight start** | Open inside a fight he is losing, then a card: "12 hours earlier." |
+| O11 | **The object** | Open on one loaded object (a spinning wine glass, a torch rolling in snow, a child's drawing), then the threat. |
+| O12 | **The warning** | A survivor tells someone the monster's rule, shaking; the person laughs; the rule comes true. |
+
+Every opening follows the first-3-seconds law: frame 1 is moving or holds a threat in extreme close-up; the threat and the place are both seen by 3 s; it reads with the sound off; frame 1 works as a thumbnail (clear subject, strong contrast).
+
+Openings are structures borrowed from proven films. Captions and posts describe our version only and never name the film an idea came from.
+
+---
+
+## 4. Monsters
+
+**Research every monster before writing the episode.** Write a monster card with these lines:
+- **Source:** real folklore (name, country, what the legend says) or a film idea borrowed as an idea only, then redesigned into our own creature.
+- **The rule:** the one thing it does that the whole fight turns on (asks a question and any answer is wrong; hunts only by sound; only walks toward you; copies a trusted face; freezes what it touches).
+- **The sign:** what the viewer notices before it attacks (teeth rattling, water going still, a hum, a smell, frost).
+- **The weakness or the price:** how it can be beaten, and what that costs B16.
+- **The look:** silhouette readable in solid black; one sickly signature colour (green or purple family); scale against a person; one design detail the camera can return to.
+- **The voice:** silent, inhuman sound, or a talking villain (a talking monster every few episodes, with a calm, amused personality).
+- **The human truth:** what it shows about people (who brought it here, who it was, who it protects).
+
+**Using the rule in the episode:** clip 1 or early clip 2 shows the rule working on someone else (the setup), clip 2 shows it beating B16 (the wall), clip 3 shows him turning it against the monster (the payoff). This is the show-the-bomb law applied to the whole episode.
+
+Folklore monsters are free to use. Film monsters are borrowed as ideas and redesigned. Designs follow the culture they come from, built on research.
+
+---
+
+## 5. Fights
+
+### 5.1 The fight across an episode
+Use a compressed shonen escalation ladder, one phase owner at a time:
+- **Probe** (clip 2): baseline speed and strength; each side lands one thing.
+- **The wall** (clip 2): the monster's rule or strength beats his best move. He ends clip 2 at the bottom.
+- **The turn** (clip 3): the cost is paid (blood), and an emotional trigger is shown (the survivor's face, the child's cry, his sister's memory in a 1-second flash). The argument flips.
+- **Finisher** (clip 3): one clean, readable, final exchange.
+- Neither side owns two phases in a row. The loser lands at least one real threat in the last two phases.
+
+### 5.2 The 45-second fight clip (beat structure)
+Use this inside any clip that is mostly fight. Clip 1 is a story clip, so the structure mainly drives clips 2 and 3; a mid-fight opening (O10) uses it in clip 1.
+
+| Time | Beat | What happens |
+|---|---|---|
+| 0–5 s | Stillness | Almost no movement, one tell (eye narrowing, hand tightening, water dripping) |
+| 5–12 s | First exchange | One clean attack and its reaction; a line may land here |
+| 12–20 s | Escalation | The place breaks; someone is pushed back |
+| 20–30 s | Reversal or cost | The underdog lands something, or someone pays a price |
+| 30–38 s | Climax hit | Smear motion, impact flash, the line on the hit |
+| 38–45 s | Aftermath | A held quiet moment or the final line |
+
+Clips 2 and 3 never both open on the same stillness beat: clip 3 opens on the cost (the palm cut) or mid-motion.
+
+### 5.3 Motion words (sakuga vocabulary for the prompt)
+Write motion in these words, plainly, on the shots that need them:
+- **Anticipation:** "crouches low, weight sinking into the back foot, blade drawn back" (long).
+- **Strike:** "explodes forward in one fast smear of motion" (very short).
+- **Recovery / recoil:** "skids to a stop, coat snapping behind him, then stillness" (long).
+- **Smear motion:** "fast smear motion on the swing" for strikes faster than the eye.
+- **Impact flash:** "a single sharp white impact flash on the hit" for key hits only.
+- **Weight shift:** "his weight shifts onto the front foot" so blows have mass.
+- **Speed lines / focus lines:** "speed lines behind him" on lunges; radial focus lines on a charge toward camera.
+- **Glint and sparks:** "a black-red glint runs along the blade, gold sparks on contact."
+- **Held pose:** "freezes in a strong pose for a beat, only his coat and the smoke moving."
+- **Camera jolt:** "the frame jolts once with the impact" (mild in generation; heavy shake is added in the edit).
+
+Frame counts ("3-frame smear", "2-frame flash") are animator notes, not prompt words; the video model cannot count frames. Exact flashes and freezes are added in the edit.
+
+### 5.4 Fight rules that make it read
+- **Impact frames on the 2–3 biggest hits of the episode.** Everywhere else the hit sells itself through reaction and recoil.
+- **One sakuga moment per episode**, saved for the climax in clip 3: the most fluid motion, the one big camera move, the strongest colour.
+- **Wide reset after each exchange:** a wide or medium-wide so the viewer re-reads who is where.
+- **Damage only climbs:** cracked tile → broken pillar → collapsed shrine. Clip 3 does more visible damage than clip 2.
+- **Technique conservation:** the finisher is a technique shown earlier in a weaker form, now upgraded, or two shown techniques combined.
+- **Called technique:** one per fight, shouted on release, short English name ("Blood Edge."). Signature visual on first use (black-red flame on the blade), same visual every return.
+- **Held beat after the final blow:** 2–3 s of stillness (rain, dripping blood, smoke). The fight ends on stillness.
+- **Human stake on screen** at least once in clip 2 and once in clip 3 (the survivor behind the pillar, Aoi pinned).
+- **Transformation or power-up** only at the turn, with all four: an emotional trigger, a shown cost, the world reacting first (water lifts, ground cracks), and proof within two beats (the move that broke him now fails).
+
+### 5.5 Blood Edge and the cost (B16's signature)
+Every fight shows the price in pictures:
+- **Setup insert** before the power: the bandaged left palm, the blade edge pressed to it (show-the-bomb).
+- **The cut and the light:** blood wiped along the blade or loaded into rounds; black-red flame takes the steel.
+- **The drain:** at least one of: a shaking hand insert, his breath fogging hard, a brief dim-and-blur POV, a stagger he hides.
+- **The price grows across the season** (episode 3 hands shake; episode 9 he collapses).
+
+Blood is stylised anime blood: dark red, ink-like solid shapes, splashes as graphic forms. Monster wounds burn and smoke. Kept at TV-anime level so CapCut generation and X, YouTube and TikTok accept it.
+
+### 5.6 Colour coding
+Each fighter owns a colour, used in light, effects and sparks so the viewer always knows who is acting: **B16 = black-red**; **Aoi = electric blue**; **monsters = sickly green or purple**; neutral sparks = gold. A new character gets a colour before their first fight.
+
+### 5.7 Blades and guns (AI failure guards, written positively)
+- One blade, always in the same hand, grip held the same way; it changes hands only in a shown shot.
+- The blade stays straight, rigid and the same length in every shot.
+- Contact is shown at the contact point: the blade meets claw, bone or steel and stops or bites.
+- The gun stays in his right hand when drawn; blood rounds are loaded in a shown insert.
+- Fast swings happen in medium or wide shots with clear space; close shots show the result (the face, the wound, the hand).
+
+---
+
+## 6. Talk: English voices and dialogue
+
+**Who writes the words:** dialogue-scene-director writes the lines (subtext, power, the one true line). This section sets the anime limits and the timing.
+
+**Budget:** speech is about 2.5 English words per second.
+- Story clip (clip 1): up to about 30–40 spoken words.
+- Fight clip (clips 2 and 3): up to about 15 spoken words.
+- B16: one to four words per line, few lines. Aoi and the Director carry the talking. The earpiece voice is a tool: orders, taunts, lies.
+
+**Talk in a fight:**
+- **Short lines (1–4 words) land ON a hit or one beat after it** ("You're done." as the blade lands).
+- **Longer lines (5–8 words) go in the breaks between exchanges**, with both fighters still and the speaker's face in a close or medium shot, so lip sync reads.
+- Each fight has at most: one taunt or question across the blades, one called technique, one final line after the last blow.
+- Talk fades as the fight gets harder; silence near the climax shows the strain.
+
+**Voices (keep them the same in every clip):**
+- Each speaking character gets one fixed voice line, written identically in every clip. Example: "B16 speaks in a low, quiet, rough adult male voice, calm and flat, American English." "Aoi speaks in a quick, dry, teasing young woman's voice, American English." "The Director speaks in a smooth, polite, older man's voice, never raised."
+- Tone of a grounded English anime dub: adult, restrained, natural. Monsters: inhuman sounds or a voice with one strong texture.
+- Names stay Japanese (the story is set in Japan). Signs on screen: none, or a single short real Japanese word where a shop sign needs it.
+- If Kling changes a voice between clips, the fix is in the edit: replace that character's lines with one fixed voice from Sammy's voice tools across all three clips.
+
+**Lip sync rules:** the speaker's face is visible and turned toward camera while speaking, or the voice clearly comes from off screen (earpiece, radio, a dark doorway). A small pause before each line makes it easier to hear.
+
+---
+
+## 7. Camera and cutting (this skill owns the camera)
+
+### 7.1 How anime cuts
+- **Held frames that breathe, then a hard cut.** Most drama shots are static or a slow push; the energy comes from the cut. Every held shot has small living motion (breath, a blink, hair, coat, rain).
+- **Cut on impact.** In fights, cut on the hit, from anticipation to result.
+- **One big camera move per clip**, saved for the reveal or the sakuga peak (a low orbit, a fast tracking run beside the fighters). Fast long moves invite drift in Kling (costume, hair and place changes), so the rest of the clip uses static shots, slow pushes, short pans and cuts.
+- **Slow push-in** for a realisation or a threat growing. **Eye extreme close-up** for a decision or recognition.
+- **Scale shot:** at least one low shot with the small fighter and the huge monster sharing the frame.
+- **Silhouette shot:** a figure dark against the moon, a fire or a white flash at a key moment.
+- **Pillow shot (aspect-to-aspect cut):** a quiet detail between beats (rain on a lantern, a crow on a wire, a cup going cold). Japanese comics and anime use these to let a moment sit.
+- **Wide reset** after each fight exchange (section 5.4).
+- **Phone-first:** faces, hands and key objects big; one quick wide when the place changes, then close shots.
+- **Centre framing:** keep the main action in the centre third, so the 9:16 copy keeps it.
+
+### 7.2 Manga panel language (cuts and frames to use)
+- **Smash cut:** loud to silent, or calm to violent, on one frame.
+- **Match cut:** shape to shape (the remembered small hand → his fist clenching now).
+- **Diagonal (tilted) frame** at a crisis or when the world turns wrong.
+- **Panel hold:** the action stops on one strong pose while only effects move.
+- **Split screen, freeze frame, impact flash, title and name text:** planned as EDIT notes, added in Clip Desk or CapCut, never written into the generation prompt.
+
+### 7.3 Show-the-bomb law (runs first, before any shot is written)
+List every event in the episode (the palm cut, a shot fired, a door opening, the monster's attack). Each event gets four shots in order: **setup** (an insert of the object or body part in its risky state, held 1–2 s) → **trigger** → **the act** (the target is in frame, or a tight insert shows neither the target nor its empty place) → **the effect** (the result or the faces that tell it). Print this as an EVENT CHAIN list in the plan. A missing setup is a stop: add the shot.
+
+### 7.4 Putting the camera in a real place
+For each shot, answer in plain words: what must the viewer understand here (one thing per shot)? Where must the camera stand to see it? Is that spot free (nobody standing there)? What is between the camera and the subject? Which way does each face point from there? Choose the simplest view that shows the point: straight on, straight from behind, or one person in profile.
+
+### 7.5 Screen direction
+B16 holds one side of the frame in each fight (for example screen-left facing right) and the monster the other. Sides swap only on a shot that shows him moving round, usually at the reversal. After every cut, say who is on which side.
+
+### 7.6 Each shot line says
+Shot size, angle, and one camera behaviour (static, slow push-in, pan, tilt, tracking, orbit), with a stop point for a moving camera ("follows him across the water and stops as he plants his feet"). Then who is in frame and on which side, the one main action, and any line.
+
+**Shot lengths (starting defaults; update after tests):** fight shots 1.5–3 s; talk shots 3–5 s; holds 1–2 s; held beat after the final blow 2–3 s; intro card hold 1.5–2 s. A 45 s clip usually holds 10–16 shots.
+
+---
+
+## 8. Look and light
+
+**Series look:** dark seinen (calm, cold, mostly black and grey, strong shadows, realistic motion) that breaks into shonen intensity at the fight peak (saturated hot colours, speed lines, impact flashes, aura). The switch itself is a mood shift, chosen per beat on purpose.
+
+**Light rules:**
+- One strong light source per scene with hard-edged cel shadows (solid blocks of shadow colour).
+- A coloured rim light on hair and shoulders separates every figure from the dark.
+- Under-light for menace; backlight for a silhouette reveal.
+- Practical light sources in the world (lanterns, vending machines, neon, fire, moonlight) light the shot.
+- Atmospheric haze: distant backgrounds go soft and hazy.
+- Painted backgrounds with depth in layers; flat cel-shaded skin.
+- Weather follows the season plan in the story bible (rain in episodes 1–4 for B16, and so on).
+
+**Effects:** stylised anime effects: solid flame shapes, graphic smoke, sparks, ink-like blood, water splashes as clean shapes.
+
+**Sheets and place pictures:** characters and places are made in the same anime style as the clips (lens skill, ANIMATION LOOK, for sheets and place images). Character sheets: front, side, back and a face close-up on one master sheet, plain grey background, hands empty; silhouette readable in solid black, one signature colour, hair shape as identity.
+
+---
+
+## 9. Acting (with character-performance-director)
+
+character-performance-director gives each character a personality card and one visible behaviour per shot. Anime acting on this series:
+- **Dial:** GROUNDED for the seinen beats, BOLD only at the fight peak.
+- **Restraint:** the eyes and brows carry the feeling; held poses with breath, blink and wind; small, exact gestures.
+- **B16 stays almost still.** His tells: eats standing up, never says names, freezes for a beat when a child cries, feeds the crow.
+- **Show the body, not the feeling:** jaw tight, eyes narrowing, fingers resting on the grip.
+- Big expressions are saved for the peak (the scream on the called technique, the monster's real face).
+- Its camera notes come to this skill (anime-director owns the camera).
+
+---
+
+## 10. Character intro cards
+
+The first time a character or monster appears on screen in the series (or in a standalone episode where the viewer may be new):
+- **In the generation:** the character holds a strong, readable pose for 1.5–2 s (a held shot, only coat, hair or smoke moving), with space on one side of the frame for text.
+- **In the edit:** a freeze frame and the name card slam in, in Clip Desk or CapCut, with a hit sound. Format: `B16 — SECTION ZERO — BLOOD EDGE` · `AOI — B15 — THUNDER FLOWER` · monsters: `JORŌGUMO — 31 KILLS`.
+- One card per new character per episode, at most three per episode. Lead characters get a card again only when an episode is likely to reach new viewers (for example a season opener or the first episode posted on a new platform).
+
+---
+
+## 11. The Kling prompt
+
+### 11.1 What the model does (Kling 4.5 Preview on CapCut, Dec 2026)
+- One pass of 3–45 s; 480p draft, then 1080p final.
+- It takes text plus **one picture used as the first frame** (some routes also take a last frame). It does not take character sheets as references.
+- It writes dialogue, effects and ambience with lip sync, in English and many other languages.
+- It follows a shot order written in the prompt; long prompts are fine.
+- Known weak spots: costume, hair and place drift on fast camera moves and across chained clips; the final beat can pass too fast.
+- When CapCut adds multi-image references to Kling, use the character sheets as references and update this section.
+
+### 11.2 The one picture: two options (test both; Sammy picks)
+- **Option A, start still (recommended to test first):** the picture is the real first frame of the clip: an anime still of shot 1, made from the approved sheets and place pictures with the image tools, with the people in that shot in their correct places and looks. Kling animates from it, so nothing flashes. Characters who appear later in the clip are held by their identity lines.
+- **Option B, reference board (the current method):** all characters and the place on one board, with the opening line "The first frame is a reference board, not part of the video. Cut instantly to the scene." Kling flashes the board at the start, so shot 1 is written as `1 (0.0–1.0) The reference board. Hard cut.` and the real shots start at 1.0 s. The first second is trimmed in the edit (plan the clip at 46 s, or accept 44 s of picture).
+- **Continuing clips:** when clip 2 or 3 continues the same moment, its picture can be the final cut of the previous clip's last frame. Shot 1 then cuts away to a fresh angle within the first second, and that second is trimmed.
+
+### 11.3 Writing rules
+- **Order:** style first → characters → place and light → shots in time order → sound and dialogue → the short avoid line.
+- **Style block:** the same words in every clip of the series (11.4). "Japanese anime" goes first. If a render looks too realistic, add more visible 2D traits (bold linework, flat cel colour, hard shadows, painted backgrounds) instead of more "not realistic". Sammy's earlier rule of naming a series style (for B16, "in the style of modern MAPPA TV anime, like Jujutsu Kaisen") is kept as a test: run one draft with it and one without; keep it only if it looks better. The plain description stays in both.
+- **Identity lines:** each character's look in one fixed line (face, hair, build, main clothing colour, signature item), copied word for word into every clip, taken from the approved sheet. A change of state (blood on the face, torn coat, bandage soaked) is written in the shot where it first shows and then kept.
+- **Same name every time:** a character is called by the same label in every shot (B16, never "he" or "the agent" after the label).
+- **One main action per shot**, written as visible movement in plain words.
+- **Name only what this camera sees** in each shot, and everyone who stands in the frame.
+- **Timed shot list:** each shot has a time range; the ranges add up to the clip length.
+- **Sound:** describe the ambience, the 2–3 key effects tied to actions, and each line as `[NAME, voice line]: "Line."`, action first, then the line. Use "Immediately," when the speaker switches. State "Dialogue in English only." End with "No music, no subtitles, no on-screen text." Music is made separately (score-director) and added in the edit.
+- **Aspect:** set 16:9 in CapCut (the master). The 9:16 copy is made from it in the edit; centre framing keeps the action in it.
+
+### 11.4 Layout (the only Kling layout)
+
+```text
+[Option B only: The first frame is a reference board, not part of the video. Cut instantly to the scene.]
+B16 EP01 CLIP 3: TITLE. [N] shots, [T] seconds, 16:9.
+
+STYLE
+Japanese anime, 2D hand-drawn cel animation in a dark seinen TV-anime style: clean bold black linework, flat cel-shaded colour with hard-edged shadows, hand-painted backgrounds with soft atmospheric haze, readable silhouettes, stable anatomy, deep blacks and cold blue-grey night colours, one strong light source with a coloured rim light on hair and shoulders. At the fight peak: saturated black-red flame light, speed lines, smear motion on fast swings, sharp white impact flashes.
+
+CHARACTERS
+B16: <fixed identity line from his sheet>.
+AOI: <fixed identity line>.
+ONI: <fixed identity line from the monster card>.
+
+PLACE AND LIGHT
+<the place in one or two sentences, from the place picture>. <this scene's light: source, direction, rim colour, weather>.
+
+SHOTS
+1 (0.0-2.5) Extreme close-up, static. B16's bandaged left palm; the edge of his blade presses into it. Rain drips from his fingers.
+2 (2.5-4.0) Medium shot, low angle, slow push-in. B16 at frame-left drags his bleeding palm along the blade; black-red flame runs down the steel.
+3 (4.0-6.0) ...
+
+SOUND
+Heavy rain on still water, distant thunder. Effects: flesh-burn hiss on the blade, stone cracking, one deep blade ring on the final cut. Dialogue in English only, clear and lip-synced. B16 speaks in a low, quiet, rough adult male voice, calm and flat, American English: "Blood Edge." No music, no subtitles, no on-screen text.
+
+AVOID
+photorealistic, live-action, 3D render, realistic skin pores, western cartoon style, chibi, text or letters, style change between shots, extra limbs, bending blade.
+```
+
+### 11.5 Draft, test and reroll
+- Draft every clip at 480p. Check: shot order, who is where, blade hand, the lines and lip sync, the voices, the flash trim.
+- Reroll by changing one thing at a time (only the action, or only the camera) so the fix is known.
+- When a final beat passes too fast, give it its own shot and say what stays in frame during the hold.
+- When a look drifts, repeat the identity line in the shot where drift starts.
+- Final at 1080p (render the chosen draft at 1080p if CapCut offers it; otherwise upscale the 480p).
+- The first test of any new series or new method is one clip, before a full episode.
+
+---
+
+## 12. Build order for one episode
+
+1. **Story is approved** (story-director, episode-director, story-world-director; story sense check by a fresh helper). The episode has its opening type, fight type, human truth, monster card and season clue.
+2. **Episode plan (one compact page):** the three clips and their beats (section 2), the event chains (7.3), the fight phases (5.1), the cost beats (5.5), the intro cards (10), and the stage: the place picture, who stands where, screen sides, light.
+3. **dialogue-scene-director:** the lines for the whole episode, inside the budgets of section 6.
+4. **character-performance-director:** personality cards (once per character) and one behaviour per shot.
+5. **Shot lists for all three clips** (section 7), timed.
+6. **Continuity check** (continuity-director) in full on every clip: positions and sides, blade hand, bandage and blood state, damage state, weather, light, clip-to-clip seams.
+7. **The pictures** for each clip (Option A stills or Option B board).
+8. **Kling prompts** for all three clips in the layout of 11.4.
+9. **Fresh-helper read:** a fresh helper reads each prompt alone and retells what happens shot by shot; any lost beat, missing setup, unclear speaker or wrong side is fixed. Sammy gets one line: READY or NOT READY.
+10. **Sammy says GENERATE.** Clip 1 renders first; after review, the start of clip 2 is adjusted to blend (continuity-state-director on clip 1's final cut), then clips 2 and 3.
+11. **Edit** (video-edit-director, Clip Desk): trims (board flash), title, intro cards, impact flashes, freezes, music (score-director, Mureka), green-highlight subtitles, 1080p final, 9:16 copy.
+
+---
+
+## 13. Handoffs: who runs for anime
+
+**Runs before this skill (story):** story-director, episode-director (with section 2 as the episode shape), story-world-director, character-bible, story-sense-check-director (fresh helper).
+
+**Runs with this skill:**
+- **dialogue-scene-director:** the words, inside section 6.
+- **character-performance-director:** the acting, inside section 9; its camera notes come here.
+- **continuity-director:** in full on every clip (step 6). **continuity-state-director:** when a clip continues from a rendered clip.
+- **lens:** only for character sheets and place pictures (ANIMATION LOOK).
+- **casting-director, character-designer, character-anchor, environment-designer:** new faces, designs and places, in the series' anime style.
+
+**Runs after:** score-director (music), video-edit-director and Clip Desk (edit), narrator-director (only if narration is wanted), x-post-writer and x-virality-director (captions; never naming a borrowed film).
+
+**Covered inside this skill (not run for anime):** scene-director, style-director, staging-director, shonen-fight-director, weapon-fight-director, assault-director, blocking-director, kinetic-camera-director, tempo-director, vfx-director, seedance-director, compile.py. They stay for live-action and Seedance films. For an unusual fight this skill can read one of the fight skills for choreography ideas only; its rules here still decide.
+
+---
+
+## 14. Checks before READY
+
+- Episode: human truth, stakes before the first blow, standalone story plus one season clue, opening type differs from the last episode, fight type differs from the last episode.
+- Clip 1 frame 1 is moving or loaded; threat and place seen by 3 s; reads with sound off.
+- The monster card is done; its rule is set up, beats him, then is turned against it.
+- Every event has setup → trigger → act → effect.
+- Fight: probe, wall, turn, finisher; the blood cost shown (setup insert, the light, the drain); 2–3 impact frames per episode; one sakuga moment; wide resets; damage climbs; held beat at the end; human stake on screen.
+- Talk: inside budget; short lines on hits, longer lines in breaks with the face on screen; every voice line identical in all three clips; "Dialogue in English only."
+- Camera: one big move per clip at most; each shot one camera behaviour; screen sides stated after cuts; action centred.
+- Prompt: style block and identity lines word for word the same in all three clips; timed shots add up; only what each camera sees; sound line ends with no music, no subtitles, no on-screen text; Option B starts with the board shot and a trim note.
+- Episode runtime after trims stays above 2:00.
+
+---
+
+## 15. Avoid (short list)
+
+- Comedy anime devices on dark episodes (chibi pop, sweat drops, anger veins, blush circles).
+- Hyper-elastic squash and stretch, line boil, violent constant camera shake, and long fast camera flights outside the one sakuga moment.
+- Speeches mid-fight; lines in the middle of fast motion; any line from a face the viewer can't see without a clear off-screen source.
+- Impact flashes on every hit; sakuga everywhere.
+- Openings on people standing or an empty place view.
+- Frame counts inside prompts; naming the borrowed film in captions or posts.
+- Realistic gore close-ups.

@@ -20,7 +20,7 @@ LENS is a layer on top of Sammy's existing skills. It never replaces them.
 - The scene's key light and focus intent come from staging-director when it has run; the final shot choices come from blocking-director. LENS follows them and adds the lens and light wording.
 - When something is already decided upstream, LENS uses that decision and only adds what is missing.
 
-LENS runs in three places only: character sheets, location images, and Seedance video prompts. It never makes lighting images (Sammy, Dec 6 2026). It does not run during story, world or editing work.
+LENS runs in three places only: character sheets, location images, and Seedance video prompts. For anime projects (Kling) it runs only on character sheets and location images, in the ANIMATION LOOK; anime-director writes the light for the video prompts. It never makes lighting images (Sammy, Dec 6 2026). It does not run during story, world or editing work.
 
 ## Step 1: choose the look
 

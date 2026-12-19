@@ -1,6 +1,6 @@
 ---
 name: "film-router"
-description: "Runs Samuel's film-production skills progressively for START FILM, START EPISODE, START SCENE, and CONTINUE. Uses one append-only PROJECT_HISTORY.md record as committed production canon, pulls it only when needed, and commits only fully approved scenes. Routes Story Director → Episode Director → Story Sense Check for episodic work, then Scene → Style → Staging → required specialist(s) → Blocking → performance/conditional layers → Continuity → minimal references → Seedance. Anime projects load anime-director first as the rulebook. Storyboards are optional review tools, not automatic gates. GENERATE remains the only render authorization."
+description: "Runs Samuel's film-production skills progressively for START FILM, START EPISODE, START SCENE, and CONTINUE. Uses one append-only PROJECT_HISTORY.md record as committed production canon, pulls it only when needed, and commits only fully approved scenes. Routes Story Director → Episode Director → Story Sense Check for episodic work, then Scene → Style → Staging → required specialist(s) → Blocking → performance/conditional layers → Continuity → minimal references → Seedance. Anime projects (Kling) run their own short route led by anime-director. Storyboards are optional review tools, not automatic gates. GENERATE remains the only render authorization."
 ---
 
 # Film Router
@@ -58,7 +58,15 @@ Sequential instructions execute sequentially: "APPROVE. Now compile." does both.
 
 ## The chain
 
-**Anime projects (Sammy, Dec 15 2026):** when the project is anime (the Style Lock names an anime or manga style, or Sammy says so), load **anime-director** before any other skill at START FILM, START EPISODE and START SCENE. Its section 6 rules overrule the live-action defaults of every skill that runs after it (story shape, camera, lens, acting, timing, effects, sound, editing, prompts). It adds `anime-director` to scene.json `"skills_run"`.
+**Anime projects (Sammy, Dec 19 2026):** when the project is anime (the series bible names an anime look, or Sammy says so), use the ANIME ROUTE below instead of the START SCENE chain. anime-director leads and owns the episode shape, openings, monsters, fights, camera, look, dialogue timing, intro cards and the Kling prompt.
+
+**ANIME ROUTE**
+- START FILM: story-director → story-world-director → character-bible → story sense check (fresh Opus helper), with anime-director's episode shape and laws (its sections 1–4) as the brief.
+- START EPISODE: agree the clip budget with Sammy (default: 3 Kling clips of 45 s, finished cut above 2:00) → episode-director builds the episode in anime-director's 3-clip shape → story sense check (fresh helper) → Sammy approves.
+- BUILD THE EPISODE (replaces START SCENE for anime; the episode is built as one and cut into clips at the end): anime-director (episode plan, event chains, fight, stage, camera) → dialogue-scene-director (the words) → character-performance-director (the acting) → anime-director (timed shot lists) → continuity-director (in full on every clip) → pictures for each clip → anime-director writes the Kling prompts → fresh-helper read → one line to Sammy: READY / NOT READY → wait for GENERATE.
+- After clip 1 renders: continuity-state-director on its final cut, adjust the start of clip 2 to blend, then clips 2 and 3.
+- Not run for anime (anime-director covers them): scene-director, style-director, staging-director, shonen-fight-director, weapon-fight-director, assault-director, blocking-director, kinetic-camera-director, tempo-director, vfx-director, seedance-director, compile.py. lens runs only for character sheets and place pictures.
+- Skill stamps: write the skills that ran in the episode file's `"skills_run"` and the list above in `"skills_skipped"` with the reason `anime route (anime-director)`. compile.py is for Seedance; until it has a Kling mode, anime-director writes the Kling prompt files itself.
 
 ### START FILM / new project
 
@@ -72,7 +80,7 @@ Sequential instructions execute sequentially: "APPROVE. Now compile." does both.
 ### START EPISODE / new episode
 
 1. Pull the project's accepted story/canon once when needed.
-2. **Clip budget first.** Before breaking the episode, agree the runtime and clip count with the user (for example a 3-minute episode = 6 clips of 30 s; the user's episodes run 1–3 minutes). Pass it to episode-director as the target runtime. Story that does not fit is cut at story level, not squeezed into denser clips.
+2. **Clip budget first.** Before breaking the episode, agree the runtime and clip count with the user (for example a 3-minute Seedance episode = 6 clips of 30 s; an anime Kling episode = 3 clips of 45 s; the user's episodes run 1–3 minutes). Pass it to episode-director as the target runtime. Story that does not fit is cut at story level, not squeezed into denser clips.
 3. **episode-director** — build the complete episode to that runtime. It plans dramatic scenes; the clip budget decides how many generations they get.
 4. **story-sense-check-director, run by a FRESH OPUS helper (Sammy, Dec 10 2026)** — the brain never checks its own story. A fresh Opus (new context, no part in writing it) runs the skill in full on the whole story / series / episode, questions everything (how did this come to be? who knew it, and how?) and reports problems only. The brain decides the fixes. Once per story, series or arc, before scene production.
 5. If Story Sense returns FIX/REBUILD, repair only the affected story material and rerun the check.

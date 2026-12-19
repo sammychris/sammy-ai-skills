@@ -5,7 +5,7 @@ description: "Final camera-blocking and shot-planning director for AI filmmaking
 
 # Blocking Director
 
-Turn an already-defined scene into the **single final camera plan**. Scene-grammar specialists work first when needed; consume their choreography, timing, spatial/action constraints, and camera-read requirements without rewriting their specialist craft. Then translate the whole scene into one coherent shot list. Never ask the user to invoke a second final camera director after Blocking Director.
+Turn an already-defined scene into the **single final camera plan**. For anime projects (Kling), anime-director owns the camera and this skill does not run. Scene-grammar specialists work first when needed; consume their choreography, timing, spatial/action constraints, and camera-read requirements without rewriting their specialist craft. Then translate the whole scene into one coherent shot list. Never ask the user to invoke a second final camera director after Blocking Director.
 
 Make every camera choice serve the scene meaning. Apply the reasoning internally and keep the printed shot descriptions lean. Print rationale only where this output format explicitly requests it.
 

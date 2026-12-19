@@ -31,7 +31,7 @@ story-director → story-world-director → character-bible → **character-perf
 
 - The card is made once per character, when the story's people are first designed.
 - The acting part runs on every scene.
-- blocking-director owns the final camera. This skill hands it the performance shots that the scene needs (section 5).
+- blocking-director owns the final camera. This skill hands it the performance shots that the scene needs (section 5). In anime projects, anime-director owns the camera and receives these notes instead, and the dial is GROUNDED for drama beats and BOLD only at the fight peak.
 - dialogue-scene-director owns the words. sound-director and score-director own the sound. This skill gives each of them the character's voice and timing notes.
 
 ---

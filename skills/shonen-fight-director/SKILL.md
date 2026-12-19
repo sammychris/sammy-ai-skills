@@ -154,7 +154,7 @@ breathtaking, epic showdown, clash of titans, pulse-pounding, adrenaline-fueled,
 
 # PIPELINE CAMERA HANDOFF — CURRENT AUTHORITY
 
-This specialist owns **shonen escalation, power-beat and sakuga grammar**. It does **not** create a competing final camera plan when used inside the full filmmaking pipeline.
+This specialist owns **shonen escalation, power-beat and sakuga grammar**. In anime projects (Kling), anime-director carries this grammar itself and leads; this skill is read only when anime-director asks for choreography ideas. It does **not** create a competing final camera plan when used inside the full filmmaking pipeline.
 
 - Any shot size, camera move, mount, lens relationship, or coverage note in this skill is a **camera-read requirement / provisional suggestion** that explains how the specialist action must remain legible.
 - Hand the complete specialist package to `blocking-director`.

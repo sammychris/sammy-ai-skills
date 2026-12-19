@@ -153,7 +153,7 @@ Sound: [room tone, or what cuts through]
 This specialist owns **dialogue/subtext/power/silence/object choreography**. It does **not** create a competing final camera plan when used inside the full filmmaking pipeline.
 
 - Any shot size, camera move, mount, lens relationship, or coverage note in this skill is a **camera-read requirement / provisional suggestion** that explains how the specialist action must remain legible.
-- Hand the complete specialist package to `blocking-director`.
+- Hand the complete specialist package to `blocking-director`. In anime projects, hand it to `anime-director` instead and write inside its talk budgets: about 2.5 English words per second; up to about 15 spoken words in a fight clip; short lines (1–4 words) land on a hit or one beat after it; longer lines (5–8 words) go in the breaks between exchanges with the speaker's face on screen; each speaker has one fixed voice description used in every clip.
 - `blocking-director` is the final authority for shot numbering, cuts, framing, camera position, and camera movement while preserving this specialist's required action readability and physical logic.
 - `continuity-director` validates the resulting world state and seams.
 - Standalone tests may still output a paste-ready test prompt when the user explicitly requests one; this does not change full-pipeline ownership.
