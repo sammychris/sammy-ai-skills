@@ -234,7 +234,7 @@ Shot size, angle, and one camera behaviour (static, slow push-in, pan, tilt, tra
 
 **Effects:** stylised anime effects: solid flame shapes, graphic smoke, sparks, ink-like blood, water splashes as clean shapes.
 
-**Sheets and place pictures:** characters and places are made in the same anime style as the clips (lens skill, ANIMATION LOOK, for sheets and place images). Character sheets: front, side, back and a face close-up on one master sheet, plain grey background, hands empty; silhouette readable in solid black, one signature colour, hair shape as identity.
+**Sheets and place pictures:** open the lens skill before writing any image prompt (Sammy's image rules are there: sheet layout, two or three minor characters per sheet, wide-strip place pages, 3K, no attachments when changing style). Characters and places are made in the same anime style as the clips (lens, ANIMATION LOOK). Character sheets: front, side, back and a face close-up on one master sheet, plain grey background, hands empty; silhouette readable in solid black, one signature colour, hair shape as identity.
 
 ---
 

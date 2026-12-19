@@ -1,6 +1,6 @@
 ---
 name: "lens"
-description: "Lens and light layer for Sammy's film images and Seedance prompts: character sheets, location images and video prompts (never lighting images), in a real-film look or an animation look chosen from the episode's style."
+description: "Sammy's image skill: open it before writing ANY image prompt (character sheets, cast sheets, prop sheets, location pages, still frames, boards) for any project, live action or anime. Holds his fixed image rules plus the lens and light layer for sheets, places and Seedance prompts (never lighting images)."
 ---
 
 # LENS
@@ -11,6 +11,40 @@ Built from PJ Ace's "LENS: the anamorphic blockbuster skill" (Nexus BTS Part 2, 
 1. Bake the look into the images first (characters, places, lens, light).
 2. Give Seedance only the part of each image it needs.
 3. Back the images up with short written locks.
+
+## SAMMY'S IMAGE RULES (read first, every image job, every project)
+These are Sammy's standing rules. Follow all of them without being asked; he should never have to repeat one.
+
+**Before any run**
+- Say how many generations the job takes, and which pictures each one is (e.g. "4 images: B16, Aoi, cast sheet, rooftop"). Fewest generations possible; nothing wasted.
+- List what is attached to each prompt (or "nothing") and wait for his go.
+- Size: 16:9, 3K (or the largest the tool gives).
+
+**Character sheets**
+- Front, side, back and a face close-up, all on ONE sheet, same height and scale. Simple, no extra panels.
+- Plain flat grey background (black only when the character is mostly grey).
+- Hands empty: no weapons, bags or held things. Props go on their own prop sheet.
+- No labels or writing except what is part of the costume (a sleeve number).
+- Main characters get their own sheet. Minor characters share a sheet: **two or three per sheet at most** (four squeezed the fisherman short, Dec 19 2026). Each on its own row, divided by thin grey bands, so Claude can cut them out.
+
+**Place pages**
+- His format: **wide horizontal panoramic strips stacked on one 16:9 page** (like AGENT B16 "B16 flat"): top strip from high above like a map, then wide views from the other sides.
+- Describe only the place. No people, animals, labels, signs, writing or logos. Never say the place is empty.
+- The light lives in the place picture and the video prompt words; never a separate lighting image.
+
+**Prop sheets**
+- Several views of each prop: side, top, front, below. Same size in every view.
+
+**Style changes**
+- When changing a series' drawing style, attach NOTHING: an old sheet pulls the new picture back to the old look (AGENT B16, Dec 19 2026: the attached B16 came out a copy of the old clean style; the unattached one had the true new style). Describe the look in words instead.
+- When redoing or extending an approved picture in the SAME style, attach that approved picture.
+- Anime looks: add "Rough, hand-drawn TV-anime feel, not polished or glossy." Sammy rejects the polished, too-clean AI look.
+
+**Combining pictures (boards)**
+- Never crop or cut any part of a picture; only add grey borders to fit. Label each panel in a grey band with the real name used in the prompt.
+
+**After a run**
+- Move his downloads into the project's folders (Characters, Places), old versions to the project's "old" folder, nothing deleted.
 
 ## Where LENS sits
 
