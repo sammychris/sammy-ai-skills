@@ -11,6 +11,13 @@ We are storytellers. Every anime device here serves the story moment. Each choic
 
 ---
 
+## THE MAX RULE (Sammy, Dec 20 2026: fixed, never skip)
+The skills are specialists. Each one runs at its EDGE every time, never the safe or average version. Sammy should never have to ask for this.
+1. **Specialists at full strength.** Fight directors (anime-director's fight section, shonen-fight-director, mma-fight-director, weapon-fight-director, cinematic-fight-director) write long, hard-hitting exchanges with escalation, contact, cost and a reversal. The camera is bold: low hero angles, scale shots, orbits on the peak, impact frames on the key hits, wide resets. character-performance-director gives edgy, bold personalities, not plain ones.
+2. **The fight leads.** Fight share follows the story's set split (story bank default: fight 45%; heavy-fight parts at least 60%). Talk never squeezes the fight; short lines land on hits or in the breaks.
+3. **Checked, not trusted.** Before READY: (a) code counts fight seconds per clip from the tagged shots ([FIGHT] / [STORY]) and blocks anything under the target; (b) a fresh reader scores INTENSITY: every fight shot has a real hit, contact, escalation or cost, and the camera is bold. Anything that reads safe, short or average is NOT READY and gets pushed harder.
+4. **Two fresh reads.** After fixing what the first fresh read flags, run a second fresh read before READY.
+
 ## 1. The ten laws (read these first; they win any conflict)
 
 1. **One human truth per episode.** Under every fight sits one human thing: the monster is someone's mother, the survivor is a child like his dead sister, the order is wrong. Spectacle gets the view; the human truth keeps it.
