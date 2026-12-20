@@ -33,8 +33,8 @@ Every 9:16 copy of a part (YouTube Shorts, TikTok, Reels) uses these. `Tools/Rec
 - Music: one 9:16 project per part holds the TikTok/X song plus the YouTube song (Jazz In Paris, from the YouTube Audio Library) on its own muted track (`swap_music.py`). Sammy mutes one and exports.
 
 ## Ending rules (Sammy, Dec 19 2026: fixed rules, never skip)
-1. **The cliffhanger ends on the picture, then black.** After the last line or cliffhanger beat, the screen cuts to black for about 1 s.
-2. **The end card ("Part 2 tomorrow", "Part 3 on my page", @sammychrise) appears only on the black**, after that beat. Never on top of the last shot: it kills the cliffhanger. The series tag stops when the video ends.
+1. **The cliffhanger plays to the end of the picture.** The end card never sits on top of the last shot: it kills the cliffhanger.
+2. **The moment the picture ends, it cuts to black WITH the end card ("Part 2 tomorrow", "Part 3 on my page", @sammychrise) already on it.** No empty black gap before the card (Sammy, Dec 20 2026). The series tag stops when the video ends.
 3. **The music never drops to silence on the cliffhanger or the last line.** It carries through the cliffhanger, over the black and the end card, and fades only at the very end.
 4. Ducking under dialogue stays gentle (music level 0.32 down to about 0.22), so the music keeps its weight.
 Tools: Recap Builder add_subtitles.py (black + end card) and add_music.py (music to the end) do this by default.
