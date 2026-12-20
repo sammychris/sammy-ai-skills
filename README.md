@@ -26,7 +26,7 @@ Retired Dec 7 2026 (moved to `old/`, turned off on the accounts): real-moment-di
 | casting-director | Casts every new character from a numbered face bank (one generated sheet of 16 faces), so no newcomer ever bor… |
 | character-anchor | Character consistency keeper for AI filmmaking. Creates locked 'anchor sheets' for characters (verbatim descri… |
 | character-bible | Character development engine for film and series writing. Builds the inner life of characters — want vs need, … |
-| character-designer | Visual character design engine for AI filmmaking. Translates a character's inner life (from a character bible … |
+| character-designer | Visual character design engine for AI filmmaking: turns a character's inner life into a complete visual design (silhouette, shape … |
 | character-performance-director | Gives every character a visible personality, from design to final shot: personality card, bold or real acting… |
 | cinematic-fight-director | Cinematic-choreography fight director for AI filmmaking — the CAMERA-FIRST fight: Shaolin/Wushu spectacle, wux… |
 | concept-gallery-director | Concept gallery CURATOR for an AI filmmaker on X — turns one charged word into a 4-image post where each image… |

@@ -1,6 +1,6 @@
 ---
 name: "character-designer"
-description: "Visual character design engine for AI filmmaking. Translates a character's inner life (from a character bible or plain description) into a complete visual design — silhouette, shape language, color palette, costume-as-backstory, face anchors, and a distinguishing mark — then outputs a design brief plus Midjourney exploration prompts, with every choice tested for survival across AI generations. Use this skill whenever the user wants to design a character's look, asks 'what should this character look like', mentions character design, silhouette, costume, or visual development, or has a character bible that needs a visual form — even if they just say a character 'needs a design'. Runs BEFORE character-anchor (which locks the finished design)."
+description: "Visual character design engine for AI filmmaking: turns a character's inner life into a complete visual design (silhouette, shape language, palette, costume, face anchors) plus a design brief and exploration prompts. Runs before character-anchor."
 ---
 
 # Character Designer
