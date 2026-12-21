@@ -58,7 +58,7 @@ How to brief Haiku (short; it must not think):
 The main model doesn't click through X itself unless the helper fails twice; then it says so and does only that step. This follows the **tool-runner** skill, the one helper sheet for all of Sammy's tools.
 
 ## Credit rules (most important)
-- No screenshots unless a page is stuck or an image post needs reading.
+- No screenshots unless a page is stuck. The one exception is the picture sheet: one screenshot per 18 picture posts before writing comments.
 - One final report only; no verification sweeps unless a step failed.
 - Read pages as TEXT with `javascript_tool`. No screenshots unless something fails.
 - One script reads the whole list. Never open posts one by one just to read them.
@@ -74,18 +74,45 @@ The main model doesn't click through X itself unless the helper fails twice; the
 
 If a call times out, don't rerun it blindly. Wait 10 s, run `__check` on that batch, then continue from the first one not done.
 
-## Fast method (tested Nov 25 2026, use this first)
-X changed: plain `.click()` is ignored, buttons lost their data-testid, and the reply box is now a plain `<textarea placeholder="Post your reply">`. This script does like + repost + reply in one call, 20 posts in about 6 minutes. Run it once on x.com (after `__go`/`__main` from the Helper script), then call `__do(path, reply)` max 3 posts per javascript call (45 s limit). If a call times out, it usually still finished: check with a read before rerunning.
+## Fast method (updated Dec 21 2026, use this first)
+X removed data-testid from posts and buttons, so this script finds the main post by its `/status/ID/analytics` link, the words by `div[lang]`, and the pictures by their pbs.twimg.com address. Plain `.click()` is ignored, so `__tap` sends full mouse events; the reply box is a plain `<textarea placeholder="Post your reply">`. Run it once on x.com, then call `__do(path, reply)` max 3 posts per javascript call (45 s limit). If a call times out, it usually still finished: check with a read before rerunning.
 ```js
 const w=ms=>new Promise(r=>setTimeout(r,ms));
+window.__go=async p=>{if(location.pathname.toLowerCase()!==p.toLowerCase()){history.pushState({},'',p);dispatchEvent(new PopStateEvent('popstate'));await w(3300);}};
+window.__main=id=>{const as=[...document.querySelectorAll('article')];return as.find(a=>a.querySelector('a[href*="/status/'+id+'/analytics"]'))||as.find(a=>/Views/.test(a.innerText)&&a.querySelector('a[href*="/status/'+id+'"]'));};
 window.__tap=el=>{const r=el.getBoundingClientRect();const o={bubbles:true,cancelable:true,composed:true,clientX:r.x+r.width/2,clientY:r.y+r.height/2,button:0,pointerId:1,pointerType:'mouse',isPrimary:true,view:window};['pointerover','pointerenter'].forEach(t=>el.dispatchEvent(new PointerEvent(t,o)));el.dispatchEvent(new MouseEvent('mouseover',o));el.dispatchEvent(new PointerEvent('pointerdown',o));el.dispatchEvent(new MouseEvent('mousedown',o));el.focus&&el.focus();el.dispatchEvent(new PointerEvent('pointerup',o));el.dispatchEvent(new MouseEvent('mouseup',o));el.dispatchEvent(new MouseEvent('click',o));};
 window.__btn=(m,re)=>[...m.querySelectorAll('button')].find(b=>re.test(b.getAttribute('aria-label')||''));
 window.__box=()=>[...document.querySelectorAll('textarea')].find(t=>/Post your reply/.test(t.getAttribute('placeholder')||''));
 window.__type=async text=>{const ta=__box();if(!ta)return 'NO BOX';__tap(ta);ta.focus();await w(300);Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype,'value').set.call(ta,text);ta.dispatchEvent(new Event('input',{bubbles:true}));await w(700);return ta.value===text?'ok':'MISMATCH'};
-window.__do=async(p,text)=>{await __go(p);let m;for(let i=0;i<10&&!(m=__main());i++)await w(500);const n=p.split('/')[1];if(!m||!location.pathname.includes(p.split('/').pop()))return n+': no post';const b=__btn(m,/\. Like$/);if(b){__tap(b);await w(700)}const t=__btn(m,/\. Repost$/);if(t){__tap(t);await w(900);const c=document.querySelector('[data-testid="retweetConfirm"]')||[...document.querySelectorAll('[role="menuitem"]')].find(x=>x.innerText.trim()==='Repost');if(c){__tap(c);await w(900)}}const L=!!__btn(m,/Liked$/),R=!!__btn(m,/Reposted$/);if(!text)return n+': L='+L+' R='+R;const ty=await __type(text);if(ty!=='ok')return n+': '+ty;const sb=[...document.querySelectorAll('button')].find(x=>/^Reply$/.test(x.innerText.trim()));__tap(sb);await w(3200);const ok=[...document.querySelectorAll('article')].some(a=>/Samuel/.test(a.innerText.slice(0,40))&&a.innerText.includes(text.slice(0,25)));return n+': L='+L+' R='+R+' reply='+ok};
+// Picture notes: words, picture descriptions and small thumbnails of each post, saved quietly while the list runs
+window.__notes=window.__notes||[];
+window.__note=(m,p)=>{const small=u=>u.split('?')[0]+'?format=jpg&name=small';const pics=[];const alts=[];
+ m.querySelectorAll('img').forEach(i=>{if(/pbs\.twimg\.com\/(media|amplify_video_thumb|ext_tw_video_thumb|tweet_video_thumb|card_img)\//.test(i.src)){pics.push(small(i.src));if(i.alt&&!/^(Image|Video thumbnail|Embedded video)$/.test(i.alt))alts.push(i.alt)}});
+ m.querySelectorAll('video').forEach(v=>{if(v.poster)pics.push(small(v.poster))});
+ const kind=m.querySelector('video')||pics.some(s=>/video_thumb/.test(s))?'video':pics.length?'photo':'text';
+ const t=m.querySelector('div[lang]');const n={p,handle:p.split('/')[1],text:t?t.innerText.replace(/\s+/g,' ').trim():'',alts,kind,pics:[...new Map(pics.map(u=>[(u.match(/\/(\d{10,})\//)||[u])[0],u])).values()].slice(0,4)};
+ const i=__notes.findIndex(x=>x.p===p);if(i>=0)__notes[i]=n;else __notes.push(n);return n;};
+window.__look=async p=>{const id=p.split('/').pop();await __go(p);let m;for(let i=0;i<16&&!(m=__main(id));i++)await w(500);if(!m)return p.split('/')[1]+': no post';const n=__note(m,p);return n.handle+': '+n.kind+' pics='+n.pics.length};
+window.__notesText=()=>__notes.map((n,i)=>(i+1)+' @'+n.handle+' ['+n.kind+'] '+n.text.slice(0,200)+(n.alts.length?' | picture says: '+n.alts.join(' / ').slice(0,200):'')).join('\n');
+window.__sheet=async(from=0)=>{document.getElementById('__sheet')?.remove();const list=__notes.map((n,i)=>({...n,no:i+1})).filter(n=>n.pics.length).slice(from,from+18);if(!list.length)return 'no pictures';
+ const d=document.createElement('div');d.id='__sheet';d.style.cssText='position:fixed;inset:0;z-index:99999;background:#fff;display:grid;grid-template-columns:repeat(6,1fr);gap:6px;padding:6px;overflow:hidden';
+ for(const n of list){const c=document.createElement('div');c.style.cssText='border:1px solid #bbb;display:flex;flex-direction:column;height:calc((100vh - 30px)/3)';const l=document.createElement('div');l.textContent=n.no+' @'+n.handle+(n.kind==='video'?' (video)':'');l.style.cssText='font:bold 13px Arial;color:#000;padding:2px 4px;background:#ffe600';c.appendChild(l);
+  const g=document.createElement('div');const k=n.pics.length;g.style.cssText='flex:1;display:grid;gap:2px;min-height:0;grid-template-columns:'+(k>1?'1fr 1fr':'1fr');
+  for(const s of n.pics){const im=document.createElement('img');im.src=s;im.style.cssText='width:100%;height:100%;object-fit:contain;min-height:0;background:#eee';g.appendChild(im)}c.appendChild(g);d.appendChild(c)}
+ document.body.appendChild(d);await Promise.all([...d.querySelectorAll('img')].map(i=>i.decode().catch(()=>0)));const more=__notes.filter(n=>n.pics.length).length-from-list.length;return 'sheet shows '+list.length+(more>0?', next sheet: __sheet('+(from+18)+')':'');};
+window.__sheetOff=()=>{document.getElementById('__sheet')?.remove();return 'closed'};
+window.__do=async(p,text)=>{const id=p.split('/').pop();await __go(p);let m;for(let i=0;i<16&&!(m=__main(id));i++)await w(500);const n=p.split('/')[1];if(!m)return n+': no post';__note(m,p);const b=__btn(m,/\. Like$/);if(b){__tap(b);await w(700)}const t=__btn(m,/\. Repost$/);if(t){__tap(t);await w(900);const c=document.querySelector('[data-testid="retweetConfirm"]')||[...document.querySelectorAll('[role="menuitem"]')].find(x=>x.innerText.trim()==='Repost');if(c){__tap(c);await w(900)}}const L=!!__btn(m,/Liked$/),R=!!__btn(m,/Reposted$/);if(!text)return n+': L='+L+' R='+R;const ty=await __type(text);if(ty!=='ok')return n+': '+ty;const sb=[...document.querySelectorAll('button')].find(x=>/^Reply$/.test(x.innerText.trim()));__tap(sb);await w(3200);const ok=[...document.querySelectorAll('article')].some(a=>/Samuel/.test(a.innerText.slice(0,40))&&a.innerText.includes(text.slice(0,25)));return n+': L='+L+' R='+R+' reply='+ok};
 'ready'
 ```
-Like/repost only: `__do(path,'')`. The old scripts below are kept for reference only.
+Like/repost only: `__do(path,'')`. Read only (nothing clicked): `__look(path)`. The old scripts below are kept for reference only.
+
+## Picture sheet (every job that writes comments, Dec 21 2026)
+A comment must fit what the post SHOWS, not only its words (Dec 21: a comment asked @stellaoki to name a body spray when her picture already showed ten of them).
+1. While `__do` (or `__look`) opens each post, it quietly saves the post's words, any picture description and a small thumbnail of each picture or video frame. Nothing extra is clicked and the run is no slower.
+2. Before writing, run `__notesText()` (one line per post: number, @account, photo/video/text, words) and `await __sheet()`. The sheet covers the page with every post that has a picture or video, up to 18 at a time, each labelled with its list number and @account. More than 18: `await __sheet(18)`, then `__sheet(36)`.
+3. Take ONE screenshot of each sheet (scale 0.6 is enough), then `__sheetOff()`. That one look is the only screenshot.
+4. Write every comment to match the words AND the thumbnail. Never ask for something the picture already shows (a name, a product, a place). If the thumbnail doesn't make clear what the post shows, write a comment that doesn't depend on the picture and flag that post in the report.
+5. If a Haiku helper does the clicking, it returns `__notesText()` and the sheet screenshot path; the main model looks at the sheet and writes the comments.
 
 ## Helper script (run once on x.com)
 ```js
@@ -143,6 +170,7 @@ Object.entries(S).map(([k,v])=>k+' :: '+v)
 - His AI films are HIS work. "Which anime/movie is this?" → he made it with AI.
 - No hashtags. One emoji at most, only where it fits.
 - Don't explain the post back. Agree, add one sharp point, joke, or ask back.
+- Match the picture: check the picture sheet before writing; never ask for what the picture or video already shows.
 - Political or civic posts: stay neutral. No party or candidate views.
 - Trend posts copy the exact pattern the trending posts use (e.g. "I've been on X for 11 years and just found out…"; he joined Nov 2015). Don't invent an off-trend angle.
 - Skip insults, fights and old argument threads. List them as skipped and never reply.
