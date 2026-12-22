@@ -56,32 +56,26 @@ From scene-director (or gathered fast if absent):
 2. **The relationship + power** — who holds it, who wants something (governs who dominates the space and who gets the light).
 3. **The headline emotion + the turn** — the feeling the room must serve, and the moment it shifts (a power flip = a staging change).
 4. **The location** — from environment-designer if it exists; if not, note the light-relevant facts (where windows/sources are) and flag that environment-designer should lock the place.
-5. **The place picture** — the location image that will be attached to the Seedance prompt (`@Image` of the place), if one exists. Seedance follows this picture in every wide shot, so the stage is built with it (Rule 0 below).
 5. **The place picture** — the location image that will be attached to the Seedance prompt (`@Image` of the place). Seedance follows this picture in every wide shot, so the stage is built from it (Rule 0 below). If there is no place picture yet, say so and build the stage in words first; the place picture is then made to match the stage (top view like a map, plus other sides).
 
 If meaning is undefined, do not author a room on top of nothing — route back to scene-director first. A stage authored without meaning is just furniture.
 
 ---
 
-## RULE 0 — BUILD THE STAGE FROM THE PLACE PICTURE
+## RULE 0 — STAGE AND PLACE AGREE (work with environment-designer)
 
 The stage must agree with the place picture, or Seedance follows the picture in wide shots and the words in close-ups, and the room changes from shot to shot (THE TASTER, Dec 2026: the picture showed the throne on a raised step apart from the table and the musicians beside the throne; the prompt said the table was in front of the queen and the musicians were at the far wall, so wide shots and close-ups disagreed).
 
+Split of work: **environment-designer decides what the place is** (look, history, landmark, light sources, which furniture exists); **this skill decides where everyone and everything is in it for this scene** (positions, distances, which surface each prop sits on). Either can start.
+
+**No place picture yet:** first state what the scene needs from the room (for example "a table within the QUEEN's reach", "the musicians where the TASTER can turn to them", "a door frame-left for the exit") and hand those needs to environment-designer. It designs the place around them and writes the place-picture prompt, including a top view like a map. Then place everyone on that design and check it against the picture when it comes back.
+
+**A place picture already exists (locked location):** the picture is the truth.
+
 1. **Look at the place picture first** and list its fixed landmarks in plain words, exactly as the picture shows them: furniture, raised steps, doors, windows, the table end, where the musicians or background people stand, gaps between things. Note what is missing (for example "no table in front of the throne").
 2. **Place every person and every prop that the story uses against those landmarks** ("TASTER stands between the throne and the end of the long table, one step to the QUEEN's left"; "the QUEEN's goblet stands on the end of the long table, within her reach"). A prop that someone uses needs a real surface in the picture within reach.
-3. **When the story needs something the picture lacks** (a table in front of the throne), stop and ask Sammy: change the picture, or change the staging to fit the picture. Never write a landmark the picture does not show.
-4. **Hand the map to the Prompt Checker** as the first clip's starting stage (`checker\clip01.json`, landmarks as entities with `"landmark": true`). The checker tracks every move from there. **The stage goes into the prompt ONCE (Sammy, Dec 10 2026):** 2-4 position lines at the top; shots say only what changes and name everyone in frame in wide or group shots. No per-shot stage lines in the prompt (do not run `stage-into-scene.mjs` for Seedance prompts): restating the whole room in every shot made the model drop people.
-
-## RULE 0 — STAGE AND PLACE AGREE (work with environment-designer)
-
-The stage and the place picture must agree, or Seedance follows the picture in wide shots and the words in close-ups, and the room changes from shot to shot (THE TASTER, Dec 2026: the picture showed the throne on a raised step apart from the table and the musicians beside the throne; the prompt put a table in front of the queen and the musicians at the far wall).
-
-Split of work: **environment-designer decides what the place is** (look, history, landmark, light sources, which furniture exists); **this skill decides where everyone and everything is in it for this scene** (positions, distances, which surface each prop sits on). Either can start:
-
-- **A place picture already exists (locked location):** the picture is the truth. Look at it first and list its fixed landmarks in plain words, exactly as shown: furniture, raised steps, doors, windows, the table end, where background people stand, gaps between things, and what is missing ("no table in front of the throne"). Place every person and every prop the story uses against those landmarks. A prop someone uses needs a real surface within reach in the picture. When the scene needs something the place lacks, stop and ask Sammy: change the staging to fit the picture, or have environment-designer add it to the place and the picture. Never write a landmark the picture does not show.
-- **No place picture yet:** first state what the scene needs from the room (for example "a table within the QUEEN's reach", "the musicians where the TASTER can turn to them", "a door frame-left for the exit") and hand those needs to environment-designer. It designs the place around them and writes the place-picture prompt, including a top view like a map. Then place everyone on that design and check it against the picture when it comes back.
-
-Hand the finished map to the Prompt Checker as the first clip's starting stage (`checker\clip01.json`, landmarks as entities with `"landmark": true`). The stage goes into the prompt ONCE (Dec 10 2026): 2-4 position lines at the top, shots say only what changes; no per-shot stage lines.
+3. **When the story needs something the picture lacks** (a table in front of the throne), stop and ask Sammy: change the staging to fit the picture, or have environment-designer add it to the place and the picture. Never write a landmark the picture does not show.
+4. **Hand the map to the Prompt Checker** as the first clip's starting stage (`checker\clip01.json`, landmarks as entities with `"landmark": true`). The checker tracks every move from there. **Positions go inside the shots (Sammy, Dec 13 2026, same rule as seedance-director and blocking-director):** a few words in the shot that needs them, never a list at the top, and everyone in frame is named in wide or group shots. No full stage lines in every shot (do not run `stage-into-scene.mjs` for Seedance prompts): restating the whole room in every shot made the model drop people.
 
 ## RULE 1 — THE AXIS (born here)
 

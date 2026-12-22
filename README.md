@@ -34,7 +34,7 @@ Retired Dec 7 2026 (moved to `old/`, turned off on the accounts): real-moment-di
 | continuity-state-director | Capture continuity from generated video or images: extract source shots that preserve the discovered world, ke… |
 | curve-studios-workflow | Use for any Curve Studios film work: where stories, scenes, pictures and videos go on Sammy's Desktop, buildin… |
 | dance-director | Dance choreography engine for AI filmmaking, grounded in real choreography craft — the 8-count system, named m… |
-| dialogue-scene-director | Dialogue scene choreographer for film. Converts a scene premise (two or more characters, a relationship, compe… |
+| dialogue-scene-director | Dialogue scene choreographer for film. Converts a scene premise (two or more characters, a relationship, compe… (updated 2026-12-22) |
 | element-ledger | Lineage tracker for the film pipeline — the single table that follows every element of a scene (each movement,… |
 | environment-designer | Environment and world design engine for AI filmmaking and games. Designs locations that tell story — mood, his… |
 | episode-director | Turn an approved story concept or Story Director blueprint into a coherent, producible episode of any appropri… |
@@ -64,7 +64,7 @@ Retired Dec 7 2026 (moved to `old/`, turned off on the accounts): real-moment-di
 | shot-repair-director | Repairs a generated AI video clip shot by shot instead of regenerating the whole scene: finds duplicates, iden… |
 | skill-vault | Keeps Sammy's skills backed up in his private GitHub repo sammychris/sammy-ai-skills. Use whenever a skill of … |
 | sound-director | Sound design engine for AI filmmaking: spots a scene or finished clip and outputs a full sound plan (ambience,… |
-| staging-director | Physical-stage authoring engine for AI filmmaking — laid AFTER a scene's meaning is set and BEFORE any shot is… |
+| staging-director | Physical-stage authoring engine for AI filmmaking — laid AFTER a scene's meaning is set and BEFORE any shot is… (updated 2026-12-22) |
 | story-blueprint-engine | Research-based story blueprint LIBRARY and renderer for AI filmmaking — the story foundation of Curve Studios.… |
 | story-director | Story structure engine for film. Three modes: DEVELOP a premise into a complete story, DOCTOR an existing stor… |
 | story-sense-check-director | Story quality check before production: SENSE, APPEAL and the Stranger Test (role list, four answers, blind viewer) (updated 2026-12-22) |

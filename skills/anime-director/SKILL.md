@@ -496,7 +496,7 @@ the reference board, panels or labels after the opening moment, photorealistic, 
 - Clip 1 frame 1 is moving or loaded; threat and place seen by 3 s; reads with sound off.
 - The monster card is done; its rule is set up, beats him, then is turned against it.
 - Every event has setup → trigger → act → effect.
-- Fight: probe, wall, turn, finisher; the blood cost shown (setup insert, the light, the drain); 2–3 impact frames per episode; one sakuga moment; wide resets; damage climbs; held beat at the end; human stake on screen.
+- Fight: probe, wall, turn, finisher; the blood cost shown (setup insert, the light, the drain); 3 to 6 impact frames per fight clip, each a different type; a sakuga peak in every fight clip, the biggest in clip 3; wide resets; damage climbs; held beat at the end; human stake on screen.
 - Talk: inside budget; short lines on hits, longer lines in breaks with the face on screen; every voice line identical in all three clips; "Dialogue in English only."
 - Camera: big moves at the peaks; each fight clip uses at least 6 different devices from section 5.8; screen sides stated after cuts; action centred.
 - Talk: lines on hits, a blade-lock exchange or inner voice in every fight clip (5.8 E).
