@@ -44,6 +44,10 @@ Run this skill after:
 
 but before final scene prompts or video generation begin.
 
+For an anime episode made with Kling there is no `scene.json`: run it on the finished shot list with its lines, before the Kling prompts are written.
+
+**Write the result in the episode's build file** (date, SENSE, APPEAL, Stranger Test). No written result means the check did not run, and nothing in the episode may be marked READY. Prompt reads, fight reads and continuity reads do not replace it.
+
 It may also be rerun after a major story change, or used in **Series Audit Mode** (below) to go through a whole story file one episode at a time.
 
 ---
@@ -133,6 +137,8 @@ A strong scene usually ends in a different dramatic state from where it began: n
 - Is a location change understandable?
 - Is important information shown, rather than existing only in production notes?
 
+Prove these with the **Stranger Test** below. Do not answer them from the notes.
+
 Do not over-explain mysteries that are intentionally withheld.
 
 ### 9. Spatial and Physical Logic
@@ -167,6 +173,39 @@ Check whether the episode behaves like the series it belongs to. Discoveries sho
 ### 14. Canon and Invented Habits
 - Does the episode contradict established canon (characters, family, world rules, objects, previous consequences)?
 - **Has the writer invented a recurring habit, catchphrase or signature behaviour** (a character always doing X, a signal repeated in every story) that the project never established? A behaviour from one scene belongs to that scene unless the bible lists it as recurring. Flag it rather than letting it spread.
+
+## The Stranger Test (Sammy, Dec 22 2026: fixed, never skip)
+
+Every episode must explain itself. AGENT B16 EP02 was generated in full and viewers could not follow it: nobody could tell who the maid was, what the monster's rule was, or what the plan was. The answers existed only in our notes. Run all three parts on every episode. Any fail means NOT READY.
+
+### 1. The role list
+List **everyone** in each scene, including the dead, the background people who matter and the villain. For each one, answer from the screen only:
+- Who are they, and what is their job or side here?
+- Why are they in this place now, and what do they want?
+- What did they do that matters to the story?
+- **Proof:** the exact shot or spoken line that tells the viewer.
+
+Proof counts only if a viewer can see or hear it. Production notes, character sheets, names in the prompt and "it is implied" are not proof. A costume or an action counts when an ordinary viewer would read it correctly at a glance. No proof = FAIL, unless the mystery is deliberate: then write what the viewer is meant to wonder, and which shot makes them wonder it.
+
+### 2. The four answers
+A viewer must be able to say:
+1. What is wrong, and who is in danger?
+2. What is the threat's rule (what it can do, and what stops it)?
+3. What is the heroes' plan, and what are they waiting for?
+4. Why did the ending work?
+
+Give the proof for each. **A rule the ending depends on is both shown and said, before it is needed.** One quick line is not enough. A plan is said in plain words or shown step by step before it starts; if it is deliberately hidden, the viewer must understand it when it pays off. If the story has no threat or plan, mark that answer NOT NEEDED and say why.
+
+**The opening counts most:** by the end of the first clip (about 45 s), the viewer knows who each person on screen is, what the problem is and what the heroes mean to do.
+
+### 3. The blind viewer
+A second fresh helper (Sonnet, effort `medium`), who has not seen the story, the notes or this skill's report.
+- **The brain prepares the packet:** the shots in order, only what is seen and heard. Take out names nobody says aloud (write "a young woman in a maid's dress"), roles, motives, rules, shot purposes and the title. Voices are "a man's voice in his ear". Off-screen narration goes in only if it will really be in the released video; if it is only planned, leave it out.
+- **It answers in two stops:** after the first clip, then after the whole episode. It must not read ahead. At each stop: tell the story back; say who each person is and what they want; give the four answers; say what confused you. It says "I don't know" rather than guess, marks any guess as GUESS, and says when it leaned on outside knowledge (for example, vampire lore).
+- **The brain compares** the answers with the intended story. A wrong answer, "I don't know" or a GUESS on a role or on the four answers is a FAIL, unless the mystery is deliberate. Be strict: a reader can stop and reread, while a real viewer gets each shot once, for about two seconds.
+- **Fix the writing, not the viewer:** the smallest shot or line that makes it clear (see Repair Rules), then a NEW blind viewer. The old one now knows the story.
+
+If a fix cuts a line or narration that carried a role, rule or plan, run the Stranger Test again: the explanation has gone with it.
 
 ## Episode-Level Check
 
@@ -295,13 +334,19 @@ Keep it concise:
 
 **Why they'd love it:** one sentence.
 
+**Role list:** a table: Who · What the viewer can tell · Proof (shot or line) · PASS / FAIL.
+
+**The four answers:** what is wrong · the rule · the plan · why the ending worked, each with its proof and PASS / FAIL.
+
+**Blind viewer:** PASS / FAIL / NOT RUN YET. The brain fills this in after the second helper answers.
+
 **Problems:** only material ones, highest impact first, maximum 7 unless a full audit is asked for. Reference scene numbers and the check that failed (for example "A3" or "Knowledge").
 
 **Corrections:** the smallest exact fix for each problem.
 
 **Ending hook:** PASS / FIX / NONE NEEDED, plus one or two sentences.
 
-**Production clearance:** READY, or NOT READY followed by the scenes to fix.
+**Production clearance:** READY, or NOT READY followed by the scenes to fix. READY needs the role list, the four answers and the blind viewer all at PASS.
 
 If there are no material problems, do not invent criticism. Say PASS and clear it.
 

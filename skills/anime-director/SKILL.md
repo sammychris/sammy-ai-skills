@@ -17,6 +17,8 @@ The skills are specialists. Each one runs at its EDGE every time, never the safe
 2. **The fight leads.** Fight share follows the story's set split (story bank default: fight 45%; heavy-fight parts at least 60%). Talk never squeezes the fight; short lines land on hits or in the breaks.
 3. **Checked, not trusted.** Before READY: (a) code counts fight seconds per clip from the tagged shots ([FIGHT] / [STORY]) and blocks anything under the target; (b) a fresh reader scores INTENSITY: every fight shot has a real hit, contact, escalation or cost, and the camera is bold. Anything that reads safe, short or average is NOT READY and gets pushed harder.
 4. **Two fresh reads.** After fixing what the first fresh read flags, run a second fresh read before READY.
+5. **Kling 4.5 is strong; never write for a weak model (Sammy, Dec 21 2026).** It handles dense, fast anime fights, orbits, tracking moves, fast camera and many moves in one shot. Never split a shot, cut a move, slow a move or drop a camera move "to be safe". Drift is guarded by the board, the identity lines and the CURRENT STATE frames, not by a timid camera. If a render fails, fix that shot; never pre-shrink the next prompt.
+6. **Use the advanced library (section 5.8) on every fight clip.** A fight clip that uses only basic shots (medium, close-up, wide) is NOT READY.
 
 ## 1. The ten laws (read these first; they win any conflict)
 
@@ -128,13 +130,13 @@ Write motion in these words, plainly, on the shots that need them:
 - **Speed lines / focus lines:** "speed lines behind him" on lunges; radial focus lines on a charge toward camera.
 - **Glint and sparks:** "a black-red glint runs along the blade, gold sparks on contact."
 - **Held pose:** "freezes in a strong pose for a beat, only his coat and the smoke moving."
-- **Camera jolt:** "the frame jolts once with the impact" (mild in generation; heavy shake is added in the edit).
+- **Camera jolt:** "the frame jolts hard with the impact" on big hits (strong in generation; more can be added in the edit).
 
 Frame counts ("3-frame smear", "2-frame flash") are animator notes, not prompt words; the video model cannot count frames. Exact flashes and freezes are added in the edit.
 
 ### 5.4 Fight rules that make it read
-- **Impact frames on the 2–3 biggest hits of the episode.** Everywhere else the hit sells itself through reaction and recoil.
-- **One sakuga moment per episode**, saved for the climax in clip 3: the most fluid motion, the one big camera move, the strongest colour.
+- **Impact frames on every big hit:** 3 to 6 per fight clip, each a different type (section 5.8 C). Small hits sell themselves through reaction, recoil and a frame jolt.
+- **A sakuga peak in every fight clip,** and the biggest one in clip 3: the most fluid motion, the boldest camera, the strongest colour. Each clip's peak tops the one before.
 - **Wide reset after each exchange:** a wide or medium-wide so the viewer re-reads who is where.
 - **Damage only climbs:** cracked tile → broken pillar → collapsed shrine. Clip 3 does more visible damage than clip 2.
 - **Technique conservation:** the finisher is a technique shown earlier in a weaker form, now upgraded, or two shown techniques combined.
@@ -160,7 +162,75 @@ Each fighter owns a colour, used in light, effects and sparks so the viewer alwa
 - The blade stays straight, rigid and the same length in every shot.
 - Contact is shown at the contact point: the blade meets claw, bone or steel and stops or bites.
 - The gun stays in his right hand when drawn; blood rounds are loaded in a shown insert.
-- Fast swings happen in medium or wide shots with clear space; close shots show the result (the face, the wound, the hand).
+- Fast swings play at any size: wide for the whole body and space, close for the blade biting, extreme close for the eye or the edge. Mix them inside one exchange.
+
+### 5.8 The advanced library (Sammy, Dec 21 2026: use it, never the basic version)
+Every fight clip uses at least 6 different devices from this list, chosen for the story moment. Write them in the shot line in plain words, as below. Kling 4.5 renders all of them.
+
+**A. Camera**
+- **Crash zoom (snap zoom):** the camera rushes from medium to an extreme close-up in a blink, on a realisation, a threat or the instant before a strike. "Crash zoom into B16's eye."
+- **Orbit / 360 around the clash:** the camera circles the fighters while they trade blows or hold a blade lock. Half orbit for an exchange, full orbit for the peak.
+- **Weapon-follow (the camera rides the blade):** the camera locks onto the sword, fist or bullet and travels with it through the swing to the hit. "The camera follows the blade's edge through the cut and stops on the impact."
+- **Flying 3D camera (the ufotable style):** the camera flies through the space with the fighters, through debris, past pillars, round chandeliers, in one unbroken move.
+- **Tracking run:** the camera runs beside or in front of a charging fighter at full speed.
+- **POV shots:** the attacker's view down the blade; the victim's view of the fist filling the lens; the monster's view of its prey.
+- **Foreground fist / blade to lens:** the strike comes straight at the camera and fills the frame (cut or crash on contact).
+- **Worm's-eye and bird's-eye:** extreme low for power and scale, straight down for a fighter crushed into a crater.
+- **Dutch tilt:** the frame tilts when the fight turns wrong or a fighter snaps.
+- **Rack focus:** focus snaps from the fighter in front to the threat behind.
+- **Speed ramp:** real speed, a sudden slow-motion stretch at the contact, then snap back to full speed.
+- **Tsuke-pan (follow pan):** the camera pans with a running or charging fighter, who stays sharp while the background streaks past in motion blur. "The camera pans with B16 as he charges; he stays sharp, the ballroom streaks behind him."
+- **Mawarikomi (hand-drawn orbit):** the classic anime orbit where the fighter turns in place and the background swings round behind them, drawn, not a smooth 3D move. Use it for a power-up, a stare-down or a blade lock. "Mawarikomi: the background swings round AOI as she turns to face him."
+- **Whip pan:** a pan so fast the frame blurs, jumping from one fighter to the other (attack to reaction, shooter to target). "Whip pan from B16's muzzle flash to VARGA."
+- **Fisheye / extreme perspective:** a distorted wide lens, the fist or blade huge in the foreground and the body tiny behind it, for strikes at the camera and falls from height. "Fisheye low angle: VARGA's claw swells toward the lens."
+
+**B. Faces and eyes (the close-ups that sell the fight)**
+- **Eye extreme close-up** for decision, recognition, rage.
+- **Pupil shake / pupil shrink:** the pupil trembles or shrinks to a dot in shock or terror ("her pupils shrink and shake").
+- **Iris glow / colour change:** the eye lights in the fighter's colour when the power wakes (B16 black-red, Aoi electric blue).
+- **Reflection in the eye:** the enemy or the incoming blade seen in the pupil.
+- **Mouth extreme close-up:** a bloody grin, gritted teeth, a fang, the lips on the called technique or the final line.
+- **Split close-ups:** two faces in tight shots cut back and forth fast during a lock or a stare-down (a true split screen is an edit note).
+- **Sweat, blood or spit flying** off the face on a hit, as solid graphic shapes.
+
+**C. Impact (rotate the types; never the same one twice in a row)**
+- **White flash frame** on the hit.
+- **Inverted-colour frame** (negative) on the hit.
+- **Black-and-white silhouette frame:** both fighters as black shapes on white (or white on red) at the contact.
+- **Red frame** for a wound or a blood cost.
+- **Shockwave ring:** a visible ring of force bursts out from the contact point; dust, candles and glass blow outward.
+- **Ground crater / floor split:** the floor cracks or caves under the hit or under the fighter's feet.
+- **Wall impact:** the target slams into a wall or pillar, which cracks in a web around them.
+- **Screen shake** on the hit, strong for big hits (generated, and more in the edit if needed).
+- **Hit-stop (freeze on contact):** everything freezes for a beat at the contact, only sparks or blood moving, then the hit completes.
+- **Delayed damage:** the fighter lands, a beat, then the wall, the clothes or the monster's body splits behind them.
+
+**D. Motion and effects**
+- **Smear frames (obake), multiples and afterimages:** a fist or blade becomes a stretched blur of several copies; a dodge leaves an afterimage. "Obake smear on the swing" is a good prompt word.
+- **Tame-tsume (hold, then snap):** tame is a held, loaded pose (crouch, blade drawn back, only hair and coat moving); tsume is the snap into the strike, as fast as possible; then a held recovery. Every key strike uses it, written as two parts in the shot: "holds low, perfectly still, for a beat; then snaps forward in one blink."
+- **Itano circus:** a swarm of projectiles (missiles, mirror shards, bats, knives, bullets) on weaving trails, the fighter dodging through it.
+- **Kanada-style effects:** sharp geometric flames, angular light flashes, chunky debris, hard graphic shadows.
+- **Abstract background at the peak:** the background drops away to flat colour, speed lines or the fighter's aura colour for the key strike.
+- **Speed lines and focus lines;** a burst of radial lines on a charge to camera.
+- **Debris and particles:** splinters, glass, embers, water drops hanging in the air around the strike.
+- **Aura and power-up:** the world reacts first (floor lifts, candles bend, glass hums), then the aura flares.
+
+**E. Talking while fighting (anime's core move)**
+- **Lines on the blows:** each short line lands exactly on a strike, block or dodge, one line per blow, back and forth like a conversation fought with weapons.
+- **Blade lock talk (tsubazeriai):** the blades lock, the fighters push face to face, the camera close or orbiting, and they trade two to four lines through gritted teeth before the lock breaks. The Japanese sword word for the locked guards is tsubazeriai.
+- **Kiai:** the sharp shout on a strike (a roar, a grunt, a single word). Free, add it on big hits.
+- **Called technique:** the move's name shouted as it fires ("Blood Edge.").
+- **Inner voice:** the fighter's thoughts as voice-over across the action, so long lines fit fast motion with no lip sync ("He's faster than the last one. Fine.").
+- **Taunt and answer:** the monster mocks between exchanges; the answer is a blow.
+- **The last line:** spoken as the enemy is still falling, or in the held beat after.
+
+**F. Fight structures to rotate**
+- **The clash:** two attacks meet in the middle (fist on fist, blade on claw, beam on beam); a shockwave, the ground splits under both, they strain; one breaks through.
+- **Beam struggle:** two energy attacks push against each other until one wins.
+- **Rush / flurry:** a storm of hits in one shot, multiples and smears, ending on one big impact.
+- **Counter reveal:** the attack seems to land, then the camera shows it was blocked or dodged.
+- **One-hit finisher after the stand-off:** both still, a long hold, one blink-fast strike, they pass each other, a beat, the loser falls.
+- **Environment weapon:** the fighter uses the place (chandelier, mirror, pillar, roof sheet).
 
 ---
 
@@ -170,14 +240,14 @@ Each fighter owns a colour, used in light, effects and sparks so the viewer alwa
 
 **Budget:** speech is about 2.5 English words per second.
 - Story clip (clip 1): up to about 30–40 spoken words.
-- Fight clip (clips 2 and 3): up to about 15 spoken words.
+- Fight clip (clips 2 and 3): about 25 to 40 spoken words, most of them on hits, in blade locks and as inner voice; kiai shouts and grunts are free.
 - B16: one to four words per line, few lines. Aoi and the Director carry the talking. The earpiece voice is a tool: orders, taunts, lies.
 
 **Talk in a fight:**
 - **Short lines (1–4 words) land ON a hit or one beat after it** ("You're done." as the blade lands).
 - **Longer lines (5–8 words) go in the breaks between exchanges**, with both fighters still and the speaker's face in a close or medium shot, so lip sync reads.
-- Each fight has at most: one taunt or question across the blades, one called technique, one final line after the last blow.
-- Talk fades as the fight gets harder; silence near the climax shows the strain.
+- **Talk and blows together (section 5.8 E) is a core anime tool, not a risk.** A fight clip carries lines ON the hits, a blade-lock exchange face to face, inner-voice thoughts over the action, kiai shouts on the strikes, the called technique, and a final line after the last blow.
+- Choose silence on purpose only for one held beat (the moment before the finisher or the held beat after it), never to save words.
 
 **Voices (keep them the same in every clip):**
 - Each speaking character gets one fixed voice line, written identically in every clip. Example: "B16 speaks in a low, quiet, rough adult male voice, calm and flat, American English." "Aoi speaks in a quick, dry, teasing young woman's voice, American English." "The Director speaks in a smooth, polite, older man's voice, never raised."
@@ -194,7 +264,7 @@ Each fighter owns a colour, used in light, effects and sparks so the viewer alwa
 ### 7.1 How anime cuts
 - **Held frames that breathe, then a hard cut.** Most drama shots are static or a slow push; the energy comes from the cut. Every held shot has small living motion (breath, a blink, hair, coat, rain).
 - **Cut on impact.** In fights, cut on the hit, from anticipation to result.
-- **One big camera move per clip**, saved for the reveal or the sakuga peak (a low orbit, a fast tracking run beside the fighters). Fast long moves invite drift in Kling (costume, hair and place changes), so the rest of the clip uses static shots, slow pushes, short pans and cuts.
+- **Big camera moves at every peak exchange** (orbits, fast tracking runs, weapon-follow, flying 3D camera, crash zooms; section 5.8 A). Kling 4.5 handles them. Between peaks, held frames and hard cuts give the contrast that makes the big moves hit.
 - **Slow push-in** for a realisation or a threat growing. **Eye extreme close-up** for a decision or recognition.
 - **Scale shot:** at least one low shot with the small fighter and the huge monster sharing the frame.
 - **Silhouette shot:** a figure dark against the moon, a fire or a white flash at a key moment.
@@ -273,7 +343,7 @@ The first time a character or monster appears on screen in the series (or in a s
 - It takes text plus **one picture used as the first frame** (some routes also take a last frame). It does not take character sheets as references.
 - It writes dialogue, effects and ambience with lip sync, in English and many other languages.
 - It follows a shot order written in the prompt; long prompts are fine.
-- Known weak spots: costume, hair and place drift on fast camera moves and across chained clips; the final beat can pass too fast.
+- Strong at dense fast fights, orbits, tracking and impact physics (Sammy, Dec 2026: proven on EP02). Watch only for drift across chained clips (fixed by the board and identity lines) and a final beat that passes too fast (give it its own shot).
 - **The board is a Preview-only workaround.** When the full Kling version with **Omni Reference** is available, drop the board: attach the character, place and prop sheets directly as references, name each one in the prompt by its reference tag, and keep the identity lines, style block and the rest of this layout. Remove the board line and the board item in the avoid line.
 
 ### 11.2 The one picture: Sammy's reference board (Kling 4.5 Preview only; proven on Quiet Cook EP16 and AGENT B16 EP01, Dec 2026)
@@ -392,7 +462,7 @@ the reference board, panels or labels after the opening moment, photorealistic, 
 2. **Episode plan (one compact page):** the three clips and their beats (section 2), the event chains (7.3), the fight phases (5.1), the cost beats (5.5), the intro cards (10), and the stage: the place picture, who stands where, screen sides, light.
 3. **dialogue-scene-director:** the lines for the whole episode, inside the budgets of section 6.
 4. **character-performance-director:** personality cards (once per character) and one behaviour per shot.
-5. **Shot lists for all three clips** (section 7), timed.
+5. **Shot lists for all three clips** (section 7), timed. **Then the story sense check on the whole episode** (story-sense-check-director, with its Stranger Test: role list, four answers, blind viewer). Write the result in the build file. No Kling prompt is written before it passes.
 6. **Continuity check** (continuity-director) in full on every clip: positions and sides, blade hand, bandage and blood state, damage state, weather, light, clip-to-clip seams.
 7. **The pictures** for each clip (the reference board, built as 11.2 says; list the pictures and wait for Sammy's go).
 8. **Kling prompts** for all three clips in the layout of 11.4.
@@ -421,13 +491,15 @@ the reference board, panels or labels after the opening moment, photorealistic, 
 
 ## 14. Checks before READY
 
+- **Sense check gate (Sammy, Dec 22 2026):** the build file holds a written story sense check result, and its Stranger Test passed on the current shots and lines. No written result = NOT READY. Prompt reads never replace it.
 - Episode: human truth, stakes before the first blow, standalone story plus one season clue, opening type differs from the last episode, fight type differs from the last episode.
 - Clip 1 frame 1 is moving or loaded; threat and place seen by 3 s; reads with sound off.
 - The monster card is done; its rule is set up, beats him, then is turned against it.
 - Every event has setup → trigger → act → effect.
 - Fight: probe, wall, turn, finisher; the blood cost shown (setup insert, the light, the drain); 2–3 impact frames per episode; one sakuga moment; wide resets; damage climbs; held beat at the end; human stake on screen.
 - Talk: inside budget; short lines on hits, longer lines in breaks with the face on screen; every voice line identical in all three clips; "Dialogue in English only."
-- Camera: one big move per clip at most; each shot one camera behaviour; screen sides stated after cuts; action centred.
+- Camera: big moves at the peaks; each fight clip uses at least 6 different devices from section 5.8; screen sides stated after cuts; action centred.
+- Talk: lines on hits, a blade-lock exchange or inner voice in every fight clip (5.8 E).
 - Prompt: style block and identity lines word for word the same in all three clips; timed shots add up; only what each camera sees; sound line ends with no music, no subtitles, no on-screen text; the board line opens the prompt and the avoid line starts with the board.
 - Episode runtime after trims stays above 2:00.
 
@@ -436,9 +508,9 @@ the reference board, panels or labels after the opening moment, photorealistic, 
 ## 15. Avoid (short list)
 
 - Comedy anime devices on dark episodes (chibi pop, sweat drops, anger veins, blush circles).
-- Hyper-elastic squash and stretch, line boil, violent constant camera shake, and long fast camera flights outside the one sakuga moment.
+- Hyper-elastic squash and stretch, line boil, and shake on every shot (shake belongs on hits).
 - Speeches mid-fight; lines in the middle of fast motion; any line from a face the viewer can't see without a clear off-screen source.
-- Impact flashes on every hit; sakuga everywhere.
+- Impact flashes on small hits; the same impact type repeated (rotate the types in 5.8 C).
 - Openings on people standing or an empty place view.
 - Frame counts inside prompts; naming the borrowed film in captions or posts.
 - Realistic gore close-ups.

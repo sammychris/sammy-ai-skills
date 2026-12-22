@@ -16,7 +16,7 @@ Retired Dec 7 2026 (moved to `old/`, turned off on the accounts): real-moment-di
 
 | Skill | What it does |
 |---|---|
-| anime-director | Anime rulebook for Sammy's anime series (e.g. Agent B16): anime episode structure, visual grammar, fight timing… |
+| anime-director | One lead director for Sammy's anime series on Kling: episodes, fights, camera, look, prompts; advanced fight library and sense check gate (updated 2026-12-22) |
 | app-review-director | Independent QA and design reviewer for Sammy's mobile apps (LocalLoop first, then the escrow app). Codex/GPT b… |
 | assault-director | One-against-many assault choreographer for AI filmmaking: the lone fighter cutting through a crowd. NOT a duel… |
 | atmosphere-director | Global force-field and mass-destruction conductor for AI filmmaking — the layer ABOVE vfx-director. Where vfx-… |
@@ -67,7 +67,7 @@ Retired Dec 7 2026 (moved to `old/`, turned off on the accounts): real-moment-di
 | staging-director | Physical-stage authoring engine for AI filmmaking — laid AFTER a scene's meaning is set and BEFORE any shot is… |
 | story-blueprint-engine | Research-based story blueprint LIBRARY and renderer for AI filmmaking — the story foundation of Curve Studios.… |
 | story-director | Story structure engine for film. Three modes: DEVELOP a premise into a complete story, DOCTOR an existing stor… |
-| story-sense-check-director | Quality-control a serialized story before production in two halves: SENSE (logic, knowledge, motivation, conti… |
+| story-sense-check-director | Story quality check before production: SENSE, APPEAL and the Stranger Test (role list, four answers, blind viewer) (updated 2026-12-22) |
 | story-world-director | Use after a story passes its sense check and before the production build, to give it a lived-in world built fr… |
 | style-director | Production-style authority for AI filmmaking across animation, stylized CG, hybrid work, and live action. Esta… |
 | superpower-action-director | Specialist action-sequence director for superpowered comic-book, graphic, and heightened cinematic fights wher… |
