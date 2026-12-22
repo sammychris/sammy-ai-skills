@@ -67,7 +67,7 @@ Retired Dec 7 2026 (moved to `old/`, turned off on the accounts): real-moment-di
 | staging-director | Physical-stage authoring engine for AI filmmaking — laid AFTER a scene's meaning is set and BEFORE any shot is… (updated 2026-12-22) |
 | story-blueprint-engine | Research-based story blueprint LIBRARY and renderer for AI filmmaking — the story foundation of Curve Studios.… |
 | story-director | Story structure engine for film. Three modes: DEVELOP a premise into a complete story, DOCTOR an existing stor… |
-| story-sense-check-director | Story quality check before production: SENSE, APPEAL and the Stranger Test (role list, four answers, blind viewer) (updated 2026-12-22) |
+| story-sense-check-director | Story quality check before production: SENSE, APPEAL and the Stranger Test (role list, four answers, blind viewer), object history, dates, doubtful viewer (updated 2026-12-22) |
 | story-world-director | Use after a story passes its sense check and before the production build, to give it a lived-in world built fr… |
 | style-director | Production-style authority for AI filmmaking across animation, stylized CG, hybrid work, and live action. Esta… |
 | superpower-action-director | Specialist action-sequence director for superpowered comic-book, graphic, and heightened cinematic fights wher… |

@@ -174,6 +174,27 @@ Check whether the episode behaves like the series it belongs to. Discoveries sho
 - Does the episode contradict established canon (characters, family, world rules, objects, previous consequences)?
 - **Has the writer invented a recurring habit, catchphrase or signature behaviour** (a character always doing X, a signal repeated in every story) that the project never established? A behaviour from one scene belongs to that scene unless the bible lists it as recurring. Flag it rather than letting it spread.
 
+### 15. Object History
+For every object the story depends on (a letter, a photograph, a key, a recording, a piece of clothing), trace it from its first appearance to its last:
+- Where did it start, who has had it, and where was it in between?
+- Who else could have seen, found or read it by now?
+- Would a search, an arrest or a nosy relative have turned it up?
+
+Flag:
+- an object that is in two places, or that moves with no cause
+- a clue someone has owned for years, with no reason why they never understood it
+- an object kept somewhere a character has already looked
+
+When a fix changes where an object has been, check again what everyone would now have known because of it.
+
+### 16. Dates and Ages
+Write a short timeline and do the sums: ages, births, deaths, years passed, seasons, weekdays, anniversaries, jobs and retirements, how far back records go. Show the sum for anything that does not add up.
+
+### 17. The Doubtful Viewer
+Write the first three questions a clever, doubtful viewer would ask. Each one needs an answer on screen, a character who asks it too, or a clear sign that the mystery is deliberate.
+- If a person in the scene would obviously ask it, they ask it.
+- If a character goes looking for something, the viewer learns what they found.
+
 ## The Stranger Test (Sammy, Dec 22 2026: fixed, never skip)
 
 Every episode must explain itself. AGENT B16 EP02 was generated in full and viewers could not follow it: nobody could tell who the maid was, what the monster's rule was, or what the plan was. The answers existed only in our notes. Run all three parts on every episode. Any fail means NOT READY.
@@ -287,6 +308,8 @@ Can someone who missed earlier episodes still enjoy this one? Is there a quick v
 
 Short between-pieces (comic or emotional breathers of 30–60 s) only need A1, A3, A4 and A8.
 
+**Judge the format it is made for.** A standalone film passes A8 with a satisfying close, and A10 by explaining itself from start to finish. For a series or a film released in parts, check A1, A8 and A10 on every part. When a story will be released both ways, give both scores.
+
 ---
 
 ## Repair Rules
@@ -314,6 +337,8 @@ When a problem is found:
 
 Prefer fixing text before generation, combining redundant scenes, cutting unnecessary setup, and reusing existing characters and locations when it suits the story. Do not simplify a story merely because it contains cinematic action.
 
+**A production worry is not a story fault (Sammy, Dec 22 2026).** Rate the story on the story. Name something as a production risk only when a clip from his own renders has already failed at it, and name that clip. Direct the best version of the scene first, then solve the problems that really happen.
+
 ## Severity
 
 - **PASS:** no material problem.
@@ -339,6 +364,8 @@ Keep it concise:
 **The four answers:** what is wrong · the rule · the plan · why the ending worked, each with its proof and PASS / FAIL.
 
 **Blind viewer:** PASS / FAIL / NOT RUN YET. The brain fills this in after the second helper answers.
+
+**Objects · Dates · Doubtful viewer:** PASS / FAIL for each, with the line or the sum that proves it. List the three viewer questions and where each is answered.
 
 **Problems:** only material ones, highest impact first, maximum 7 unless a full audit is asked for. Reference scene numbers and the check that failed (for example "A3" or "Knowledge").
 
