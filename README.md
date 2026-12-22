@@ -22,7 +22,7 @@ Retired Dec 7 2026 (moved to `old/`, turned off on the accounts): real-moment-di
 | atmosphere-director | Global force-field and mass-destruction conductor for AI filmmaking — the layer ABOVE vfx-director. Where vfx-… |
 | blocking-director | Final camera-blocking and shot-planning director for AI filmmaking. Runs after scene-director, staging-directo… |
 | brutal-clip-director | Brutal-short-clip engine for an AI filmmaker on X — owner of the short, dense, wall-to-wall-brutal fight-clip … |
-| capcut-edit | Use when Sammy wants an edit built inside his CapCut desktop project: cuts, zooms, transitions, sound effects,… |
+| capcut-edit | Use when Sammy wants an edit built inside his CapCut desktop project: cuts, zooms, transitions, sound effects,… (updated 2026-12-22) |
 | casting-director | Casts every new character from a numbered face bank (one generated sheet of 16 faces), so no newcomer ever bor… |
 | character-anchor | Character consistency keeper for AI filmmaking. Creates locked 'anchor sheets' for characters (verbatim descri… |
 | character-bible | Character development engine for film and series writing. Builds the inner life of characters — want vs need, … |

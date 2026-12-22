@@ -22,7 +22,7 @@ For WRONGWHERE-style narrated parts use the **Recap Builder** tool (`Desktop\Cur
 - **Captions:** Arial Black size 5, white, soft dark shadow (no border), 2–3 words per card, spoken word green [0.24, 0.86, 0.18], y -0.68. Dialogue subtitles same style, all white.
 - **Joins between two separate generations:** 0.6 s dip to black (alpha 1→0 over 0.3 s, 0→1 over 0.3 s).
 - **Parts:** 45–90 s (under 2 min). Map the chapter into parts first; a part may open slightly before the last one ended if that moment hooks.
-- **Traps:** a copied voice material keeps the template's length — set the real duration and new unique ids or CapCut plays the wrong words. CapCut must be closed while anything writes to a project.
+- **Traps:** a copied voice material keeps the template's length — set the real duration and new unique ids or CapCut plays the wrong words. The CapCut project (not the app) must be closed while anything writes to it.
 
 ## 9:16 version settings (Sammy approved, 2026-12-19)
 Every 9:16 copy of a part (YouTube Shorts, TikTok, Reels) uses these. `Tools/Recap Builder/make_vertical.py` applies them by itself.
@@ -51,7 +51,7 @@ Tools: Recap Builder add_subtitles.py (black + end card) and add_music.py (music
 - Folders the tool can read are listed in `config.json` (Downloads, CapCut Projects, Curve Studios). Clips elsewhere: add the folder there and ask Sammy for folder access.
 
 ## The golden rule
-CapCut must be **fully closed** while the tool writes. If CapCut is open it overwrites the edit when it quits. Always ask "Is CapCut closed?" before building; if Sammy says it was open, rebuild after he closes it. Every build backs up the project first into `<project>\_backups\<time>\`.
+Only the **project** must be closed while the tool writes: Sammy closes that project (back to CapCut's home screen). CapCut itself can stay open; never ask him to quit the whole app (Sammy, Dec 20 2026). If the project was open, it overwrites the edit when it closes, so ask once: "Is the project closed?" If he says it was open, rebuild after he closes it. Every build backs up the project first into `<project>\_backups\<time>\`.
 
 ## How a job goes
 1. Sammy makes the project in CapCut (New project, import the clips, drop at least one clip on the timeline once, name it), then quits CapCut.
